@@ -2,12 +2,13 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\RevalidatesProductPage;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class ProductVariant extends Model
 {
-    use HasFactory;
+    use HasFactory, RevalidatesProductPage;
 
     public $timestamps = false;
     protected $fillable = [

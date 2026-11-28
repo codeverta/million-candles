@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\SoftDeletes;
 use Illuminate\Support\Str;
 use App\Services\CurrencyService;
+use App\Services\FrontendRevalidator;
 
 class Product extends Model
 {
@@ -28,6 +29,15 @@ class Product extends Model
 
         static::saving(function (Product $product) {
             $product->slug = Str::slug($product->name);
+        });
+
+        // Slug lama ikut di-revalidate supaya URL lama jadi 404, bukan basi.
+        static::saved(function (Product $product) {
+            FrontendRevalidator::product($product->slug, $product->getOriginal('slug'));
+        });
+
+        static::deleted(function (Product $product) {
+            FrontendRevalidator::product($product->slug);
         });
     }
 

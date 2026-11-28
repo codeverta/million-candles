@@ -2,12 +2,13 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\RevalidatesProductPage;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class ProductReview extends Model
 {
-    use HasFactory;
+    use HasFactory, RevalidatesProductPage;
 
     protected $fillable = [
         'product_id',

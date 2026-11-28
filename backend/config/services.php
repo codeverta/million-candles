@@ -31,4 +31,11 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    // Next.js di Vercel: dipanggil saat produk berubah supaya halaman ISR
+    // produk dibangun ulang (pages/api/revalidate.ts).
+    'frontend' => [
+        'url' => env('FRONTEND_URL', 'https://souvenirlilin.id'),
+        'revalidate_secret' => env('FRONTEND_REVALIDATE_SECRET'),
+    ],
+
 ];

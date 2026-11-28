@@ -33,8 +33,11 @@ const nextConfig = {
     ],
   },
   // Yang memang dibaca saat runtime: markdown blog, dokumen, terjemahan.
+  // next-i18next.config.js dibaca serverSideTranslations lewat fs saat runtime
+  // (tidak di-import), jadi tidak ter-trace otomatis; tanpanya SSR/ISR crash.
   outputFileTracingIncludes: {
     "*": [
+      "next-i18next.config.js",
       "blog/**/*.md",
       "public/document/**/*.md",
       "public/locales/**/*.json",

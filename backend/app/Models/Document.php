@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\RevalidatesProductPage;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Storage;
@@ -9,7 +10,7 @@ use Illuminate\Support\Str;
 
 class Document extends Model
 {
-    use HasFactory;
+    use HasFactory, RevalidatesProductPage;
 
     protected $fillable = [
         'documentable_id',
@@ -44,4 +45,8 @@ class Document extends Model
         return Storage::disk('public')->url($value);
     }
 
+    protected function productForRevalidation(): ?Product
+    {
+        return $this->documentable instanceof Product ? $this->documentable : null;
+    }
 }
