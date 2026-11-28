@@ -31,6 +31,10 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    'discord' => [
+        'midtrans_webhook' => env('DISCORD_MIDTRANS_WEBHOOK_URL'),
+    ],
+
     // Next.js di Vercel: dipanggil saat produk berubah supaya halaman ISR
     // produk dibangun ulang (pages/api/revalidate.ts).
     'frontend' => [
