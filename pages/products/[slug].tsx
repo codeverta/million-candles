@@ -20,9 +20,11 @@ import SEOComponents from "components/product/SEOComponents";
 import useProduct from "hooks/useProduct";
 import ProductActions from "components/product/ProductActions";
 import ProductReview from "components/product/ProductReview";
-import api from "utils/api";
+import axios from "axios";
 import { currency } from "lib/currency";
 import { SITE_URL } from "lib/seo";
+// eslint-disable-next-line @typescript-eslint/no-var-requires
+const nextI18NextConfig = require("../../next-i18next.config");
 
 /**
  * ProductDetail page component
@@ -136,32 +138,63 @@ ProductDetail.getLayout = function (page) {
   return <Layout>{page}</Layout>;
 };
 
-export async function getServerSideProps({ locale, params }) {
+const API_BASE =
+  process.env.NEXT_PUBLIC_BASE_API || "https://api.souvenirlilin.id/api/v1";
+const JSON_API_HEADERS = { Accept: "application/vnd.api+json" };
+
+// Halaman produk di-render statis (ISR). Pembaruan datang dari Laravel lewat
+// /api/revalidate saat produk diubah; revalidate harian hanya jaring pengaman.
+const REVALIDATE_SECONDS = 60 * 60 * 24;
+
+export async function getStaticPaths() {
+  // Pre-render locale default saja; locale lain dibuat saat hit pertama lalu
+  // di-cache (fallback: "blocking").
+  try {
+    const res = await axios.get(`${API_BASE}/products`, {
+      params: { "page[size]": 500, "fields[products]": "slug" },
+      headers: JSON_API_HEADERS,
+    });
+    const paths = (res.data?.data || [])
+      .map((it) => it?.attributes?.slug)
+      .filter(Boolean)
+      .map((slug) => ({ params: { slug }, locale: "id" }));
+    return { paths, fallback: "blocking" };
+  } catch (error) {
+    console.error("Gagal mengambil daftar produk untuk getStaticPaths:", error);
+    return { paths: [], fallback: "blocking" };
+  }
+}
+
+export async function getStaticProps({ locale, params }) {
   const { slug } = params;
 
-  try {
-    const productData = await api.get("products", {
+  // Error API sengaja tidak ditangkap: Next tetap menyajikan versi cache
+  // sebelumnya alih-alih menyimpan 404 palsu.
+  const res = await axios.get(`${API_BASE}/products`, {
+    params: {
       "filter[slug]": slug,
-      locale: locale,
+      locale,
       currency: currency[locale] || "IDR",
       include: "documents",
-    });
+    },
+    headers: JSON_API_HEADERS,
+  });
 
-    if (!productData?.data || productData.data?.data?.length === 0) {
-      console.log("Product not found or empty response.");
-      return { notFound: true };
-    }
-
-    return {
-      props: {
-        product: productData.data,
-        initialLocale: locale,
-        ...(await serverSideTranslations(locale, ["common", "order"])),
-      },
-    };
-  } catch (error) {
-    console.error("Error fetching product on server:", error);
-    return { notFound: true };
+  if (!res.data?.data?.length) {
+    return { notFound: true, revalidate: REVALIDATE_SECONDS };
   }
+
+  return {
+    props: {
+      product: res.data,
+      initialLocale: locale,
+      ...(await serverSideTranslations(
+        locale,
+        ["common", "order"],
+        nextI18NextConfig
+      )),
+    },
+    revalidate: REVALIDATE_SECONDS,
+  };
 }
 export default ProductDetail;

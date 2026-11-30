@@ -2,13 +2,14 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\RevalidatesProductPage;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Casts\Attribute;
 
 class VariantCombination extends Model
 {
-    use HasFactory;
+    use HasFactory, RevalidatesProductPage;
     public $timestamps = false;
     
     protected $fillable = [
