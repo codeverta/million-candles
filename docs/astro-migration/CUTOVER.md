@@ -6,7 +6,28 @@ project Pages, dan Cloudflare mengganti record DNS-nya sendiri.
 
 Semua langkah di dashboard Cloudflare dikerjakan pemilik akun.
 
+## 0. Kenapa Pages, bukan Workers
+
+Cloudflare menyarankan Workers untuk proyek baru, dan dashboard menyebut Pages
+"legacy". Pages belum dihentikan dan project yang ada tetap berjalan. Untuk
+situs ini dipilih Pages karena diuji 1 Des 2026 dengan 1.397 URL lama:
+
+| Runtime lokal                          | Hasil             |
+| -------------------------------------- | ----------------- |
+| `wrangler pages dev dist`              | 1.397 OK, 0 gagal |
+| `wrangler dev` (Workers Static Assets) | 139 gagal         |
+
+Penyebab di Workers: 59 URL artikel dengan nama file Unicode non-NFC
+(ar, bn, kr, ru, vi) menjadi 404, dan 80 URL ber-karakter `, & : (` yang tidak
+di-encode (sebagian besar dari GSC) dialihkan dulu lewat 307 sementara.
+Karena URL itu sudah terindeks, jangan pindah ke Workers sebelum diuji ulang di
+deployment nyata. Pindah belakangan hanya soal mengganti `wrangler.toml` jadi
+konfigurasi `assets`.
+
 ## 1. Buat project Pages (Git integration)
+
+Di dashboard: Workers & Pages → Create application → klik link kecil
+"Continue to Pages" (bukan "Continue with GitHub" di alur Workers).
 
 Pakai Git integration, bukan upload manual. Project upload manual tidak bisa
 diubah ke Git integration belakangan, padahal alur "edit kode, push, situs
