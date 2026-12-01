@@ -1,0 +1,3142 @@
+{
+  "meta": {
+    "page": {
+      "currentPage": 1,
+      "from": 1,
+      "lastPage": 1,
+      "perPage": 500,
+      "to": 24,
+      "total": 24
+    }
+  },
+  "jsonapi": {
+    "version": "1.0"
+  },
+  "data": [
+    {
+      "type": "products",
+      "id": "1",
+      "attributes": {
+        "name": "شمعة الطوارئ من شمع الستيارين الأبيض",
+        "code": "MK",
+        "slug": "million-kecil",
+        "description": "شمعة الطوارئ من شمع الستيارين الأبيض\n\nتحتوي العبوة على 10 عيدان\n\nمصنوعة من شمع ستيارين عالي الجودة\n\nصديقة للبيئة، قابلة للتحلل، وخالية من الدخان\n\nآمنة للاستخدام الداخلي، قليلة التنقيط وتنتج دخانًا ضئيلًا جدًا\n\nتدوم طويلاً، تحترق حتى 45 دقيقة لكل عود\n\nاقتصادية وموثوقة\n\nمثالية لانقطاع التيار الكهربائي، والطقوس الدينية، والتأمل، وحقائب الطوارئ، والاستخدام المنزلي اليومي\n\nالمادة:\n\n100% شمع ستيارين عالي الجودة\n\nالحجم:\n\nالارتفاع: 15 سم\n\nالقطر: 1 سم\n\nالتعبئة:\n\nمغلفة بإحكام بغطاء بلاستيكي صديق للبيئة (قابل للإزالة عند الطلب)\n\nسهلة التخزين والحمل\n\nالشهادات والعلامات البيئية:\n\nمادة قابلة للتحلل وإعادة التدوير\n\nمعتمدة حلال\n\nإنتاج مسؤول بيئيًا\n\nلماذا تختار شمعنا؟\nعلى عكس الشموع العادية المتوفرة في المتاجر، فإن شموع Souvenirlilin.id مصنوعة من شمع ستيارين نقي، مما يمنحها احتراقًا أنظف، وأطول، وأكثر ثباتًا. لا تقطر بشكل مفرط، آمنة للاستخدام الداخلي، وتوفر ضوءًا موثوقًا في كل الأوقات.\n\nعن Million Candles\nمنذ عام 2007، تقوم شركة Million Candles بصناعة الشموع بعناية وإتقان في يوجياكارتا – إندونيسيا. ولأكثر من عقد من الزمن، حازت ثقة الأسر بفضل تقديم شموع عالية الجودة تجمع بين الأداء، والسلامة، والسعر المناسب.\n\n✨ أضفها إلى سلة مشترياتك اليوم واختبر الدفء والموثوقية والجودة مع شموع Souvenirlilin.id.",
+        "thumbnail": "http://api.souvenirlilin.id/storage/images/K1LZsLeqliv3ZDDkADa0.png",
+        "price": 6000,
+        "stock": 999,
+        "views_count": 1393,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [
+          {
+            "id": 1,
+            "name": "Warna",
+            "product_id": 1,
+            "product_variant_option": [
+              {
+                "id": 1,
+                "name": "Besar",
+                "product_variant_id": 1
+              },
+              {
+                "id": 2,
+                "name": "Kecil",
+                "product_variant_id": 1
+              },
+              {
+                "id": 3,
+                "name": "Merah",
+                "product_variant_id": 1
+              },
+              {
+                "id": 4,
+                "name": "Kuning",
+                "product_variant_id": 1
+              },
+              {
+                "id": 5,
+                "name": "Hijau",
+                "product_variant_id": 1
+              },
+              {
+                "id": 6,
+                "name": "Putih",
+                "product_variant_id": 1
+              },
+              {
+                "id": 7,
+                "name": "Biru",
+                "product_variant_id": 1
+              },
+              {
+                "id": 22,
+                "name": "Besar",
+                "product_variant_id": 1
+              },
+              {
+                "id": 23,
+                "name": "Kecil",
+                "product_variant_id": 1
+              },
+              {
+                "id": 24,
+                "name": "Merah",
+                "product_variant_id": 1
+              },
+              {
+                "id": 25,
+                "name": "Kuning",
+                "product_variant_id": 1
+              },
+              {
+                "id": 26,
+                "name": "Hijau",
+                "product_variant_id": 1
+              },
+              {
+                "id": 27,
+                "name": "Putih",
+                "product_variant_id": 1
+              },
+              {
+                "id": 28,
+                "name": "Biru",
+                "product_variant_id": 1
+              },
+              {
+                "id": 50,
+                "name": "Besar",
+                "product_variant_id": 1
+              },
+              {
+                "id": 51,
+                "name": "Kecil",
+                "product_variant_id": 1
+              },
+              {
+                "id": 52,
+                "name": "Merah",
+                "product_variant_id": 1
+              },
+              {
+                "id": 53,
+                "name": "Kuning",
+                "product_variant_id": 1
+              },
+              {
+                "id": 54,
+                "name": "Hijau",
+                "product_variant_id": 1
+              },
+              {
+                "id": 55,
+                "name": "Putih",
+                "product_variant_id": 1
+              },
+              {
+                "id": 56,
+                "name": "Biru",
+                "product_variant_id": 1
+              },
+              {
+                "id": 64,
+                "name": "Besar",
+                "product_variant_id": 1
+              },
+              {
+                "id": 65,
+                "name": "Kecil",
+                "product_variant_id": 1
+              },
+              {
+                "id": 66,
+                "name": "Merah",
+                "product_variant_id": 1
+              },
+              {
+                "id": 67,
+                "name": "Kuning",
+                "product_variant_id": 1
+              },
+              {
+                "id": 68,
+                "name": "Hijau",
+                "product_variant_id": 1
+              },
+              {
+                "id": 69,
+                "name": "Putih",
+                "product_variant_id": 1
+              },
+              {
+                "id": 70,
+                "name": "Biru",
+                "product_variant_id": 1
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "name": "Ukuran",
+            "product_id": 1,
+            "product_variant_option": [
+              {
+                "id": 8,
+                "name": "Besar",
+                "product_variant_id": 2
+              },
+              {
+                "id": 9,
+                "name": "Kecil",
+                "product_variant_id": 2
+              },
+              {
+                "id": 10,
+                "name": "Merah",
+                "product_variant_id": 2
+              },
+              {
+                "id": 11,
+                "name": "Kuning",
+                "product_variant_id": 2
+              },
+              {
+                "id": 12,
+                "name": "Hijau",
+                "product_variant_id": 2
+              },
+              {
+                "id": 13,
+                "name": "Putih",
+                "product_variant_id": 2
+              },
+              {
+                "id": 14,
+                "name": "Biru",
+                "product_variant_id": 2
+              },
+              {
+                "id": 15,
+                "name": "Besar",
+                "product_variant_id": 2
+              },
+              {
+                "id": 16,
+                "name": "Kecil",
+                "product_variant_id": 2
+              },
+              {
+                "id": 17,
+                "name": "Merah",
+                "product_variant_id": 2
+              },
+              {
+                "id": 18,
+                "name": "Kuning",
+                "product_variant_id": 2
+              },
+              {
+                "id": 19,
+                "name": "Hijau",
+                "product_variant_id": 2
+              },
+              {
+                "id": 20,
+                "name": "Putih",
+                "product_variant_id": 2
+              },
+              {
+                "id": 21,
+                "name": "Biru",
+                "product_variant_id": 2
+              },
+              {
+                "id": 29,
+                "name": "Besar",
+                "product_variant_id": 2
+              },
+              {
+                "id": 30,
+                "name": "Kecil",
+                "product_variant_id": 2
+              },
+              {
+                "id": 31,
+                "name": "Merah",
+                "product_variant_id": 2
+              },
+              {
+                "id": 32,
+                "name": "Kuning",
+                "product_variant_id": 2
+              },
+              {
+                "id": 33,
+                "name": "Hijau",
+                "product_variant_id": 2
+              },
+              {
+                "id": 34,
+                "name": "Putih",
+                "product_variant_id": 2
+              },
+              {
+                "id": 35,
+                "name": "Biru",
+                "product_variant_id": 2
+              },
+              {
+                "id": 36,
+                "name": "Besar",
+                "product_variant_id": 2
+              },
+              {
+                "id": 37,
+                "name": "Kecil",
+                "product_variant_id": 2
+              },
+              {
+                "id": 38,
+                "name": "Merah",
+                "product_variant_id": 2
+              },
+              {
+                "id": 39,
+                "name": "Kuning",
+                "product_variant_id": 2
+              },
+              {
+                "id": 40,
+                "name": "Hijau",
+                "product_variant_id": 2
+              },
+              {
+                "id": 41,
+                "name": "Putih",
+                "product_variant_id": 2
+              },
+              {
+                "id": 42,
+                "name": "Biru",
+                "product_variant_id": 2
+              },
+              {
+                "id": 43,
+                "name": "Besar",
+                "product_variant_id": 2
+              },
+              {
+                "id": 44,
+                "name": "Kecil",
+                "product_variant_id": 2
+              },
+              {
+                "id": 45,
+                "name": "Merah",
+                "product_variant_id": 2
+              },
+              {
+                "id": 46,
+                "name": "Kuning",
+                "product_variant_id": 2
+              },
+              {
+                "id": 47,
+                "name": "Hijau",
+                "product_variant_id": 2
+              },
+              {
+                "id": 48,
+                "name": "Putih",
+                "product_variant_id": 2
+              },
+              {
+                "id": 49,
+                "name": "Biru",
+                "product_variant_id": 2
+              },
+              {
+                "id": 57,
+                "name": "Besar",
+                "product_variant_id": 2
+              },
+              {
+                "id": 58,
+                "name": "Kecil",
+                "product_variant_id": 2
+              },
+              {
+                "id": 59,
+                "name": "Merah",
+                "product_variant_id": 2
+              },
+              {
+                "id": 60,
+                "name": "Kuning",
+                "product_variant_id": 2
+              },
+              {
+                "id": 61,
+                "name": "Hijau",
+                "product_variant_id": 2
+              },
+              {
+                "id": 62,
+                "name": "Putih",
+                "product_variant_id": 2
+              },
+              {
+                "id": 63,
+                "name": "Biru",
+                "product_variant_id": 2
+              },
+              {
+                "id": 71,
+                "name": "Besar",
+                "product_variant_id": 2
+              },
+              {
+                "id": 72,
+                "name": "Kecil",
+                "product_variant_id": 2
+              },
+              {
+                "id": 73,
+                "name": "Merah",
+                "product_variant_id": 2
+              },
+              {
+                "id": 74,
+                "name": "Kuning",
+                "product_variant_id": 2
+              },
+              {
+                "id": 75,
+                "name": "Hijau",
+                "product_variant_id": 2
+              },
+              {
+                "id": 76,
+                "name": "Putih",
+                "product_variant_id": 2
+              },
+              {
+                "id": 77,
+                "name": "Biru",
+                "product_variant_id": 2
+              },
+              {
+                "id": 78,
+                "name": "Besar",
+                "product_variant_id": 2
+              },
+              {
+                "id": 79,
+                "name": "Kecil",
+                "product_variant_id": 2
+              },
+              {
+                "id": 80,
+                "name": "Merah",
+                "product_variant_id": 2
+              },
+              {
+                "id": 81,
+                "name": "Kuning",
+                "product_variant_id": 2
+              },
+              {
+                "id": 82,
+                "name": "Hijau",
+                "product_variant_id": 2
+              },
+              {
+                "id": 83,
+                "name": "Putih",
+                "product_variant_id": 2
+              },
+              {
+                "id": 84,
+                "name": "Biru",
+                "product_variant_id": 2
+              }
+            ]
+          }
+        ],
+        "variant_combinations": [],
+        "formattedPrice": "Rp6,000.00",
+        "priceInCurrency": 6000,
+        "createdAt": "2023-03-23T09:13:22.000000Z",
+        "updatedAt": "2025-01-14T03:52:56.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "148"
+            },
+            {
+              "type": "documents",
+              "id": "149"
+            },
+            {
+              "type": "documents",
+              "id": "150"
+            },
+            {
+              "type": "documents",
+              "id": "151"
+            },
+            {
+              "type": "documents",
+              "id": "153"
+            },
+            {
+              "type": "documents",
+              "id": "156"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "2",
+      "attributes": {
+        "name": "Million Tanggung",
+        "code": "MT",
+        "slug": "million-tanggung",
+        "description": "Lilin Putih Mati Lampu Stearin \n\n- Isi 8 batang dalam setiap kemasan\n- Terbuat dari stearin berkualitas\n- Ramah lingkungan dan bebas polusi\n- Tahan lama, menyala hingga 45 menit per batang\n- Harga terjangkau\n- Cocok digunakan ketika mati lampu/mati listrik\n\nBahan:\n- Stearin berkualitas tinggi\n\nUkuran:\n- Tinggi: 15 cm\n- Diameter: 1 cm\n\nLilin putih ini adalah pilihan sempurna untuk berbagai keperluan, baik itu dekorasi, acara khusus, atau penggunaan sehari-hari. Dibuat dari stearin berkualitas yang ramah lingkungan dan bebas polusi, lilin ini tidak hanya tahan lama namun juga aman untuk digunakan. Setiap kemasan berisi 10 batang lilin dengan tinggi 15 cm dan diameter 1 cm, yang dapat menyala hingga 45 menit per batang. Dengan harga yang terjangkau, lilin ini adalah pilihan hemat dan berkualitas untuk Anda. Segera tambahkan ke keranjang belanja Anda dan nikmati manfaatnya!",
+        "thumbnail": "http://api.souvenirlilin.id/storage/images/btKIHahPC8fz8k3q5aOX.png",
+        "price": 11000,
+        "stock": 100,
+        "views_count": 1268,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [
+          {
+            "id": 3,
+            "name": "Warna",
+            "product_id": 2,
+            "product_variant_option": []
+          },
+          {
+            "id": 4,
+            "name": "Ukuran",
+            "product_id": 2,
+            "product_variant_option": []
+          }
+        ],
+        "variant_combinations": [],
+        "formattedPrice": "Rp11,000.00",
+        "priceInCurrency": 11000,
+        "createdAt": "2023-03-23T09:13:22.000000Z",
+        "updatedAt": "2025-01-06T00:26:53.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "157"
+            },
+            {
+              "type": "documents",
+              "id": "158"
+            },
+            {
+              "type": "documents",
+              "id": "159"
+            },
+            {
+              "type": "documents",
+              "id": "160"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "3",
+      "attributes": {
+        "name": "Big Small Candle",
+        "code": "BCS",
+        "slug": "big-small-candle",
+        "description": "Lilin Kristal Warna Warni Tinggi 11cm Diameter 6cm\n\n- Tahan lama hingga 12 jam\n- Desain elegan dengan tekstur marble\n- Ramah lingkungan, terbuat dari stearin\n- Tersedia dalam berbagai macam warna\n\nBahan:\n- Stearin berkualitas tinggi\n\nUkuran:\n- Tinggi: 11 cm\n- Diameter: 6 cm\n- Berat: 256 gram\n\nLilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 12 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!\n\n*Sticker label dapat dilepas",
+        "thumbnail": null,
+        "price": 15000,
+        "stock": 999,
+        "views_count": 772,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [
+          {
+            "id": 5,
+            "name": "Warna",
+            "product_id": 3,
+            "product_variant_option": []
+          },
+          {
+            "id": 6,
+            "name": "Ukuran",
+            "product_id": 3,
+            "product_variant_option": []
+          }
+        ],
+        "variant_combinations": [],
+        "formattedPrice": "Rp15,000.00",
+        "priceInCurrency": 15000,
+        "createdAt": "2023-03-23T09:13:22.000000Z",
+        "updatedAt": "2025-01-06T00:35:33.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": []
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "4",
+      "attributes": {
+        "name": "Tall Large Candle",
+        "code": "TL",
+        "slug": "tall-large-candle",
+        "description": "Lilin Kristal Warna Warni Tinggi 30cm Diameter 5cm\n\n- Tinggi 30cm Diameter 5cm\n- Dapat menyala hingga 10 jam\n- Murah dan ekonomis\n- Terbuat dari stearin yang ramah lingkungan\n- Bebas polusi, tidak menghasilkan asap hitam\n\nBahan:\n- Stearin berkualitas tinggi\n\nLilin ini adalah pilihan sempurna untuk berbagai kebutuhan penerangan Anda. Dibuat dari stearin berkualitas tinggi yang ramah lingkungan, lilin ini tidak hanya efisien tetapi juga aman digunakan. Setiap batang lilin dapat menyala hingga 10 jam, memberikan pencahayaan yang stabil dan terang tanpa asap hitam yang mengganggu. Lilin ini sangat ekonomis dan cocok untuk digunakan sehari-hari atau acara khusus.\n\n*label sticker/plastik dapat dilepas jika tidak diperlukann",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/sdpU54JeOjnvFCGmjcvKNBz7aXVsJKyBjxH8U9Yn.png",
+        "price": 25000,
+        "stock": 999,
+        "views_count": 1232,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [
+          {
+            "id": 7,
+            "name": "Warna",
+            "product_id": 4,
+            "product_variant_option": []
+          },
+          {
+            "id": 8,
+            "name": "Ukuran",
+            "product_id": 4,
+            "product_variant_option": []
+          }
+        ],
+        "variant_combinations": [],
+        "formattedPrice": "Rp25,000.00",
+        "priceInCurrency": 25000,
+        "createdAt": "2023-03-23T09:13:22.000000Z",
+        "updatedAt": "2025-01-25T10:11:41.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "74"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "5",
+      "attributes": {
+        "name": "Crystal Medium Candle",
+        "code": "KL20",
+        "slug": "crystal-medium-candle",
+        "description": "Lilin Kristal Marbel Warna Oranye Tinggi 20 cm Diameter 2.3 cm\n\n- Tahan lama hingga 4 jam\n- Desain elegan dengan tekstur marble\n- Ramah lingkungan, terbuat dari stearin\n- Tersedia dalam berbagai macam warna\n- Digunakan untuk berbagai acara spesial seperti pernikahan, ibadah, dll\n\nBahan:\n- Stearin berkualitas tinggi\n\nUkuran:\n- Tinggi: 20 cm\n- Diameter: 2.3 cm\n- Berat: 190 gram\n\nLilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 4 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!\n\n*Sticker label dapat dilepas\n\nlilin aromaterapi jogja pabrik lilin aromaterapi jual stearin terdekat million candles jual lilin besar terdekat toko stearin terdekat logo lilin aromaterapi toko lilin terdekat soy wax pabrik lilin terdekat",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/V3kq1X85NIuiH4lhlsGrPpuaQjbG932lKdjWjHFe.png",
+        "price": 10000,
+        "stock": 997,
+        "views_count": 619,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [
+          {
+            "id": 9,
+            "name": "Warna",
+            "product_id": 5,
+            "product_variant_option": []
+          },
+          {
+            "id": 10,
+            "name": "Ukuran",
+            "product_id": 5,
+            "product_variant_option": []
+          }
+        ],
+        "variant_combinations": [],
+        "formattedPrice": "Rp10,000.00",
+        "priceInCurrency": 10000,
+        "createdAt": "2023-03-23T09:13:22.000000Z",
+        "updatedAt": "2024-08-26T06:06:01.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "75"
+            },
+            {
+              "type": "documents",
+              "id": "76"
+            },
+            {
+              "type": "documents",
+              "id": "77"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "6",
+      "attributes": {
+        "name": "Crystal Small Candle",
+        "code": "KL10",
+        "slug": "crystal-small-candle",
+        "description": "fdsa",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/detvotI2ej6EClc6VkxQIjY4cp4IZK0ROjgKt8ou.png",
+        "price": 5000,
+        "stock": 0,
+        "views_count": 915,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [
+          {
+            "id": 11,
+            "name": "Warna",
+            "product_id": 6,
+            "product_variant_option": []
+          },
+          {
+            "id": 12,
+            "name": "Ukuran",
+            "product_id": 6,
+            "product_variant_option": []
+          }
+        ],
+        "variant_combinations": [],
+        "formattedPrice": "Rp5,000.00",
+        "priceInCurrency": 5000,
+        "createdAt": "2023-03-23T09:13:22.000000Z",
+        "updatedAt": "2024-08-26T06:06:11.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "78"
+            },
+            {
+              "type": "documents",
+              "id": "79"
+            },
+            {
+              "type": "documents",
+              "id": "99"
+            },
+            {
+              "type": "documents",
+              "id": "126"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "7",
+      "attributes": {
+        "name": "شمعة كريستال زجاجية ملونة",
+        "code": "GLS",
+        "slug": "lilin-kristal-gelas-warna-warni",
+        "description": "شمعة كريستال زجاجية ملونة\n\nالحجم: الارتفاع 6 سم | القطر 5 سم\n\n✨ المميزات\n\nمدة احتراق طويلة تصل إلى 1.5 ساعة\n\nتصميم أنيق بملمس رخامي\n\nصديقة للبيئة، مصنوعة من شمع الستيارين عالي الجودة\n\nمتوفرة بمجموعة متنوعة من الألوان\n\n🧾 المادة\n\nستارين ممتاز\n\n📏 الأبعاد\n\nالارتفاع: 6 سم\n\nالقطر: 5 سم\n\nالوزن: 180 غ\n\n📌 الوصف\n\nتأتي شمعة الكريستال من Million Candles بتصميم أنيق ومدة احتراق تصل إلى 1.5 ساعة.\nمثالية لإضفاء لمسة جمالية على ديكور منزلك أو لخلق جو هادئ ومريح.\nمصنوعة من ستيارين صديق للبيئة، ومتوفرة بمجموعة واسعة من الألوان لتلبية احتياجاتك.\n\n✨ أضفها إلى سلة التسوق الآن واشعر بالفرق!\n\nملصق الاستيكر قابل للإزالة\n\nالكلمات المفتاحية:\nشمعة عطرية الرياض، شمعة عطرية جدة، شمعة عطرية مكة، شمعة عطرية الدمام، شمعة عطرية دبي، شمعة عطرية أبوظبي، شمعة عطرية الشارقة، شمعة عطرية الدوحة، شمعة عطرية الكويت، شمعة عطرية المنامة، شمعة عطرية مسقط، شمعة عطرية القاهرة، شمعة عطرية الإسكندرية، شمعة عطرية عمان (الأردن)، شمعة عطرية بيروت، شمعة عطرية طرابلس، شمعة عطرية تونس، شمعة عطرية الجزائر، شمعة عطرية الدار البيضاء، شمعة عطرية الرباط، شمعة عطرية صنعاء، شمعة عطرية الخرطوم",
+        "thumbnail": "http://api.souvenirlilin.id/storage/images/N5CPXM8fwJwjueNiUip2.webp",
+        "price": 7000,
+        "stock": 100,
+        "views_count": 1071,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [
+          {
+            "id": 13,
+            "name": "Warna",
+            "product_id": 7,
+            "product_variant_option": []
+          },
+          {
+            "id": 14,
+            "name": "Ukuran",
+            "product_id": 7,
+            "product_variant_option": []
+          }
+        ],
+        "variant_combinations": [],
+        "formattedPrice": "Rp7,000.00",
+        "priceInCurrency": 7000,
+        "createdAt": "2023-03-23T09:13:22.000000Z",
+        "updatedAt": "2026-09-27T07:48:06.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "161"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "9",
+      "attributes": {
+        "name": "Crystal Marble Candle Memories",
+        "code": "MMC",
+        "slug": "memories-sharp-candle",
+        "description": "Crystal Marble Candle Memories\n\nSize: Height 8.5 cm | Diameter 3.5 cm\n\n✨ Features\n\nLasts up to 3 hours\n\nElegant design with marble texture\n\nEco-friendly, made from stearin\n\nAvailable in various colors\n\nPerfect for special occasions such as weddings, worship, and more\n\n🧾 Material\n\nPremium-quality stearin\n\n📏 Dimensions\n\nHeight: 8.5 cm\n\nDiameter: 3.5 cm\n\nWeight: 354 grams\n\n📌 Description\n\nThe crystal marble candle from Million Candles comes with an elegant design and a burn time of up to 4 hours.\nPerfect to beautify your home décor or create a calm and cozy atmosphere.\nMade from eco-friendly stearin, this candle is available in various colors to suit your needs.\n\n✨ Add it to your cart now and feel the difference!\n\nRemovable sticker label\n\nlilin aromaterapi jogja · pabrik lilin aromaterapi · jual stearin terdekat · million candles · jual lilin besar terdekat · toko stearin terdekat · logo lilin aromaterapi · toko lilin terdekat · soy wax · pabrik lilin terdekat",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/KI0vKsrVUpcxjYg7fOoYgrFBEdSJH8cdvlEuAClD.png",
+        "price": 30000,
+        "stock": 999,
+        "views_count": 803,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [
+          {
+            "id": 17,
+            "name": "Warna",
+            "product_id": 9,
+            "product_variant_option": []
+          },
+          {
+            "id": 18,
+            "name": "Ukuran",
+            "product_id": 9,
+            "product_variant_option": []
+          }
+        ],
+        "variant_combinations": [],
+        "formattedPrice": "Rp30,000.00",
+        "priceInCurrency": 30000,
+        "createdAt": "2023-03-23T09:13:22.000000Z",
+        "updatedAt": "2025-09-30T10:19:07.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "82"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "12",
+      "attributes": {
+        "name": "Lilin Gelas",
+        "code": "CRYA",
+        "slug": "lilin-gelas",
+        "description": "Lilin Kristal Gelas Warna Tinggi 6 cm Diameter 5 cm\n\n- Tahan lama hingga 1.5 jam\n- Desain elegan dengan tekstur marble\n- Ramah lingkungan, terbuat dari stearin\n- Tersedia dalam berbagai macam warna\n\nBahan:\n- Stearin berkualitas tinggi\n\nUkuran:\n- Tinggi: 6 cm\n- Diameter: 5 cm\n- Berat: 180 gram\n\nLilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 1.5 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!\n\n*Sticker label dapat dilepas\n\nlilin aromaterapi jogja, pabrik lilin, aromaterapi, jual stearin terdekat, million candles, jual lilin besar terdekat, toko stearin terdekat, logo lilin, aromaterapi toko lilin terdekat, soy wax, pabrik lilin terdekat",
+        "thumbnail": null,
+        "price": 11000,
+        "stock": 997,
+        "views_count": 926,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [
+          {
+            "id": 23,
+            "name": "Warna",
+            "product_id": 12,
+            "product_variant_option": []
+          },
+          {
+            "id": 24,
+            "name": "Ukuran",
+            "product_id": 12,
+            "product_variant_option": []
+          }
+        ],
+        "variant_combinations": [],
+        "formattedPrice": "Rp11,000.00",
+        "priceInCurrency": 11000,
+        "createdAt": "2023-03-23T09:13:22.000000Z",
+        "updatedAt": "2025-01-23T08:56:02.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": []
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "19",
+      "attributes": {
+        "name": "شمعة ماربل كريستال متعددة الألوان بطرف مستدير – ارتفاع 12، 15، 20، 25 سم – قطر 1 سم.",
+        "code": "TLT",
+        "slug": "lilin-kristal-ibadah-warna-warni",
+        "description": "المواصفات:\n\nالارتفاع: 12، 15، 20، 25 سم\n\nالقطر: 5 سم\n\nمدة الإضاءة: 10–12 ساعة\n\n10 شموع في العبوة\n\nاقتصادية ومنخفضة التكلفة\n\nمصنوعة من الستيارين الصديق للبيئة\n\nخالية من التلوث ولا تنتج دخانًا أسود\n\nالوصف:\nهذه الشمعة مثالية لمختلف احتياجات الإضاءة. مصنوعة من ستيرارين عالي الجودة وصديق للبيئة، توفر إضاءة مستقرة تصل إلى 10 ساعات دون دخان أسود. مناسبة للاستخدام اليومي والمناسبات الخاصة.\n\nيمكن إزالة الملصق البلاستيكي إذا لم يكن مطلوبًا.",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/cnoa4MJqdgT6CdlUlg6ZA0zTIfHEAkW61RYVud8c.png",
+        "price": 25000,
+        "stock": 999,
+        "views_count": 605,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp25,000.00",
+        "priceInCurrency": 25000,
+        "createdAt": "2024-08-27T10:01:14.000000Z",
+        "updatedAt": "2025-04-02T23:03:52.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "90"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "20",
+      "attributes": {
+        "name": "شمعة كريستال للعبادة",
+        "code": "BCSA",
+        "slug": "lilin-kristal-ibadah-altar",
+        "description": "شمعة كريستال للعبادة\n\nالمقاس: الارتفاع 11 سم | القطر 6 سم\n\n✨ المميزات\n\nمدة احتراق طويلة تصل إلى 12 ساعة\n\nتصميم أنيق مع ملمس رخامي\n\nصديقة للبيئة مصنوعة من شمع الستيارين عالي الجودة\n\nمتوفرة بعدة ألوان متنوعة\n\n🧾 المواد\n\nستيرارين ممتاز\n\n📏 الأبعاد\n\nالارتفاع: 11 سم\n\nالقطر: 6 سم\n\nالوزن: 256 غرام\n\n📌 وصف المنتج\n\nشمعة الكريستال من Million Candles تأتي بتصميم أنيق ومدة احتراق تصل حتى 12 ساعة.\nمناسبة تمامًا لتزيين المنازل أو خلق أجواء هادئة ومريحة.\nمصنوعة من ستيرارين صديق للبيئة، وتتوفر بعدة ألوان لتناسب احتياجاتك.\n\n✨ أضفها إلى سلة التسوق الآن واشعر بالفرق!\n\nملصق الاستيكر قابل للإزالة\n\nالكلمات المفتاحية:\nشموع عطرية الرياض، شموع عطرية جدة، شموع عطرية مكة، شموع عطرية المدينة المنورة، شموع عطرية الدمام، شموع عطرية القاهرة، شموع عطرية الإسكندرية، شموع عطرية دبي، شموع عطرية أبوظبي، شموع عطرية الشارقة، شموع عطرية الكويت، شموع عطرية الدوحة، شموع عطرية المنامة، شموع عطرية عمان، شموع عطرية بيروت، شموع عطرية إسطنبول، شموع عطرية الدار البيضاء، شموع عطرية الرباط، شموع عطرية الجزائر، شموع عطرية تونس",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/VvWg0QiicqEH8kQA1UtAddtwglT2KVZxphVR54of.png",
+        "price": 15000,
+        "stock": 999,
+        "views_count": 483,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp15,000.00",
+        "priceInCurrency": 15000,
+        "createdAt": "2024-08-27T10:02:45.000000Z",
+        "updatedAt": "2024-08-27T10:04:17.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "84"
+            },
+            {
+              "type": "documents",
+              "id": "85"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "21",
+      "attributes": {
+        "name": "Lilin Kristal Sedang",
+        "code": "BCM",
+        "slug": "lilin-kristal-sedang",
+        "description": "Lilin Kristal Warna Warni Tinggi 13cm Diameter 7cm\n\n- Tahan lama hingga 12 jam\n- Desain elegan dengan tekstur marble\n- Ramah lingkungan, terbuat dari stearin\n- Tersedia dalam berbagai macam warna\n\nBahan:\n- Stearin berkualitas tinggi\n\nUkuran:\n- Tinggi: 13 cm\n- Diameter: 6.5 cm\n- Berat: 256 gram\n\nLilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 12 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!\n\n*Sticker label dapat dilepas",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/KOJbxwmWaMY69HgH39zGYbWcoYVJ9tzYHL0ei5FP.png",
+        "price": 18000,
+        "stock": 999,
+        "views_count": 632,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp18,000.00",
+        "priceInCurrency": 18000,
+        "createdAt": "2025-01-23T09:07:20.000000Z",
+        "updatedAt": "2025-01-23T09:07:20.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "86"
+            },
+            {
+              "type": "documents",
+              "id": "87"
+            },
+            {
+              "type": "documents",
+              "id": "88"
+            },
+            {
+              "type": "documents",
+              "id": "89"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "22",
+      "attributes": {
+        "name": "Lilin Aromaterapi",
+        "code": "AROMA",
+        "slug": "lilin-aromaterapi",
+        "description": "Lilin Kristal Gelas Warna Putih Tinggi 6 cm Diameter 5 cm\n\n- Tahan lama hingga 1.5 jam\n- Desain elegan dengan tekstur marble\n- Ramah lingkungan, terbuat dari stearin\n- Tersedia dalam berbagai macam warna\n\nBahan:\n- Stearin berkualitas tinggi\n\nUkuran:\n- Tinggi: 6 cm\n- Diameter: 5 cm\n- Berat: 180 gram\n\nLilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 1.5 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!\n\n*Sticker label dapat dilepas\n\nlilin aromaterapi jogja, pabrik lilin, aromaterapi, jual stearin terdekat, million candles, jual lilin besar terdekat, toko stearin terdekat, logo lilin, aromaterapi toko lilin terdekat, soy wax, pabrik lilin terdekat",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/f1r7mWUW8UMuxmSbU5yAMpupGrCndx5WKLk7O76D.png",
+        "price": 17000,
+        "stock": 999,
+        "views_count": 1135,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp17,000.00",
+        "priceInCurrency": 17000,
+        "createdAt": "2025-03-18T11:45:34.000000Z",
+        "updatedAt": "2025-03-18T11:45:34.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "94"
+            },
+            {
+              "type": "documents",
+              "id": "95"
+            },
+            {
+              "type": "documents",
+              "id": "96"
+            },
+            {
+              "type": "documents",
+              "id": "97"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "23",
+      "attributes": {
+        "name": "Wadah Kaleng Aluminium Hitam",
+        "code": "WDH-HTM",
+        "slug": "wadah-kaleng-aluminium-hitam",
+        "description": "1. Ukuran : 100ml\nBahan : High Quality Aluminium\nTutup: Aluminium Flip Cap\nHarga : 8000/pc\n\n2. Ukuran : 120ml\nBahan : High Quality Aluminium\nTutup: Aluminium Flip Cap\n\nBlack Can (Warna Hitam Kaleng Tin Can)\n1. Ukuran : 100ml\nBahan : High Quality Aluminium\nTutup: Aluminium Flip Cap\n\n2. Ukuran : 120ml\nBahan : High Quality Aluminium\nTutup: Aluminium Flip Cap\n\nKeunggulan menggunakan Tin Can / Kaleng KACA DIMANA-MANA sebagai packaging anda:\n- High Quality aluminium material ( struktur molekulnya tahan dan kuat terhadap bahan kimia sehingga juga dapat digunakan sebagai wadah makanan dan minuman)\n- Tidak beracun / Poisonless and chemically resistance\n- Tidak korosif / Corrosive resistance",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/uR1Krq5m4hrVKEQNsZmg.png",
+        "price": 3,
+        "stock": 0,
+        "views_count": 23,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp3.00",
+        "priceInCurrency": 3,
+        "createdAt": "2025-09-17T10:39:41.000000Z",
+        "updatedAt": "2025-09-17T10:39:41.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "110"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "24",
+      "attributes": {
+        "name": "Tali Goni Tali Rami",
+        "code": "BNG-GONI",
+        "slug": "tali-goni-tali-rami",
+        "description": "Tali goni serbaguna terbuat dari serat alami berkualitas, ramah lingkungan, dan tahan lama. Cocok digunakan untuk berbagai kebutuhan seperti dekorasi, kerajinan tangan, packaging, ikatan barang, hingga hiasan acara rustic atau vintage.\nDengan tekstur kuat namun tetap fleksibel, tali goni memberikan sentuhan alami yang estetis dan fungsional.\n\nSpesifikasi:\nBahan: 100% serat goni alami\n\nWarna: Cokelat natural\nUkuran: 2mm / 4mm / 6mm\n\nPanjang: 10m, 50m, 100m\n\nRamah lingkungan & biodegradable\n\nKelebihan:\n✔️ Kuat dan tahan lama\n✔️ Multifungsi (kerajinan, dekorasi, packaging, pertanian)\n✔️ Tampilan alami & estetik\n✔️ Eco-friendly\n\n#TaliGoni #JuteRope #RusticDecor #DekorasiAlami #KerajinanTangan #CraftSupplies #PackagingUnik #EcoFriendly #SustainableLiving #DekorasiRustic #LilinDekorasi #HomeDecor #WeddingRustic",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/xyHzgU449B2tTrij3jet.png",
+        "price": 0,
+        "stock": 0,
+        "views_count": 17,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp0.00",
+        "priceInCurrency": 0,
+        "createdAt": "2025-09-17T10:42:57.000000Z",
+        "updatedAt": "2025-09-17T10:42:57.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "111"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "25",
+      "attributes": {
+        "name": "Cotton Candle Wick Thread",
+        "code": "KTN",
+        "slug": "cotton-candle-wick-thread",
+        "description": "Product Name: Cotton Candle Wick Thread\nMaterial: 100% Natural Cotton (unbleached, chemical-free)\nColor: Natural White\nForm: Rolled thread on paper spool\nSize: Adjustable (can be cut according to candle height)\nType: Flat/Braided Cotton Wick (tightly woven, heat-resistant, excellent wax absorption)\n\nKey Features:\n\n🔥 Eco-Friendly: Made from natural cotton fibers, biodegradable, and free from metals or harmful chemicals.\n\n🕯️ Stable Burning: Provides a steady flame with minimal smoke and no unpleasant odor.\n\n✂️ Easy to Use: Can be cut to any desired length; suitable for various candle types (paraffin, stearin, soy wax, beeswax).\n\n🌍 Multi-Purpose: Ideal for decorative candles, aromatherapy candles, birthday candles, emergency candles, and ritual/religious candles.\n\n🧵 Premium Quality: Strong braided structure that won’t break or unravel easily.\n\nTechnical Specifications:\n\nMaterial: 100% Cotton\n\nWeaving Type: Braided/Flat (ensures more stable burning)\n\nColor: Natural White\n\nApplication: Suitable for small to medium candle diameters (depending on wick thickness)\n\nAdvantages:\n\n✅ Cleaner and longer-lasting burn\n✅ Reduces excess black smoke\n✅ Safe for indoor use\n✅ Ensures neat and professional candle results\n\nPackaging:\n\nComes in spool roll form (as shown in the picture)\n\nAvailable in different weights/sizes (e.g., 100g, 250g, 500g – customizable upon request)",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/gLH3mvsDDSqB9inD6K4K.jpg",
+        "price": 1,
+        "stock": 999,
+        "views_count": 38,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp1.00",
+        "priceInCurrency": 1,
+        "createdAt": "2025-09-25T15:42:56.000000Z",
+        "updatedAt": "2025-09-25T15:44:01.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "112"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "26",
+      "attributes": {
+        "name": "Glass Candle Jar",
+        "code": "W-GLS",
+        "slug": "gelas-kaca-lilin-candle-jar",
+        "description": "Product Name: Glass Candle Jar\nSize:\n\nHeight: 6 cm\n\nDiameter: 5 cm\n\nKey Features:\n\n🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.\n\n🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.\n\n🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.\n\n🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.\n\n🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.\n\nAdvantages:\n\n✅ Provides a premium and professional look for candles\n✅ Perfect for weddings, birthdays, home decorations, or souvenirs\n✅ Compact size, easy to carry and place anywhere\n✅ Supports neat, long-lasting, and exclusive candle results\n\nApplications:\n\nAromatherapy candles\n\nWedding or event souvenir candles\n\nDecorative candles for homes & cafés\n\nDIY candle making",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/h2cgSYXUUtA2Eyg0SMI5.png",
+        "price": 5000,
+        "stock": 1003,
+        "views_count": 655,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp5,000.00",
+        "priceInCurrency": 5000,
+        "createdAt": "2025-09-26T02:41:21.000000Z",
+        "updatedAt": "2025-09-26T02:41:21.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "113"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "27",
+      "attributes": {
+        "name": "🕯️ شموع وردية وأرجوانية – عبوة من 4 (2 وردي + 2 أرجواني) – 10 سم",
+        "code": "KL10-MULTIPACK",
+        "slug": "tinggi-10-cm-diameter-23-cm-harga-grosir-10000",
+        "description": "تحتوي كل عبوة على 4 شموع (2 وردي + 2 أرجواني)، مغلفة بعناية في غلاف واقٍ. بارتفاع 10 سم وقطر 2.3 سم، تعتبر مثالية للزينة، الصلاة، المناسبات، أو الاستخدام اليومي.\n\nسعر الجملة: 10,000 روبية إندونيسية للعبوة.\n\nإنتاج المصنع مباشرة. متينة، قوية، وليس من السهل كسرها.\n\nمواصفات:\nالمحتوى: 4 شموع (2 وردي + 2 أرجواني)\n\nالارتفاع: 10 سم\n\nالقطر: 2.3 سم\n\nالحالة: جديدة\n\nالجودة: قوية ومتينة\n\nالوسوم (Tags):\nشموع وردية، شموع أرجوانية، شموع زينة، شموع جملة، شموع صلاة، شموع مناسبات، شموع متينة، شموع قوية، شموع ملونة، شموع 10 سم، شموع صغيرة، شموع مغلفة، شموع عالية الجودة، عبوة شموع، شموع بدون رائحة، شموع ديكور منزلي، شموع حفلات، شموع شمعية، شموع مصنع مباشر، عبوة 4 شموع.",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/Lvo1CjeF3r9kPz9yqTrQ.png",
+        "price": 10000,
+        "stock": 999,
+        "views_count": 245,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp10,000.00",
+        "priceInCurrency": 10000,
+        "createdAt": "2025-12-11T11:08:27.000000Z",
+        "updatedAt": "2025-12-11T11:08:27.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "114"
+            },
+            {
+              "type": "documents",
+              "id": "115"
+            },
+            {
+              "type": "documents",
+              "id": "116"
+            },
+            {
+              "type": "documents",
+              "id": "117"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "28",
+      "attributes": {
+        "name": "شمعة حمراء عمودية - حمض الستياريك وشمع النخيل",
+        "code": "RED-CHRISTMAS",
+        "slug": "red-christmas-candle",
+        "description": "شمعة حمراء عمودية - حمض الستياريك وشمع النخيل\n\nهذه الشمعة العمودية الحمراء النابضة بالحياة مصنوعة من مزيج فاخر من حمض الستياريك وشمع النخيل، مما يضمن احتراقًا نظيفًا وعمرًا طويلاً استثنائيًا.\n\nمثالية لـ:\n\nتزيين الحفلات أو المناسبات.\n\nخلق جو دافئ ورومانسي.\n\nمكمل للطقوس أو التأمل.\n\nمزايا المنتج:\n\nمواد صديقة للبيئة: تستخدم حمض الستياريك وشمع النخيل عالي الجودة.\n\nلون أحمر ساطع: صبغة حمراء عميقة جذابة ومتسقة.\n\nحجم متعدد الاستخدامات: قطر مثالي 5 سم مع ارتفاع يتراوح بين 10-25 سم (يرجى اختيار البديل).\n\nاقتصادية وتدوم طويلاً: وقت احتراق أطول مقارنة بشموع البارافين العادية.\n\nالمواصفات التفصيلية المواد: حمض الستياريك وشمع النخيل اللون: أحمر القطر: 5 سم الارتفاع: 10-25 سم (حسب البديل)\n\n#Hastags #شمعة_عمودية #شمعة_حمراء #شمعة_حمض_الستياريك #شمعة_شمع_النخيل #شمعة_تدوم_طويلاً #شمعة_علاج_عطري #تزيين_حفلات #مستلزمات_تأمل #شمعة_مخصصة #مركز_شموع_رخيصة",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/2RrfSom5qTFZztAIlivZ.png",
+        "price": 25000,
+        "stock": 999,
+        "views_count": 202,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp25,000.00",
+        "priceInCurrency": 25000,
+        "createdAt": "2025-12-12T06:23:33.000000Z",
+        "updatedAt": "2025-12-12T10:29:09.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "122"
+            },
+            {
+              "type": "documents",
+              "id": "123"
+            },
+            {
+              "type": "documents",
+              "id": "124"
+            },
+            {
+              "type": "documents",
+              "id": "125"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "29",
+      "attributes": {
+        "name": "شمعة كريستال رخامية من الستيارين (3 ساعات احتراق)",
+        "code": "SOFT-CANDLE",
+        "slug": "lilin-kristal-marble-stearin-3-jam-pembakaran",
+        "description": "شمعة كريستال رخامية من الستيارين (3 ساعات احتراق)\n\nارفع مستوى أجواء غرفتك مع شمعة كريستال رخامية من Million Candles. هذه الشمعة مصنوعة من ستيارين عالي الجودة 100%، وتقدم مزيجًا مثاليًا من الجمال الأنيق والاستدامة البيئية.\n\nبفضل الملمس الرخامي الفاخر، تعد هذه الشمعة خيارًا مثاليًا لـ:\n\nتزيين المناسبات الخاصة: حفلات الزفاف، أو العبادة، أو عشاء رسمي.\n\nخلق الهدوء: توفير جو مريح وهادئ في المنزل.\n\nالمزايا الرئيسية:\n\nتصميم أنيق: ملمس رخامي كريستالي فاخر.\n\nصديقة للبيئة: مصنوعة من الستيارين الطبيعي (قابل للتحلل بسهولة).\n\nتدوم طويلاً: قادرة على الاحتراق لمدة 3 ساعات كاملة.\n\nخيارات الألوان: متوفرة بمجموعة متنوعة من الألوان الزاهية.\n\nالمواصفات الموجزة:\n\nالمادة: ستيارين عالي الجودة\n\nالارتفاع: 8.5 سم | القطر: 3.5 سم\n\nالوزن: 354 جرام\n\nملاحظة: يمكن إزالة ملصق الملصق بسهولة.\n\nارفع مستوى ديكورك الآن!\n\n#Hastags #شمعةرخامية #شمعةكريستال #شمعةستيارين #شمعةصديقةللبيئة #ديكورأنيق #شمعةزفاف #شمعةعبادة #إضاءة #MillionCandles #شمعة3ساعات",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/Rl0yR43lWrlRJYxNANvp.jpeg",
+        "price": 1,
+        "stock": 999,
+        "views_count": 209,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp1.00",
+        "priceInCurrency": 1,
+        "createdAt": "2025-12-12T08:04:57.000000Z",
+        "updatedAt": "2025-12-12T10:03:19.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "128"
+            },
+            {
+              "type": "documents",
+              "id": "129"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "30",
+      "attributes": {
+        "name": null,
+        "code": "KL10-BLUE",
+        "slug": "lilin-kristal-marbel-warna-biru-95cm-x-25cm",
+        "description": null,
+        "thumbnail": "https://cdn.souvenirlilin.id/images/50eCBo1TAP5ofiEMFrIA.jpeg",
+        "price": 5000,
+        "stock": 999,
+        "views_count": 82,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp5,000.00",
+        "priceInCurrency": 5000,
+        "createdAt": "2025-12-12T11:02:44.000000Z",
+        "updatedAt": "2025-12-12T11:02:45.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "130"
+            },
+            {
+              "type": "documents",
+              "id": "131"
+            },
+            {
+              "type": "documents",
+              "id": "132"
+            },
+            {
+              "type": "documents",
+              "id": "133"
+            },
+            {
+              "type": "documents",
+              "id": "134"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "31",
+      "attributes": {
+        "name": null,
+        "code": "BCM-ORANGE",
+        "slug": "lilin-kristal-sedang-warna-oranye-tahan-hingga-12-jam",
+        "description": null,
+        "thumbnail": "https://cdn.souvenirlilin.id/images/gtGBKIlIyg1PATH9UwkR.jpeg",
+        "price": 15000,
+        "stock": 9999,
+        "views_count": 206,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp15,000.00",
+        "priceInCurrency": 15000,
+        "createdAt": "2025-12-12T14:16:01.000000Z",
+        "updatedAt": "2025-12-12T14:16:01.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "135"
+            },
+            {
+              "type": "documents",
+              "id": "136"
+            },
+            {
+              "type": "documents",
+              "id": "137"
+            },
+            {
+              "type": "documents",
+              "id": "138"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "32",
+      "attributes": {
+        "name": "شمعة ديكور بألوان وحجم مخصصين ممتازة (24 سم)",
+        "code": "ADVENT-4BTG",
+        "slug": "lilin-dekoratif-custom-warna-ukuran-premium-24cm",
+        "description": "شمعة ديكور بألوان وحجم مخصصين ممتازة (24 سم)\n\nشمعة ديكور بجودة ممتازة يمكنك طلبها بألوان مخصصة! اختر مجموعات الألوان التي تريدها من: الوردي، البنفسجي، الأخضر، الأزرق، الأصفر، والأسود.\n\nتحتوي المجموعة على 4 شموع، ارتفاع مثالي 24 سم، وقطر 3 سم. مغلفة بالبلاستيك للحفاظ على نظافتها وأناقتها. مناسبة لديكور الغرف، المناسبات الخاصة، العبادة، أعياد الميلاد، أو احتياجاتك اليومية.\n\nالسعر: 55,000 روبية (تحصل على 4 شموع)\n\nمباشرة من المصنع. مصنوعة بجودة تدوم طويلاً، متينة، وليس من السهل كسرها.\n\nمواصفات المنتج:\nالمحتوى: 4 شموع (حرية اختيار تركيبة الألوان)\n\nالألوان المتوفرة: الوردي، البنفسجي، الأخضر، الأزرق، الأصفر، الأسود\n\nالارتفاع: 24 سم\n\nالقطر: 3 سم\n\nالجودة: تدوم طويلاً ومتينة\n\nالوسوم (Tagar):\nشمعجملة شمعديكور شمعملون شمعمخصص شمعطويل شمع24سم شمعقطر3سم شمععلبة شمععبادة شمععيدميلاد شمعديكوري شمعرخيص شمعممتاز شمع55ألف شمعأسود شمع4حبات",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/fbuZtjRagKH34a5Q3xnT.png",
+        "price": 55000,
+        "stock": 999,
+        "views_count": 245,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp55,000.00",
+        "priceInCurrency": 55000,
+        "createdAt": "2025-12-14T09:06:31.000000Z",
+        "updatedAt": "2025-12-14T09:12:14.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "139"
+            },
+            {
+              "type": "documents",
+              "id": "140"
+            },
+            {
+              "type": "documents",
+              "id": "141"
+            },
+            {
+              "type": "documents",
+              "id": "142"
+            },
+            {
+              "type": "documents",
+              "id": "143"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "products",
+      "id": "33",
+      "attributes": {
+        "name": "شمعة عمودية بيضاء جامبو فاخرة (ارتفاع 30 سم، تدوم لأكثر من 12 ساعة)",
+        "code": "RED-PILLAR",
+        "slug": "jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam",
+        "description": "شمعة عمودية بيضاء جامبو فاخرة (ارتفاع 30 سم، تدوم لأكثر من 12 ساعة)\n\nهل تبحث عن شمعة عمودية سميكة متينة للغاية واقتصادية؟ شمعتنا العمودية البيضاء الجامبو هي الحل الأمثل لاحتياجات الديكور والعبادة والأعمال!\n\nتم تصميم هذه الشمعة بحجم كبير: ارتفاع 30 سم و قطر 5 سم، مما يضمن حضوراً بارزاً في أي مكان. مصنوعة من مواد عالية الجودة، نضمن أن هذه الشمعة تدوم مشتعلة بثبات لأكثر من 12 ساعة متواصلة! مناسبة للمناسبات الطويلة مثل احتفالات الكريسماس، حفلات الزفاف، الأحداث الكبرى، أو الطقوس الدينية.\n\nنقدم أفضل أسعار الجملة مباشرة من المصنع.\n\n🔥 فرصة ذهبية للموزعين!\nاجعل هذا المنتج مصدر دخلك الرئيسي! بفضل جودتنا الممتازة وسعر المصنع التنافسي (فقط 30,000 روبية للقطعة)، لديك فرصة للحصول على هامش ربح يصل إلى 30% عند إعادة البيع. هذا المنتج سريع الحركة، ومطلوب لتزيين المقاهي، الفنادق، الكنائس، والاحتفالات الأخرى.\n\nاشتر الآن، استمتع بالجودة، واجني الأرباح!\n\nالمواصفات التفصيلية:\nالنموذج: شمعة عمودية (Pillar Candle)\n\nاللون: أبيض ناصع (محايد)\n\nالحجم: ارتفاع 30 سم | قطر 5 سم\n\nمدة الاشتعال: أكثر من 12 ساعة (تدوم طويلاً)\n\nالسعر بالجملة: 30,000 روبية للقطعة\n\nمناسبة لـ: الديكور الأنيق، المراسم الدينية، الطوارئ، إعادة البيع (الموزعين).\n\nالوسوم (Tagar):\nشمعجملة شمععمودي شمعابيض شمعجامبو شمع30سم شمع5سم شمعطويلالامد شمعمتين شمعاقتصادى شمعالموزع فرصتكمكسب شمععبادة شمعديكور شمعفنادق شمعزفاف شمعمناسبات",
+        "thumbnail": "https://cdn.souvenirlilin.id/images/7g0sQMTet6QaMxrz0Uro.png",
+        "price": 30000,
+        "stock": 999,
+        "views_count": 360,
+        "amount_sold": 0,
+        "product_reviews": [],
+        "product_variants": [],
+        "variant_combinations": [],
+        "formattedPrice": "Rp30,000.00",
+        "priceInCurrency": 30000,
+        "createdAt": "2025-12-14T09:37:06.000000Z",
+        "updatedAt": "2025-12-14T09:37:08.000000Z",
+        "deletedAt": null
+      },
+      "relationships": {
+        "documents": {
+          "data": [
+            {
+              "type": "documents",
+              "id": "144"
+            },
+            {
+              "type": "documents",
+              "id": "145"
+            },
+            {
+              "type": "documents",
+              "id": "146"
+            },
+            {
+              "type": "documents",
+              "id": "147"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "type": "documents",
+      "id": "148",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/K1LZsLeqliv3ZDDkADa0.png",
+        "createdAt": "2026-05-30T05:06:12.000000Z",
+        "updatedAt": "2026-05-30T05:06:12.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/148/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/148/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/148/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/148/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/148"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "149",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/CUZESyJFMl602cOO5AJ3.png",
+        "createdAt": "2026-05-30T05:06:19.000000Z",
+        "updatedAt": "2026-05-30T05:06:19.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/149/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/149/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/149/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/149/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/149"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "150",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/FzlIqVIjfP92ZlVH6ZD9.png",
+        "createdAt": "2026-05-30T05:06:22.000000Z",
+        "updatedAt": "2026-05-30T05:06:22.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/150/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/150/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/150/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/150/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/150"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "151",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/44flvY0ldIICu2ZmBuz5.png",
+        "createdAt": "2026-05-30T05:06:38.000000Z",
+        "updatedAt": "2026-05-30T05:06:38.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/151/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/151/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/151/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/151/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/151"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "153",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/e36OiC6WoohA6PC260d1.jpeg",
+        "createdAt": "2026-05-30T05:06:45.000000Z",
+        "updatedAt": "2026-05-30T05:06:45.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/153/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/153/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/153/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/153/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/153"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "156",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/BPLtzRwdFEJC4wc6Ksg3.jpeg",
+        "createdAt": "2026-05-30T05:06:45.000000Z",
+        "updatedAt": "2026-05-30T05:06:45.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/156/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/156/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/156/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/156/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/156"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "157",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/btKIHahPC8fz8k3q5aOX.png",
+        "createdAt": "2026-05-30T05:12:37.000000Z",
+        "updatedAt": "2026-05-30T05:12:37.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/157/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/157/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/157/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/157/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/157"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "158",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/rQ4VXeqjBKVTSpna3tFp.png",
+        "createdAt": "2026-05-30T05:12:37.000000Z",
+        "updatedAt": "2026-05-30T05:12:37.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/158/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/158/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/158/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/158/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/158"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "159",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/6sSRmfNCZGF2U7lVKlrb.png",
+        "createdAt": "2026-05-30T05:12:38.000000Z",
+        "updatedAt": "2026-05-30T05:12:38.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/159/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/159/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/159/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/159/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/159"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "160",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/6GEUH3tN3iSpXanhZhpY.png",
+        "createdAt": "2026-05-30T05:12:40.000000Z",
+        "updatedAt": "2026-05-30T05:12:40.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/160/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/160/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/160/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/160/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/160"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "74",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/sdpU54JeOjnvFCGmjcvKNBz7aXVsJKyBjxH8U9Yn.png",
+        "createdAt": "2025-01-20T10:27:19.000000Z",
+        "updatedAt": "2025-04-02T13:35:38.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/74/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/74/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/74/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/74/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/74"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "75",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/V3kq1X85NIuiH4lhlsGrPpuaQjbG932lKdjWjHFe.png",
+        "createdAt": "2025-01-20T10:50:34.000000Z",
+        "updatedAt": "2025-04-02T13:35:35.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/75/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/75/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/75/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/75/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/75"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "76",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/1Y7uwwXXXYrElRF3e3SqAJRVsaFomSO1L8ZROdrY.png",
+        "createdAt": "2025-01-20T10:50:34.000000Z",
+        "updatedAt": "2025-04-02T13:35:32.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/76/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/76/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/76/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/76/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/76"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "77",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/7gcoPpgX1AHZPo1qa0O8QobUqZgqULmYJ478kpKz.png",
+        "createdAt": "2025-01-20T10:50:34.000000Z",
+        "updatedAt": "2025-04-02T13:35:33.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/77/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/77/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/77/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/77/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/77"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "78",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/detvotI2ej6EClc6VkxQIjY4cp4IZK0ROjgKt8ou.png",
+        "createdAt": "2025-01-20T10:51:05.000000Z",
+        "updatedAt": "2025-04-02T13:35:36.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/78/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/78/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/78/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/78/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/78"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "79",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/hhBzVOaocy7oNAaUzds3DZipzoAFgIUDhdPtoRCy.png",
+        "createdAt": "2025-01-20T10:51:05.000000Z",
+        "updatedAt": "2025-04-02T13:35:37.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/79/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/79/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/79/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/79/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/79"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "99",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/n8wga3XsxrTNyMjDX9KrtQr3Jn8BilbvntfdUmPm.png",
+        "createdAt": "2025-04-02T12:47:17.000000Z",
+        "updatedAt": "2025-04-02T13:35:38.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/99/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/99/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/99/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/99/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/99"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "126",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/gSosc5OE1JKQxSML96tS.png",
+        "createdAt": "2025-12-12T06:48:44.000000Z",
+        "updatedAt": "2025-12-12T06:48:44.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/126/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/126/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/126/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/126/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/126"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "161",
+      "attributes": {
+        "filename": "http://api.souvenirlilin.id/storage/images/N5CPXM8fwJwjueNiUip2.webp",
+        "createdAt": "2026-09-27T07:48:07.000000Z",
+        "updatedAt": "2026-09-27T07:48:07.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/161/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/161/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/161/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/161/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/161"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "82",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/KI0vKsrVUpcxjYg7fOoYgrFBEdSJH8cdvlEuAClD.png",
+        "createdAt": "2025-01-23T08:54:09.000000Z",
+        "updatedAt": "2025-04-02T13:35:34.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/82/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/82/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/82/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/82/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/82"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "90",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/cnoa4MJqdgT6CdlUlg6ZA0zTIfHEAkW61RYVud8c.png",
+        "createdAt": "2025-01-23T09:10:50.000000Z",
+        "updatedAt": "2025-04-02T13:35:36.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/90/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/90/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/90/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/90/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/90"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "84",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/VvWg0QiicqEH8kQA1UtAddtwglT2KVZxphVR54of.png",
+        "createdAt": "2025-01-23T08:58:09.000000Z",
+        "updatedAt": "2025-04-02T13:35:35.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/84/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/84/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/84/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/84/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/84"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "85",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/zFDM711CG031BkfAVYLYu44SqH9lVcjOE9MHFL4M.png",
+        "createdAt": "2025-01-23T08:58:09.000000Z",
+        "updatedAt": "2025-04-02T13:35:39.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/85/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/85/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/85/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/85/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/85"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "86",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/KOJbxwmWaMY69HgH39zGYbWcoYVJ9tzYHL0ei5FP.png",
+        "createdAt": "2025-01-23T09:07:21.000000Z",
+        "updatedAt": "2025-04-02T13:35:34.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/86/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/86/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/86/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/86/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/86"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "87",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/YwFMXtwsIxPesejwYfrF6Y7iEEJ4ZMP51dbCUSUR.png",
+        "createdAt": "2025-01-23T09:07:22.000000Z",
+        "updatedAt": "2025-04-02T13:35:36.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/87/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/87/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/87/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/87/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/87"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "88",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/4dKGpsC4yZRZH7BZhoZVOuiDzzzCLkRXW4zwHJeO.png",
+        "createdAt": "2025-01-23T09:07:22.000000Z",
+        "updatedAt": "2025-04-02T13:35:32.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/88/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/88/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/88/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/88/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/88"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "89",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/UgYzgWyCeftZ0pVWT7SxDTwthStsSwgXwxZ7xB1I.png",
+        "createdAt": "2025-01-23T09:07:22.000000Z",
+        "updatedAt": "2025-04-02T13:35:35.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/89/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/89/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/89/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/89/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/89"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "94",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/f1r7mWUW8UMuxmSbU5yAMpupGrCndx5WKLk7O76D.png",
+        "createdAt": "2025-03-18T11:45:35.000000Z",
+        "updatedAt": "2025-04-02T13:35:37.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/94/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/94/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/94/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/94/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/94"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "95",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/2q7vvME9YchmrjnsHP6SEdRBGHXo44tGm86sYzje.png",
+        "createdAt": "2025-03-18T11:45:35.000000Z",
+        "updatedAt": "2025-04-02T13:35:32.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/95/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/95/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/95/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/95/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/95"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "96",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/UBW09bWKkdCo3rrmaQ3iwIVYfUsGshjhbnGFIep0.png",
+        "createdAt": "2025-03-18T11:45:35.000000Z",
+        "updatedAt": "2025-04-02T13:35:35.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/96/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/96/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/96/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/96/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/96"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "97",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/EC3i9sDeXtj23nBzlQjM1yh6URBgpNKJdgyhNLIu.jpg",
+        "createdAt": "2025-03-18T11:45:35.000000Z",
+        "updatedAt": "2025-04-02T13:35:33.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/97/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/97/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/97/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/97/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/97"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "110",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/uR1Krq5m4hrVKEQNsZmg.png",
+        "createdAt": "2025-09-17T10:39:42.000000Z",
+        "updatedAt": "2025-09-17T10:39:42.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/110/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/110/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/110/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/110/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/110"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "111",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/xyHzgU449B2tTrij3jet.png",
+        "createdAt": "2025-09-17T10:42:58.000000Z",
+        "updatedAt": "2025-09-17T10:42:58.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/111/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/111/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/111/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/111/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/111"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "112",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/gLH3mvsDDSqB9inD6K4K.jpg",
+        "createdAt": "2025-09-25T15:44:03.000000Z",
+        "updatedAt": "2025-09-25T15:44:03.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/112/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/112/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/112/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/112/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/112"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "113",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/h2cgSYXUUtA2Eyg0SMI5.png",
+        "createdAt": "2025-09-26T02:42:40.000000Z",
+        "updatedAt": "2025-09-26T02:42:40.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/113/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/113/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/113/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/113/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/113"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "114",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/Lvo1CjeF3r9kPz9yqTrQ.png",
+        "createdAt": "2025-12-11T11:09:42.000000Z",
+        "updatedAt": "2025-12-11T11:09:42.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/114/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/114/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/114/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/114/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/114"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "115",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/RRSwzoqkhGeE9XMClLRl.png",
+        "createdAt": "2025-12-11T11:09:43.000000Z",
+        "updatedAt": "2025-12-11T11:09:43.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/115/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/115/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/115/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/115/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/115"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "116",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/BiBmBgasjY2xt3osjCfM.png",
+        "createdAt": "2025-12-11T11:09:43.000000Z",
+        "updatedAt": "2025-12-11T11:09:43.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/116/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/116/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/116/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/116/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/116"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "117",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/Z0n2N1xfFdlVu6fQ4XFc.png",
+        "createdAt": "2025-12-11T11:09:43.000000Z",
+        "updatedAt": "2025-12-11T11:09:43.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/117/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/117/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/117/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/117/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/117"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "122",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/2RrfSom5qTFZztAIlivZ.png",
+        "createdAt": "2025-12-12T06:23:37.000000Z",
+        "updatedAt": "2025-12-12T06:23:37.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/122/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/122/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/122/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/122/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/122"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "123",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/MbWLxae4Jt06Mhfi493g.png",
+        "createdAt": "2025-12-12T06:23:37.000000Z",
+        "updatedAt": "2025-12-12T06:23:37.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/123/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/123/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/123/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/123/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/123"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "124",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/M3BfrSr1psKV6paraPZR.png",
+        "createdAt": "2025-12-12T06:23:38.000000Z",
+        "updatedAt": "2025-12-12T06:23:38.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/124/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/124/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/124/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/124/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/124"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "125",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/Ohu9Z2Dy8sxWtrbzlaEE.png",
+        "createdAt": "2025-12-12T06:23:40.000000Z",
+        "updatedAt": "2025-12-12T06:23:40.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/125/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/125/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/125/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/125/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/125"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "128",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/Rl0yR43lWrlRJYxNANvp.jpeg",
+        "createdAt": "2025-12-12T08:05:00.000000Z",
+        "updatedAt": "2025-12-12T08:05:00.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/128/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/128/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/128/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/128/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/128"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "129",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/pz7qMpEMeAKxuCJWxNlQ.jpeg",
+        "createdAt": "2025-12-12T08:05:00.000000Z",
+        "updatedAt": "2025-12-12T08:05:00.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/129/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/129/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/129/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/129/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/129"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "130",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/50eCBo1TAP5ofiEMFrIA.jpeg",
+        "createdAt": "2025-12-12T11:02:47.000000Z",
+        "updatedAt": "2025-12-12T11:02:47.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/130/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/130/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/130/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/130/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/130"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "131",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/WMnu7i9LeIk8j5ePgUlg.jpeg",
+        "createdAt": "2025-12-12T11:02:48.000000Z",
+        "updatedAt": "2025-12-12T11:02:48.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/131/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/131/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/131/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/131/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/131"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "132",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/bBetaPi3y6nvlI4HFESc.jpeg",
+        "createdAt": "2025-12-12T11:02:48.000000Z",
+        "updatedAt": "2025-12-12T11:02:48.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/132/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/132/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/132/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/132/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/132"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "133",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/8bopiS94YBEOpJfhrQZG.jpeg",
+        "createdAt": "2025-12-12T11:02:48.000000Z",
+        "updatedAt": "2025-12-12T11:02:48.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/133/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/133/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/133/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/133/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/133"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "134",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/bnpDellw5PuXAFReJI7T.jpeg",
+        "createdAt": "2025-12-12T11:02:48.000000Z",
+        "updatedAt": "2025-12-12T11:02:48.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/134/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/134/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/134/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/134/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/134"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "135",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/gtGBKIlIyg1PATH9UwkR.jpeg",
+        "createdAt": "2025-12-12T14:16:04.000000Z",
+        "updatedAt": "2025-12-12T14:16:04.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/135/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/135/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/135/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/135/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/135"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "136",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/2GGHkqX0zDmC1j8aFM85.jpeg",
+        "createdAt": "2025-12-12T14:16:06.000000Z",
+        "updatedAt": "2025-12-12T14:16:06.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/136/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/136/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/136/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/136/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/136"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "137",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/IQCUDALxWgG8jshkWZ8K.jpeg",
+        "createdAt": "2025-12-12T14:16:06.000000Z",
+        "updatedAt": "2025-12-12T14:16:06.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/137/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/137/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/137/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/137/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/137"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "138",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/OG7yOJQOx6Q1KSrl2tSo.jpeg",
+        "createdAt": "2025-12-12T14:16:06.000000Z",
+        "updatedAt": "2025-12-12T14:16:06.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/138/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/138/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/138/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/138/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/138"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "139",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/fbuZtjRagKH34a5Q3xnT.png",
+        "createdAt": "2025-12-14T09:06:33.000000Z",
+        "updatedAt": "2025-12-14T09:06:33.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/139/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/139/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/139/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/139/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/139"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "140",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/VNquXsg4RXEjPnG7W9Mm.png",
+        "createdAt": "2025-12-14T09:06:34.000000Z",
+        "updatedAt": "2025-12-14T09:06:34.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/140/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/140/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/140/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/140/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/140"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "141",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/oouJ1W0todIforHVENwx.png",
+        "createdAt": "2025-12-14T09:06:34.000000Z",
+        "updatedAt": "2025-12-14T09:06:34.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/141/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/141/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/141/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/141/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/141"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "142",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/5wP05CxPeIkchFbNKWm1.png",
+        "createdAt": "2025-12-14T09:06:34.000000Z",
+        "updatedAt": "2025-12-14T09:06:34.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/142/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/142/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/142/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/142/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/142"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "143",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/ghIf2jcjrmmznqXKy5PS.png",
+        "createdAt": "2025-12-14T09:06:35.000000Z",
+        "updatedAt": "2025-12-14T09:06:35.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/143/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/143/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/143/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/143/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/143"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "144",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/7g0sQMTet6QaMxrz0Uro.png",
+        "createdAt": "2025-12-14T09:37:12.000000Z",
+        "updatedAt": "2025-12-14T09:37:12.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/144/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/144/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/144/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/144/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/144"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "145",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/7TEspigQCUA0uAwJx0cr.png",
+        "createdAt": "2025-12-14T09:37:12.000000Z",
+        "updatedAt": "2025-12-14T09:37:12.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/145/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/145/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/145/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/145/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/145"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "146",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/wEQQVhIlNW1JVbCwea9r.png",
+        "createdAt": "2025-12-14T09:37:13.000000Z",
+        "updatedAt": "2025-12-14T09:37:13.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/146/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/146/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/146/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/146/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/146"
+      }
+    },
+    {
+      "type": "documents",
+      "id": "147",
+      "attributes": {
+        "filename": "https://cdn.souvenirlilin.id/images/CGBRPLYhN6XpNWKOH5R9.png",
+        "createdAt": "2025-12-14T09:37:13.000000Z",
+        "updatedAt": "2025-12-14T09:37:13.000000Z"
+      },
+      "relationships": {
+        "documentable_type": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/147/documentable-type",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/147/relationships/documentable-type"
+          }
+        },
+        "documentable_id": {
+          "links": {
+            "related": "https://api.souvenirlilin.id/api/v1/documents/147/documentable-id",
+            "self": "https://api.souvenirlilin.id/api/v1/documents/147/relationships/documentable-id"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.souvenirlilin.id/api/v1/documents/147"
+      }
+    }
+  ]
+}
