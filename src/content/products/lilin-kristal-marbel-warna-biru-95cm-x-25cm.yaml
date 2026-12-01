@@ -7,7 +7,12 @@ order: 21
 code: KL10-BLUE
 price: 5000
 stock: 999
-images: []
+images:
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/01.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/02.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/03.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/04.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/05.webp
 i18n:
   id:
     name: Lilin Kristal Marbel Warna Biru - 9.5cm x 2.5cm

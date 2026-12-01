@@ -7,7 +7,11 @@ order: 22
 code: BCM-ORANGE
 price: 15000
 stock: 9999
-images: []
+images:
+  - ../../assets/products/lilin-kristal-sedang-warna-oranye-tahan-hingga-12-jam/01.webp
+  - ../../assets/products/lilin-kristal-sedang-warna-oranye-tahan-hingga-12-jam/02.webp
+  - ../../assets/products/lilin-kristal-sedang-warna-oranye-tahan-hingga-12-jam/03.webp
+  - ../../assets/products/lilin-kristal-sedang-warna-oranye-tahan-hingga-12-jam/04.webp
 i18n:
   id:
     name: Lilin Kristal Sedang Warna Oranye Tahan Hingga 12 Jam
