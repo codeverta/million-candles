@@ -1,16 +1,26 @@
-# Lilin Kristal Marbel Warna Biru - 9.5cm x 2.5cm
+# Lilin Kristal Marbel Warna Biru 9.5cm x 2.5cm
 # URL: /products/lilin-kristal-marbel-warna-biru-95cm-x-25cm (nama file = slug, jangan diganti tanpa redirect)
 # order: urutan di daftar produk (kecil = duluan). price dalam IDR.
 # images: path relatif ke file ini, urutan = urutan tampil.
-# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+# video: opsional; src di public/, poster di src/assets.
+# i18n.id wajib; bahasa lain opsional (kosong: en, lalu id).
 order: 21
 code: KL10-BLUE
 price: 5000
 stock: 999
-images: []
+images:
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/01.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/02.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/03.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/04.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/05.webp
+video:
+  src: /videos/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm.mp4
+  poster: ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/poster.webp
+  duration: 17
 i18n:
   id:
-    name: Lilin Kristal Marbel Warna Biru - 9.5cm x 2.5cm
+    name: Lilin Kristal Marbel Warna Biru 9.5cm x 2.5cm
     description: |-
       Lilin Kristal Marbel Warna Biru - 9.5cm x 2.5cm
 
@@ -25,21 +35,45 @@ i18n:
       - Tekstur: Tekstur unik seperti kristal, menambah elemen dekoratif pada koleksi lilin Anda.
       - Paket: Terdiri dari dua lilin, menggandakan keindahan dan cahayanya.
 
-
       Mengapa Anda Harus Membeli:
       - Desain Elegan: Tekstur seperti kristal biru menawarkan tampilan yang canggih dan mempercantik dekorasi.
       - Tahan Lama: Nikmati waktu pembakaran yang panjang, ideal untuk acara spesial atau penggunaan sehari-hari.
       - Bahan Berkualitas: Terbuat dari stearin premium, memastikan pembakaran yang bersih dan konsisten.
       - Buatan Tangan: Dibuat dengan bangga oleh UMKM Indonesia, mendukung pengrajin lokal.
 
-
       Cocok Untuk:
-
       - Pecinta dekorasi rumah
       - Acara spesial seperti ibadah, pernikahan dan pesta
       - Hadiah untuk teman dan keluarga
       - Menciptakan suasana yang tenang dan santai
 
-      *Bisa pesan tanpa sticker label
+      *Sticker label dapat dilepas
+  en:
+    name: Blue Marble Crystal Candle 9.5cm x 2.5cm
+    description: |-
+      Blue Marble Crystal Candle - 9.5cm x 2.5cm
 
-      lilin aromaterapi jogja, pabrik lilin, aromaterapi, jual stearin terdekat, million candles, jual lilin besar terdekat, toko stearin terdekat, logo lilin, aromaterapi toko lilin terdekat, soy wax, pabrik lilin terdekat
+      Description:
+      At 9.5cm high and 2.5cm in diameter, this candle is perfect for adding a touch of elegance to any room. The alluring blue color and unique crystal-like texture make it an attractive decoration choice.
+
+      Features:
+      - Size: Height 9.5cm and diameter 2.5cm.
+      - Color: Bright blue, ideal for creating a calming atmosphere.
+      - Material: Made of high quality stearin, ensuring long-lasting burning.
+      - Burn Time: Designed to burn longer, providing hours of illumination.
+      - Texture: Unique crystal-like texture, adds a decorative element to your candle collection.
+      - Package: Consists of two candles, doubling the beauty and light.
+
+      Why You Should Buy:
+      - Elegant Design: The blue crystal-like texture offers a sophisticated look and enhances the decoration.
+      - Long Lasting: Enjoy long burn time, ideal for special occasions or everyday use.
+      - Quality Material: Made from premium stearin, ensuring burning.
+      - Handmade: Proudly made by Indonesian MSMEs, supporting local craftsmen.
+
+      Suitable For:
+      - Home decoration lover
+      - Special events such as worship, weddings and parties
+      - Gifts for friends and family
+      - Create a calm and relaxing atmosphere
+
+      *Label stickers can be removed

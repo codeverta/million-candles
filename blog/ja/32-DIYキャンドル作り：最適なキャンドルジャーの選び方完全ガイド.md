@@ -1,6 +1,7 @@
 ---
 title: "DIYキャンドル作り：最適なキャンドルジャーの選び方完全ガイド"
 date: "2025-11-13"
+image: "/Million-Candles/Lilin MT/IMG_9642.webp"
 desc: "DIYキャンドル作りを成功させる鍵はジャー選び！素材、サイズ、安全性、デザイン…最適なキャンドルジャーを見つけるための完全ガイド。Souvenirlilin.idで理想のジャーを見つけよう！"
 tags: "DIYキャンドル, キャンドルジャー, キャンドル作り, アロマキャンドル, Souvenirlilin.id"
 ---

@@ -2,6 +2,7 @@
 
 title: "Rekomendasi Tempat Jual Lilin di Kota Banda Aceh Terlengkap dan Terpercaya untuk Berbagai Kebutuhan"
 date: "2025-12-15"
+image: "/Million-Candles/Lilin MT/3.webp"
 desc: "Rekomendasi tempat jual lilin di Kota Banda Aceh untuk kebutuhan ibadah, dekorasi, darurat, dan souvenir dengan pilihan lengkap dan tips membeli."
 tags: "jual lilin banda aceh, toko lilin aceh, lilin ibadah aceh, lilin dekorasi aceh"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Eksport Barang Bawah USD 5,000: Panduan Lengkap PEB Bukan Prioriti"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Pelajari prosedur eksport barang bernilai bawah USD 5,000 (PEB Bukan Prioriti) langkah demi langkah.  Mudah, ringkas, dan patuh undang-undang! Tingkatkan jualan global anda hari ini!"
 tags: "eksport, PEB, eksport kecil, prosedur eksport, perdagangan antarabangsa"
 ---

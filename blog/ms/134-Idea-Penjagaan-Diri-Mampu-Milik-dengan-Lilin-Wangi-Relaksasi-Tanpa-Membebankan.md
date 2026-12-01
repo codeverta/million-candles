@@ -1,6 +1,7 @@
 ---
 title: "Idea Penjagaan Diri Mampu Milik dengan Lilin Wangi: Relaksasi Tanpa Membebankan"
 date: "2025-10-29"
+image: "/Million-Candles/Lilin-Gelas-Biru/3.webp"
 desc: "Temui idea penjagaan diri yang mampu milik dengan lilin wangi! Relaksasi di rumah tak perlu mahal. Cipta suasana tenang & nikmati momen istimewa. #selfcare #lilinwangi"
 tags: "Penjagaan Diri, Lilin Wangi, Mampu Milik, Relaksasi, Aromaterapi"
 ---

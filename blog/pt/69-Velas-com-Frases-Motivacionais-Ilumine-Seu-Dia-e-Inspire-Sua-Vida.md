@@ -1,6 +1,7 @@
 ---
 title: "Velas com Frases Motivacionais: Ilumine Seu Dia e Inspire Sua Vida"
 date: "2025-12-05"
+image: "/Million-Candles/Lilin TL Hitam/3.webp"
 desc: "Descubra a magia das velas com frases motivacionais! Ilumine seu ambiente, inspire-se e encontre a motivação diária. Perfeito para presentear e decorar!"
 tags: "velas motivacionais, frases inspiradoras, decoração com velas, presentes criativos, souvenirlilin.id"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Velas para Casas de Luxo Modernas: Guia Completo para Elegância e Sofisticação"
 date: "2025-12-02"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Ilumine sua casa de luxo com velas! Descubra os aromas e designs perfeitos para criar ambientes sofisticados e acolhedores. Visite souvenirlilin.id."
 tags: "velas de luxo, decoração de interiores, casas modernas, aromas para casa, design de velas"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Prosedur Eksport Import Barang Pameran dengan ATA Carnet"
 date: "2025-10-21"
+image: "/Million-Candles/Lilin MT/3.webp"
 desc: "Eksport import barang pameran? ATA Carnet permudah! Ketahui prosedur lengkap, kelebihan, & tips sukses pameran antarabangsa. Elak masalah kastam & jimat kos!"
 tags: "ATA Carnet, Eksport Import Pameran, Pameran Antarabangsa, Prosedur Kastam, Trade Show"
 ---

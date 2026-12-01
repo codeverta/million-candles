@@ -1,6 +1,7 @@
 ---
 title: "Velas Repelentes de Mosquitos Naturais: A Solução Eficaz e Ecológica"
 date: "2025-11-18"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Descubra as melhores velas repelentes de mosquitos naturais. Proteja-se com segurança e sem químicos! Aprenda a escolher e fazer suas próprias velas ecológicas."
 tags: "Velas Repelentes, Mosquitos, Repelente Natural, Citronela, Souvenir de Velas"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Why Choose Handmade Candles: A Deeper Dive into Quality and Craftsmanship"
 date: "2025-09-28"
+image: "/Million-Candles/Lilin MK/2.webp"
 desc: "Discover the compelling reasons to choose handmade candles over mass-produced options. Explore superior quality, unique artistry, and sustainable practices."
 tags: "Handmade Candles, Artisan Candles, Natural Candles, Sustainable Candles, Candle Benefits"
 ---

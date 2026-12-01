@@ -1,6 +1,7 @@
 ---
 title: "Velas para Rituais de Manifestação: Guia Completo para Atrair seus Desejos"
 date: "2025-11-21"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/3.webp"
 desc: "Descubra o poder das velas para rituais de manifestação! Aprenda a escolher, usar e potencializar suas intenções com este guia completo e prático. Visite souvenirlilin.id!"
 tags: "velas, rituais de manifestação, lei da atração, espiritualidade, energia"
 ---

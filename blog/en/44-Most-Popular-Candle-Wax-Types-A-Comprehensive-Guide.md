@@ -1,6 +1,7 @@
 ---
 title: "Most Popular Candle Wax Types: A Comprehensive Guide"
 date: "2025-08-24"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 desc: "Explore the most popular candle wax types! Discover their unique characteristics, burning qualities, and environmental impacts for informed candle choices."
 tags: "candle wax, wax types, candle making, natural wax, paraffin wax"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Hedging: Strategi Pintar Mitigasi Risiko Nilai Tukar dalam Bisnes Eksport Import"
 date: "2025-10-21"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /IMG_20240803_110506-Photoroom.webp"
 desc: "Lindungi bisnes eksport import anda daripada kerugian! Pelajari strategi *hedging* efektif untuk mitigasi risiko nilai tukar. Tingkatkan keuntungan & kestabilan bisnes anda."
 tags: "Hedging, Nilai Tukar, Eksport Import, Mitigasi Risiko, Kewangan Antarabangsa"
 ---

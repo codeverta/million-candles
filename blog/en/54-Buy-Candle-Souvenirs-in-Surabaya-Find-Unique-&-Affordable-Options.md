@@ -1,6 +1,7 @@
 ---
 title: "Buy Candle Souvenirs in Surabaya: Find Unique & Affordable Options"
 date: "2025-08-28"
+image: "/Million-Candles/Lilin MK/2.webp"
 desc: "Looking for candle souvenirs in Surabaya? Discover unique designs, affordable prices, & where to buy the perfect mementos for any occasion. Find yours today!"
 tags: "Candle Souvenirs Surabaya, Souvenir Candles, Surabaya Souvenirs, Unique Souvenirs, Souvenir Shop Surabaya"
 ---

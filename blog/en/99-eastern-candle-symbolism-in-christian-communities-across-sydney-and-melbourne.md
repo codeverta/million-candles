@@ -1,6 +1,7 @@
 ---
 title: "Eastern Candle Symbolism in Christian Communities Across Sydney and Melbourne"
 date: "2025-12-11"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /IMG_20240803_110444-Photoroom.webp"
 desc: "A deep explanation of Eastern candle symbolism and its meaning within Christian communities across Sydney and Melbourne, Australia."
 tags: "eastern candle symbolism, christian candles australia, sydney melbourne church traditions"
 ---

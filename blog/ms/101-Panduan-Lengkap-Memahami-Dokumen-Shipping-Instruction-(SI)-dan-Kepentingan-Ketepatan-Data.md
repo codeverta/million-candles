@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Memahami Dokumen *Shipping Instruction* (SI) dan Kepentingan Ketepatan Data"
 date: "2024-10-26"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Pelajari selok-belok *Shipping Instruction* (SI): dokumen penting dalam logistik. Fahami cara isi dengan betul & elakkan masalah penghantaran! souvernirlilin.id"
 tags: "Shipping Instruction, SI, Logistik, Penghantaran, Eksport Import"
 ---

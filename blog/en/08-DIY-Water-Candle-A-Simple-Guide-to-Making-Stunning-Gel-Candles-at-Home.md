@@ -1,6 +1,7 @@
 ---
 title: "DIY Water Candle: A Simple Guide to Making Stunning Gel Candles at Home"
 date: "2025-08-13"
+image: "/Million-Candles/Lilin TL Putih/9.webp"
 desc: "Learn how to make elegant water candles in glass containers! This easy DIY project adds ambiance to any space. Follow our step-by-step guide now! "
 tags: "water candle, gel candle, DIY candle, homemade candle, candle making"
 ---

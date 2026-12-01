@@ -1,6 +1,7 @@
 ---
 title: "Velas para Retiros de Yoga: Crie um Ambiente Sereno e Revigorante"
 date: "2025-11-29"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Descubra como velas aromáticas transformam retiros de yoga em santuários de paz. Escolha as fragrâncias ideais e maximize o relaxamento. ✨🧘‍♀️"
 tags: "velas para yoga, retiros de yoga, aromaterapia, bem-estar, relaxamento"
 ---

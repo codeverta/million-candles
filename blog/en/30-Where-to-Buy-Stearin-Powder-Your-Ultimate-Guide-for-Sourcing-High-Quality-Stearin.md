@@ -1,6 +1,7 @@
 ---
 title: "Where to Buy Stearin Powder: Your Ultimate Guide for Sourcing High-Quality Stearin"
 date: "2025-08-20"
+image: "/Million-Candles/Lilin KL20 Pink/4.webp"
 desc: "Looking for stearin powder? Discover the best places to buy high-quality stearin for candle making, cosmetics, & industrial uses. Expert advice inside!"
 tags: "stearin powder, buy stearin, stearin for candles, stearin suppliers, stearic acid"
 ---

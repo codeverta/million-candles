@@ -1,6 +1,7 @@
 ---
 title: "Jenama Lilin Terbaik untuk Dekorasi Rumah Mewah: Pilihan Aroma Elegan"
 date: "2025-10-26"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Ciptakan suasana mewah di rumah anda dengan jenama lilin terkemuka. Temui pilihan aroma eksklusif & rekaan elegan untuk dekorasi yang sempurna! #lilinmewah #dekorasirumah"
 tags: "lilin mewah, dekorasi rumah mewah, aroma rumah, jenama lilin terbaik, souvenirlilin.id"
 ---

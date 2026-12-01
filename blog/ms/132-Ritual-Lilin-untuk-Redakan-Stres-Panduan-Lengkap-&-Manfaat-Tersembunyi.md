@@ -1,6 +1,7 @@
 ---
 title: "Ritual Lilin untuk Redakan Stres: Panduan Lengkap & Manfaat Tersembunyi"
 date: "2025-10-29"
+image: "/Million-Candles/Lilin Memories Putih  /IMG_20240803_111023-Photoroom.webp"
 desc: "Redakan stres & temukan ketenangan batin dengan ritual lilin sederhana. Panduan lengkap tentang manfaat aromaterapi, pemilihan lilin, & langkah praktis! Lawati souvenirlilin.id."
 tags: "Ritual Lilin, Reda Stres, Aromaterapi, Meditasi Lilin, Kesehatan Mental"
 ---

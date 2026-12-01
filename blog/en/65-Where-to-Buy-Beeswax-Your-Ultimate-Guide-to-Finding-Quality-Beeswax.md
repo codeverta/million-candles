@@ -1,6 +1,7 @@
 ---
 title: "Where to Buy Beeswax: Your Ultimate Guide to Finding Quality Beeswax"
 date: "2025-08-31"
+image: "/Million-Candles/Lilin KL10 Kuning/3.webp"
 desc: "Looking for beeswax? This comprehensive guide reveals where to buy high-quality beeswax for crafts, candles, cosmetics & more. Find trusted sources now!"
 tags: "Beeswax, Buy Beeswax, Beeswax Suppliers, Natural Wax, Where to Find Beeswax"
 ---

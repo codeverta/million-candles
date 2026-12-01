@@ -1,6 +1,7 @@
 ---
 title: "Panduan Utama: Memilih Platform B2B Terbaik untuk Eksport Produk Anda (TradeKey, Global Sources & Lain-lain)"
 date: "2025-10-22"
+image: "/Million-Candles/Lilin MT/4.webp"
 desc: "Eksport produk? Pilih platform B2B yang tepat! Ketahui tips memilih platform seperti TradeKey & Global Sources untuk kembangkan bisnes anda ke peringkat global."
 tags: "Platform B2B, Eksport, TradeKey, Global Sources, Perniagaan Antarabangsa"
 ---

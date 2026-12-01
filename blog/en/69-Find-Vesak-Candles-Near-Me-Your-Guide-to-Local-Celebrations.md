@@ -1,6 +1,7 @@
 ---
 title: "Find Vesak Candles Near Me: Your Guide to Local Celebrations"
 date: "2025-09-02"
+image: "/Million-Candles/Lilin TL Hitam/3.webp"
 desc: "Looking for Vesak candles nearby? Discover the best local places to buy them and celebrate Vesak. Find tips, traditions, and more! souvenirlilin.id"
 tags: "Vesak candles, Vesak celebration, Buddhist traditions, local events, candle shopping"
 ---

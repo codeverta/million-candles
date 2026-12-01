@@ -1,6 +1,7 @@
 ---
 title: "Buy Aromatherapy Candles in Semarang: Find Your Perfect Scent"
 date: "2025-08-26"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Looking for aromatherapy candles in Semarang? Discover the best places to buy, the benefits of different scents, and how to choose the perfect candle for your needs. Shop now!"
 tags: "Aromatherapy Candles, Semarang, Candle Shop, Stress Relief, Home Fragrance"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Meaning of Red Candles at Graves: Symbolism, Rituals, and Spiritual Interpretations"
 date: "2025-10-01"
+image: "/Million-Candles/Lilin MK/7.webp"
 desc: "Discover the full meaning behind red candles at graves, including their symbolism, cultural traditions, spiritual beliefs, and the reasons people light red candles during cemetery visits."
 tags: "red candle meaning, red candles at graves, symbolism of red candles, cemetery rituals, spiritual traditions, ancestral worship, meaning of red candle at grave, grave candle symbolism"
 ---

@@ -6,6 +6,7 @@ desc: "Lilin aromaterapi adalah jenis lilin yang mengandung minyak esensial untu
 tags: "lilin, pabrik lilin, sejarah lilin, jenis lilin, manfaat lilin, lilin aromaterapi, pembuatan lilin, tips lilin"
 
 date: "2024-08-28"
+image: "/Million-Candles/Lilin-Gelas-Biru/2.webp"
 toc: true
 ---
 

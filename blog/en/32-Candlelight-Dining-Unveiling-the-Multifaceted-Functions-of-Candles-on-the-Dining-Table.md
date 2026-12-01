@@ -1,6 +1,7 @@
 ---
 title: "Candlelight Dining: Unveiling the Multifaceted Functions of Candles on the Dining Table"
 date: "2025-08-20"
+image: "/Million-Candles/Lilin MT/IMG_9642.webp"
 desc: "Discover the surprising functions of dining table candles! Beyond ambiance, explore their impact on mood, romance, decor, and even practical benefits. Learn more!"
 tags: "dining candles, candlelight dinner, table setting, mood lighting, home decor"
 ---

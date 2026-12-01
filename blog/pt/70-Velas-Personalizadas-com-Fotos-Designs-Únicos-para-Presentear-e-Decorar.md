@@ -1,6 +1,7 @@
 ---
 title: "Velas Personalizadas com Fotos: Designs Únicos para Presentear e Decorar"
 date: "2025-12-05"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /2.webp"
 desc: "Crie velas personalizadas com suas fotos! Designs exclusivos para presentes inesquecíveis e decoração que emociona. Descubra como eternizar momentos!"
 tags: "velas personalizadas, foto vela, presentes personalizados, decoração com velas, souvenirlilin.id"
 ---

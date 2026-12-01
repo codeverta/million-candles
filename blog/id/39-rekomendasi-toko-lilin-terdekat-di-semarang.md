@@ -1,6 +1,7 @@
 ---
 title: "17+ Toko Lilin di Semarang yang Terdekat, Unik, dan Terpercaya"
 date: "2025-04-8"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Sedang mencari toko lilin di Semarang untuk acara gereja, souvenir, atau dekorasi? Temukan rekomendasi terbaik serta pilihan custom dari Million Candles di [www.souvenirlilin.id](https://www.souvenirlilin.id)!"
 tags: "lilin aromaterapi terdekat, jual lilin semarang, toko lilin terdekat"
 ---

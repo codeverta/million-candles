@@ -6,6 +6,7 @@ desc: "Stearin adalah salah satu jenis lilin yang sering digunakan dalam pembuat
 tags: "lilin, pabrik lilin, sejarah lilin, jenis lilin, manfaat lilin, lilin aromaterapi, pembuatan lilin, tips lilin"
 
 date: "2024-08-28"
+image: "/Million-Candles/Lilin Gelas Ungu/4.webp"
 ---
 
 ## Pengenalan tentang Stearin

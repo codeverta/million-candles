@@ -1,6 +1,7 @@
 ---
 title: "Velas com Recipientes Reutilizáveis: Ilumine com Sustentabilidade"
 date: "2025-12-06"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Descubra a elegância e a consciência ecológica das velas com recipientes reutilizáveis. Uma escolha sustentável que ilumina o seu lar com estilo! Explore as vantagens e opções."
 tags: "velas reutilizáveis, velas ecológicas, sustentabilidade, decoração sustentável, recipientes reutilizáveis"
 ---

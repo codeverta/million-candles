@@ -1,6 +1,7 @@
 ---
 title: "Importar Materiais para Fazer Velas da China: Guia Completo e SEO-Amigável"
 date: "2025-11-23"
+image: "/Million-Candles/Lilin MK/8.webp"
 desc: "Descubra como importar materiais para fazer velas da China: um guia completo sobre fornecedores, custos, regulamentações e dicas para maximizar seus lucros. Ideal para empreendedores!"
 tags: "importação da China, materiais para velas, fornecedores de velas, velas artesanais, negócios com velas"
 ---

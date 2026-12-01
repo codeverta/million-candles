@@ -1,6 +1,7 @@
 ---
 title: "Templat Rancangan Perniagaan Lilin: Panduan Lengkap untuk Usahawan"
 date: "2025-11-04"
+image: "/Million-Candles/Lilin TL Putih/6.webp"
 desc: "Mulakan perniagaan lilin anda dengan teratur! Dapatkan templat rancangan perniagaan lilin yang komprehensif. Panduan langkah demi langkah & contoh praktikal."
 tags: "rancangan perniagaan lilin, templat perniagaan, perniagaan lilin, panduan perniagaan, souvenirlilin.id"
 ---

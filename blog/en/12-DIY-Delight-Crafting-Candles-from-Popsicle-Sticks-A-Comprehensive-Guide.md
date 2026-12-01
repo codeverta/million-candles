@@ -1,6 +1,7 @@
 ---
 title: "DIY Delight: Crafting Candles from Popsicle Sticks - A Comprehensive Guide"
 date: "2025-08-14"
+image: "/Million-Candles/Memories 2 Biji/IMG_5233.webp"
 desc: "Transform humble popsicle sticks into charming candles! Learn the eco-friendly and creative process, step-by-step. Brighten your home with unique, handmade decor!"
 tags: "Popsicle Stick Candles, DIY Candles, Crafting with Popsicle Sticks, Eco-Friendly Candles, Handmade Decor"
 ---

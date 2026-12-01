@@ -1,6 +1,7 @@
 ---
 title: "DIY Essential Oils: A Complete Guide to Making Your Own at Home"
 date: "2025-08-17"
+image: "/Million-Candles/Lilin-Gelas-Biru/2.webp"
 desc: "Learn how to make essential oils at home! Discover easy DIY methods, best ingredients, safety tips, and unlock the therapeutic benefits of aromatherapy."
 tags: "DIY Essential Oils, Homemade Aromatherapy, Essential Oil Recipes, Natural Skincare, Aromatherapy Benefits"
 ---

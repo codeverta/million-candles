@@ -1,6 +1,7 @@
 ---
 title: "Toko Lilin Merauke: Solusi Terbaik untuk Kebutuhan Ibadah, Souvenir, dan Dekorasi"
 date: "2025-04-17"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Cari toko lilin Merauke? Temukan berbagai jenis lilin berkualitas untuk ibadah, dekorasi, dan souvenir hanya di www.souvenirlilin.id. Lengkap, custom, dan bisa kirim ke Papua!"
 tags: "lilin aromaterapi terdekat, jual lilin ntt, toko lilin terdekat"
 ---

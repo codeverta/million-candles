@@ -1,6 +1,7 @@
 ---
 title: "Jenama Aromaterapi Terbaik untuk Kegunaan Rumah: Panduan Lengkap"
 date: "2025-10-31"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/3.webp"
 desc: "Temui jenama aromaterapi terbaik untuk mewujudkan suasana tenang di rumah anda. Pilih minyak pati, diffuser, dan produk aromaterapi berkualiti tinggi. [souvenirlilin.id]"
 tags: "aromaterapi, minyak pati, diffuser, relaksasi rumah, kesihatan mental"
 ---

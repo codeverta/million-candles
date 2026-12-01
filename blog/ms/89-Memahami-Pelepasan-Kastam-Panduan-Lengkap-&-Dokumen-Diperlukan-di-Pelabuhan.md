@@ -1,6 +1,7 @@
 ---
 title: "Memahami Pelepasan Kastam: Panduan Lengkap & Dokumen Diperlukan di Pelabuhan"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Gelas Putih/2.webp"
 desc: "Pelepasan Kastam di pelabuhan? Jangan bimbang! Ketahui konsep, dokumen penting, dan tips melancarkan urusan import/eksport anda. Panduan lengkap di sini!"
 tags: "Pelepasan Kastam, Kastam Pelabuhan, Dokumen Import, Dokumen Eksport, Prosedur Kastam"
 ---

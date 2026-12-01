@@ -1,6 +1,7 @@
 ---
 title: "Peraturan Ekspor Impor Emas Batangan dan Perhiasan di Indonesia: Panduan Lengkap"
 date: "2024-10-27"
+image: "/Million-Candles/BCS Pink/3.webp"
 desc: "Ketahui peraturan ekspor impor emas batangan & perhiasan di Indonesia. Panduan lengkap untuk pengusaha, pedagang, & pelabur. Elakkan masalah perundangan!"
 tags: "Ekspor Emas, Impor Emas, Peraturan Emas Indonesia, Emas Batangan, Perhiasan"
 ---

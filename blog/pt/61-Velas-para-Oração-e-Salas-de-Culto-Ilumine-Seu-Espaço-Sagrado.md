@@ -1,6 +1,7 @@
 ---
 title: "Velas para Oração e Salas de Culto: Ilumine Seu Espaço Sagrado"
 date: "2025-12-03"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/3.webp"
 desc: "Descubra a serenidade com velas para oração e salas de culto. Escolha a iluminação perfeita para momentos de fé e reflexão. Visite souvenirlilin.id!"
 tags: "velas para oração, velas para culto, iluminação religiosa, decoração sacra, souvenirlilin.id"
 ---

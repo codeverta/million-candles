@@ -1,6 +1,7 @@
 ---
 title: "Velas para Aromaterapia: Potencialize seus Pacotes de Spa"
 date: "2025-11-26"
+image: "/Million-Candles/Lilin Gelas Ungu/4.webp"
 desc: "Descubra como as velas de aromaterapia transformam pacotes de spa, elevando a experiência do cliente e impulsionando o seu negócio. Relaxe e inspire-se!"
 tags: "Velas Aromaterapia, Pacotes de Spa, Bem-Estar, Experiência Sensorial, Souvenir Lilin"
 ---

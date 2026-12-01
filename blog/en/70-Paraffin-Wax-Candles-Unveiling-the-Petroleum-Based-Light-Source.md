@@ -1,6 +1,7 @@
 ---
 title: "Paraffin Wax Candles: Unveiling the Petroleum-Based Light Source"
 date: "2025-09-02"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /2.webp"
 desc: "Explore the world of paraffin wax candles! Discover their petroleum origins, manufacturing process, environmental impact, and find unique candles at souvenirlilin.id."
 tags: "Paraffin Wax, Petroleum Candles, Candle Making, Candle History, Candle Safety"
 ---

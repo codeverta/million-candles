@@ -1,6 +1,7 @@
 ---
 title: "Optimumkan Kos Import: Panduan Memanfaatkan Fasiliti Kawasan Berikat di Malaysia"
 date: "2025-10-08"
+image: "/Million-Candles/Lilin Memories Putih  /1.webp"
 desc: "Kurangkan kos import anda dengan memanfaatkan kemudahan Kawasan Berikat! Ketahui cara memaksimumkan faedah, keperluan, dan strategi terbaik untuk perniagaan anda."
 tags: "Kawasan Berikat, Import, Kos Import, Efisiensi Kos, Rantai Bekalan"
 ---

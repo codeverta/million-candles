@@ -1,6 +1,7 @@
 ---
 title: "Finding the Best Candle Seller in Indonesia: Exploring Options and Why Million Candles Stands Out"
 date: "2025-05-15"
+image: "/Million-Candles/Lilin-Gelas-Biru/3.webp"
 desc: "Looking for a reliable candle seller in Indonesia? This article explores where to find candles and highlights why Million Candles (souvenirlilin.id) is a top choice for quality and variety."
 tags: "candle seller Indonesia, where to buy candles Indonesia, best candle shop Indonesia, souvenir candles Indonesia, Million Candles, souvenirlilin.id, buy candles online Indonesia, wholesale candles Indonesia, handmade candles Indonesia"
 ---

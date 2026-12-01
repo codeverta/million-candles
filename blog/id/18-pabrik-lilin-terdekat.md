@@ -6,6 +6,7 @@ desc: "Pabrik lilin adalah fasilitas yang memproduksi lilin dalam skala besar. D
 tags: "lilin, pabrik lilin, sejarah lilin, jenis lilin, manfaat lilin, lilin aromaterapi, pembuatan lilin, tips lilin"
 
 date: "2024-08-28"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 ---
 
 ## Pengenalan tentang Pabrik Lilin

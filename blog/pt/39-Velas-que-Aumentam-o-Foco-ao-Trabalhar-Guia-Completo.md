@@ -1,6 +1,7 @@
 ---
 title: "Velas que Aumentam o Foco ao Trabalhar: Guia Completo"
 date: "2025-11-27"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Descubra as melhores velas para impulsionar sua concentração no trabalho! Aromaterapia, ingredientes e dicas para criar um ambiente produtivo e focado. ✨"
 tags: "velas para foco, aromaterapia, produtividade, concentração, trabalho"
 ---

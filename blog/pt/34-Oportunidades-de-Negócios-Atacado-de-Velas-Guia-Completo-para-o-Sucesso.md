@@ -1,6 +1,7 @@
 ---
 title: "Oportunidades de Negócios Atacado de Velas: Guia Completo para o Sucesso"
 date: "2025-11-26"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Descubra as lucrativas oportunidades no atacado de velas! Guia completo com estratégias, tendências e dicas para iniciar e prosperar neste mercado promissor. Explore agora!"
 tags: "Atacado de Velas, Negócios Lucrativos, Oportunidades de Negócios, Fabricação de Velas, Revenda de Velas"
 ---

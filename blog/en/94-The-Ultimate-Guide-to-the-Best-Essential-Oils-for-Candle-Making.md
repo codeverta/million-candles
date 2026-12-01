@@ -1,6 +1,7 @@
 ---
 title: "The Ultimate Guide to the Best Essential Oils for Candle Making"
 date: "2025-09-28"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Discover the best essential oils for candle making! Learn how to choose scents, blend oils, & create amazing aromas for your homemade candles.  Aromatherapy at its finest!"
 tags: "Essential Oils, Candle Making, Aromatherapy, Candle Scents, DIY Candles"
 ---

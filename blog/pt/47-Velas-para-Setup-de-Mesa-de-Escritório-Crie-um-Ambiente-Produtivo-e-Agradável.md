@@ -1,6 +1,7 @@
 ---
 title: "Velas para Setup de Mesa de Escritório: Crie um Ambiente Produtivo e Agradável"
 date: "2025-11-29"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Descubra como velas podem transformar seu espaço de trabalho! Dicas de aromas, segurança e como criar um ambiente de escritório acolhedor e produtivo. Ilumine seu dia!"
 tags: "velas para escritório, setup de mesa, produtividade, aromaterapia, decoração de escritório"
 ---

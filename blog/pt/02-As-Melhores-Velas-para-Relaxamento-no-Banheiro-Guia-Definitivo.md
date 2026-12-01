@@ -1,6 +1,7 @@
 ---
 title: "As Melhores Velas para Relaxamento no Banheiro: Guia Definitivo"
 date: "2025-11-18"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Transforme seu banheiro em um oásis de paz! Descubra as melhores velas para relaxamento, aromas relaxantes e dicas para um banho revigorante. Visite souvenirlilin.id!"
 tags: "velas relaxantes, banho relaxante, aromas para banheiro, relaxamento, velas aromáticas"
 ---

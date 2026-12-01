@@ -1,6 +1,7 @@
 ---
 title: "Velas para Meditação na Lua Cheia: Guia Completo para Potencializar a Sua Prática"
 date: "2025-11-29"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Descubra como as velas certas podem intensificar a sua meditação na lua cheia. Guia com cores, aromas e rituais para uma prática mais profunda e significativa. Visite souvenirlilin.id para velas especiais!"
 tags: "meditação lua cheia, velas aromáticas, rituais lua cheia, meditação guiada, bem-estar"
 ---

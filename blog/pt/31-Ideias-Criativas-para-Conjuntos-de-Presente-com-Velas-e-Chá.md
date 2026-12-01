@@ -1,6 +1,7 @@
 ---
 title: "Ideias Criativas para Conjuntos de Presente com Velas e Chá"
 date: "2025-11-25"
+image: "/Million-Candles/Lilin MT/IMG_9577.webp"
 desc: "Descubra ideias encantadoras para conjuntos de presente com velas e chá! Perfeitos para relaxar e mimar alguém especial. Visite souvenirlilin.id!"
 tags: "conjuntos de presente, velas e chá, ideias de presente, presentes relaxantes, souvenirlilin.id"
 ---

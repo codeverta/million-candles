@@ -1,6 +1,7 @@
 ---
 title: "Candles for the Deceased: Symbolism, Rituals, and Modern Remembrance"
 date: "2025-09-01"
+image: "/Million-Candles/Lilin TL Hitam/2.webp"
 desc: "Explore the profound symbolism of candles for the deceased. Uncover traditions, rituals, and modern ways to honor loved ones. Find unique memorial candles at souvenirlilin.id."
 tags: "memorial candles, funeral candles, remembrance candles, candles for mourning, sympathy gifts"
 ---

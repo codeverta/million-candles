@@ -1,6 +1,7 @@
 ---
 title: "Cara Memulakan Perniagaan Lilin Dari Rumah: Panduan Lengkap"
 date: "2025-10-31"
+image: "/Million-Candles/Lilin TL Hitam/1.webp"
 desc: "Panduan lengkap cara memulakan perniagaan lilin dari rumah. Pelajari langkah demi langkah, dari idea hingga jualan! Jana pendapatan sampingan dengan lilin!"
 tags: "perniagaan lilin, perniagaan dari rumah, jana pendapatan, DIY lilin, souvenirlilin.id"
 ---

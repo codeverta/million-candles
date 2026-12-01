@@ -1,6 +1,7 @@
 ---
 title: "Como Escolher Velas Perfeitas para um Jantar Romântico: Guia Completo"
 date: "2025-11-20"
+image: "/Million-Candles/Lilin Gelas Putih/2.webp"
 desc: "Crie o ambiente ideal para o seu jantar romântico! Descubra como escolher as velas perfeitas: aromas, cores, tamanhos e dicas imperdíveis. ✨"
 tags: "velas para jantar, jantar romântico, iluminação ambiente, decoração romântica, souvenirlilin.id"
 ---

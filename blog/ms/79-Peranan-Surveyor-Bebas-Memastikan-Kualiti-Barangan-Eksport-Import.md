@@ -1,6 +1,7 @@
 ---
 title: "Peranan Surveyor Bebas: Memastikan Kualiti Barangan Eksport Import"
 date: "2025-10-15"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Ketahui peranan kritikal surveyor bebas dalam verifikasi kualiti barangan eksport import. Lindungi perniagaan anda, pastikan kepatuhan dan elakkan kerugian!"
 tags: "Surveyor Bebas, Eksport Import, Verifikasi Kualiti, Pemeriksaan Barang, Perdagangan Antarabangsa"
 ---

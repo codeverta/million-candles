@@ -1,6 +1,7 @@
 ---
 title: "Crafting Candle Wicks from Thread: A Comprehensive Guide"
 date: "2025-08-17"
+image: "/Million-Candles/Lilin MK/8.webp"
 desc: "Learn how to make candle wicks from thread! A simple, cost-effective DIY guide to creating perfect candle wicks for homemade candles. #CandleMaking #DIYCandles"
 tags: "Candle Wick DIY, Homemade Wicks, Candle Making Supplies, Thread Wicks, DIY Crafts"
 ---

@@ -3,6 +3,7 @@ title: "Cara Membuat Lilin Aromaterapi Sendiri di Rumah"
 desc: "Lilin aromaterapi adalah salah satu cara yang bagus untuk menciptakan suasana yang santai dan menenangkan di rumah. Membuat lilin aromaterapi sendiri di rumah juga dapat menjadi kegiatan yang menyenangkan dan kreatif. Dalam artikel ini, kami akan membahas tentang cara membuat lilin aromaterapi sendiri di rumah dengan bahan-bahan yang mudah didapat."
 tags: "lilin aromaterapi, membuat lilin sendiri, minyak esensial, pewarna lilin, kreatifitas"
 date: "2023-03-26"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 ---
 
 Lilin aromaterapi adalah salah satu cara yang bagus untuk menciptakan suasana yang santai dan menenangkan di rumah. Membuat lilin aromaterapi sendiri di rumah juga dapat menjadi kegiatan yang menyenangkan dan kreatif. Dalam artikel ini, kami akan membahas tentang cara membuat lilin aromaterapi sendiri di rumah dengan bahan-bahan yang mudah didapat.

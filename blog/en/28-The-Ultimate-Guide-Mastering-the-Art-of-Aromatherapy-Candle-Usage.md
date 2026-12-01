@@ -1,6 +1,7 @@
 ---
 title: "The Ultimate Guide: Mastering the Art of Aromatherapy Candle Usage"
 date: "2025-08-19"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/2.webp"
 desc: "Unlock the soothing power of aromatherapy! Learn the RIGHT way to use aromatherapy candles for relaxation, better sleep, & enhanced well-being. #Aromatherapy #CandleCare"
 tags: "aromatherapy candles, candle care, aromatherapy benefits, stress relief, home fragrance"
 ---

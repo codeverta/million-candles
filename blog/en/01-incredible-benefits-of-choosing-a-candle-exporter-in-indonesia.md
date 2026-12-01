@@ -1,6 +1,7 @@
 ---
 title: "10 Incredible Benefits of Choosing a Candle Exporter in Indonesia – Trusted Partner Revealed!"
 date: "2021-04-29"
+image: "/Million-Candles/Lilin Memories Putih  /2.webp"
 desc: "Discover why a candle exporter in Indonesia like Souvenirlilin.id is your best choice for high-quality, affordable, and sustainable candles. "
 tags: "pabrik lilin, lilin aromaterapi, blog, souvenir, hiasan, romantis"
 toc: true

@@ -1,6 +1,7 @@
 ---
 title: "Cara Mendapatkan Harga Freight Forwarder Termurah untuk Impor Mesin Bekas"
 date: "2025-09-30"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Impor mesin bekas? Dapatkan harga freight forwarder termurah! Pelajari strategi negosiasi, dokumen penting, hingga tips memilih forwarder terbaik. Hemat biaya impor Anda!"
 tags: "Freight Forwarder, Impor Mesin Bekas, Harga Termurah, Bea Cukai, Logistik Impor"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Membuat e-Filing PPN Impor yang Betul Melalui DJP Online"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Kristal Putih Sedang/IMG_20240806_075109-Photoroom.webp"
 desc: "Ketahui cara membuat e-filing PPN impor yang betul melalui DJP Online. Panduan langkah demi langkah, peraturan terkini, dan tips berguna untuk memudahkan proses!"
 tags: "e-Filing PPN Impor, DJP Online, PPN Impor, Cukai Impor, Panduan Cukai"
 ---

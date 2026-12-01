@@ -1,6 +1,7 @@
 ---
 title: "DIY Soy Wax Candles: The Ultimate Guide to Making Your Own"
 date: "2025-08-16"
+image: "/Million-Candles/Lilin Gelas Ungu/4.webp"
 desc: "Learn how to make soy wax candles at home with our complete guide! From supplies to techniques, create beautiful, eco-friendly candles easily. Start crafting now!"
 tags: "soy wax candles, candle making, DIY candles, soy candles, candle making guide"
 ---

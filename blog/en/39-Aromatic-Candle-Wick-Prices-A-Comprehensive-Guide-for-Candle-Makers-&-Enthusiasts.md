@@ -1,6 +1,7 @@
 ---
 title: "Aromatic Candle Wick Prices: A Comprehensive Guide for Candle Makers & Enthusiasts"
 date: "2025-08-23"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Explore aromatic candle wick prices! Understand factors influencing cost, different wick types, & how to choose the best wick for your scented creations."
 tags: "candle wicks, aromatherapy, candle making, wick prices, candle supplies"
 ---

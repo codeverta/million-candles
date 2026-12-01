@@ -1,6 +1,7 @@
 ---
 title: "Mengapa Ekspor Produk Beku Memerlukan Refrigerated Container & Kosnya?"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Gelas Ungu/4.webp"
 desc: "Ketahui mengapa *refrigerated container* (kontena sejuk beku) penting untuk eksport produk beku. Fahami keperluan, jenis, kos, dan tip untuk eksport yang berjaya! Jaga kualiti produk anda."
 tags: "Refrigerated Container, Eksport Produk Beku, Kontena Sejuk Beku, Kos Penghantaran, Rantai Sejuk"
 ---

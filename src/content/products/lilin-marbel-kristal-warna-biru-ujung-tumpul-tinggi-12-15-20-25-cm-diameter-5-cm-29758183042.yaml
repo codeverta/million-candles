@@ -1,0 +1,60 @@
+# Lilin Marbel Kristal Warna Biru Ujung Tumpul Tinggi 12, 15, 20, 25 cm diameter 5 cm
+# URL: /products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042 (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# video: opsional; src di public/, poster di src/assets.
+# i18n.id wajib; bahasa lain opsional (kosong: en, lalu id).
+order: 35
+code: "29758183042"
+price: 16000
+stock: 999
+images:
+  - ../../assets/products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042/01.webp
+  - ../../assets/products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042/02.webp
+  - ../../assets/products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042/03.webp
+  - ../../assets/products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042/04.webp
+  - ../../assets/products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042/05.webp
+video:
+  src: /videos/products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042.mp4
+  poster: ../../assets/products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042/poster.webp
+  duration: 15
+i18n:
+  id:
+    name: Lilin Marbel Kristal Warna Biru Ujung Tumpul Tinggi 12, 15, 20, 25 cm diameter 5 cm
+    description: |-
+      Lilin Marbel Kristal Warna Biru Ujung Tumpul Tinggi 12, 15, 20, 25 cm diameter 5 cm
+
+      - Tinggi 12, 15, 20, 25 cm, diameter 5 cm
+      - Dapat menyala hingga 10-12 jam
+      - Isi 10 batang dalam satu kemasan
+      - Murah dan ekonomis
+      - Terbuat dari stearin
+       
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Lilin ini adalah pilihan sempurna untuk berbagai kebutuhan penerangan Anda. Lilin ini terbuat dari stearin berkualitas tinggi. Setiap batang lilin dapat menyala hingga 10-12 jam, memberikan pencahayaan yang stabil dan terang. Lilin ini sangat ekonomis dan cocok untuk digunakan sehari-hari atau acara khusus.
+
+      *label sticker/plastik dapat dilepas jika tidak diperlukan
+
+      **Pilihan Tinggi:** 12, 15, 20, 25
+  en:
+    name: Blue Marbled Candle with Blunt Tip, 12, 15, 20 or 25 cm High × 5 cm Diameter
+    description: |-
+      Blue Crystal Marble Candle with Blunt Tip Height 12, 15, 20, 25 cm diameter 5 cm
+
+      - Height 12, 15, 20, 25 cm, diameter 5 cm
+      - Can last up to 10-12 hours
+      - Fill 10 sticks in one package
+      - Cheap and economical
+      - Made from stearin
+
+      Material:
+      - High quality stearin
+
+      This candle is the perfect choice for your various lighting needs. This candle is made from high-quality stearin. Each candle can burn for up to 10-12 hours, providing stable, bright lighting. This candle is very economical and suitable for everyday use or special occasions.
+
+      *sticker/plastic label can be removed if not needed
+
+      **Options: Tall:** 12, 15, 20, 25

@@ -1,6 +1,7 @@
 ---
 title: "Como Testar o Tempo de Queima de uma Vela: Guia Completo"
 date: "2025-11-22"
+image: "/Million-Candles/Lilin Gelas Ungu/4.webp"
 desc: "Descubra como testar o tempo de queima da sua vela para otimizar a sua duração e desfrutar ao máximo do seu aroma. Guia passo a passo e dicas essenciais!"
 tags: "Tempo de Queima, Teste de Vela, Duração da Vela, Velas Artesanais, Souvenirs"
 ---

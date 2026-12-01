@@ -3,6 +3,7 @@ title: "Menjual Lilin Online: Strategi Sukses di Tokopedia, Shopee, dan TikTok"
 desc: "Berjualan online menjadi salah satu cara paling efektif untuk mencapai pelanggan yang lebih luas dan meningkatkan penjualan. Bagi pengusaha lilin, platform e-commerce seperti Tokopedia dan Shopee, serta media sosial seperti TikTok, menawarkan peluang luar biasa untuk memperkenalkan produk Anda ke pasar yang lebih besar. Artikel ini akan membahas bagaimana memanfaatkan platform-platform ini untuk sukses dalam bisnis lilin online."
 tags: "lilin, dekorasi rumah, aroma terapi, bahan baku lilin, keamanan lilin"
 date: "2024-7-27"
+image: "/Million-Candles/BCM/IMG_9652.webp"
 ---
 
 Di era digital saat ini, berjualan online menjadi salah satu cara paling efektif untuk mencapai pelanggan yang lebih luas dan meningkatkan penjualan. Bagi pengusaha lilin, platform e-commerce seperti Tokopedia dan Shopee, serta media sosial seperti TikTok, menawarkan peluang luar biasa untuk memperkenalkan produk Anda ke pasar yang lebih besar. Artikel ini akan membahas bagaimana memanfaatkan platform-platform ini untuk sukses dalam bisnis lilin online.

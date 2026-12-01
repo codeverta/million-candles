@@ -1,0 +1,59 @@
+# Lilin Putih Mati Lampu Isi 10 Batang 15cm x 1cm
+# URL: /products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249 (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# video: opsional; src di public/, poster di src/assets.
+# i18n.id wajib; bahasa lain opsional (kosong: en, lalu id).
+order: 36
+code: "26306821249"
+price: 9000
+stock: 999
+images:
+  - ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249/01.webp
+  - ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249/02.webp
+  - ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249/03.webp
+  - ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249/04.webp
+  - ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249/05.webp
+video:
+  src: /videos/products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249.mp4
+  poster: ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249/poster.webp
+  duration: 11
+i18n:
+  id:
+    name: Lilin Putih Mati Lampu Isi 10 Batang 15cm x 1cm
+    description: |-
+      Lilin Putih Mati Lampu Stearin 
+
+      - Isi 10 batang dalam setiap kemasan
+      - Terbuat dari stearin berkualitas
+      - Harga terjangkau
+      - Cocok digunakan ketika mati lampu/mati listrik
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Ukuran:
+      - Tinggi: 15 cm
+      - Diameter: 1 cm
+
+      Lilin putih stearin untuk penerangan saat listrik padam.
+  en:
+    name: White Emergency Candles, 10-Pack, 15 cm × 1 cm
+    description: |-
+      White Stearin Emergency Candle
+
+      - 10 candles in each pack
+      - Made from high-quality stearin
+      - Affordable
+      - Suitable for use during a power outage
+
+      Material:
+      - High-quality stearin
+
+      Size:
+      - Height: 15 cm
+      - Diameter: 1 cm
+
+      This white stearin candle is intended for use during a power outage.
+
+      At an affordable price, this candle offers an economical option for your home. Add it to your cart to enjoy its benefits!

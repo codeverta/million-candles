@@ -1,6 +1,7 @@
 ---
 title: "Bantuan Lilin untuk Korban Bencana Banjir di Sumatera: Wujud Kepedulian Nyata di Tengah Krisis"
 date: "2025-12-15"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /IMG_20240803_110506-Photoroom.webp"
 desc: "Bantuan lilin untuk korban bencana banjir di Sumatera menjadi solusi darurat saat listrik padam, membantu penerangan, keamanan, dan aktivitas dasar warga terdampak."
 tags: "bantuan banjir, bantuan lilin, banjir sumatera, donasi kemanusiaan"
 ---

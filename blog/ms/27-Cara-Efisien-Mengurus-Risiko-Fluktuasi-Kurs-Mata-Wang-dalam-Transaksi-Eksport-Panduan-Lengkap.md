@@ -1,6 +1,7 @@
 ---
 title: "Cara Efisien Mengurus Risiko Fluktuasi Kurs Mata Wang dalam Transaksi Eksport: Panduan Lengkap"
 date: "2025-10-02"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Lindungi keuntungan eksport anda! Pelajari strategi efisien mengurus risiko fluktuasi kurs mata wang. Kurangkan kerugian, tingkatkan daya saing di pasaran global."
 tags: "Fluktuasi Kurs, Pengurusan Risiko, Eksport, Mata Wang, Perdagangan Antarabangsa"
 ---

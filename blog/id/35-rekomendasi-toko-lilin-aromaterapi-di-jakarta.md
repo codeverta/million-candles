@@ -1,6 +1,7 @@
 ---
 title: "7 Rekomendasi Lilin Aromaterapi Terbaik di Jakarta yang Terdekat & Harum"
 date: "2025-04-8"
+image: "/Million-Candles/Lilin Gelas Ungu/4.webp"
 desc: "Temukan lilin aromaterapi di Jakarta yang terdekat dan paling harum! Lihat rekomendasi toko lokal, tips memilih aroma, serta strategi optimasi bisnis lilin dengan ulasan pelanggan dan Google My Business."
 tags: "lilin aromaterapi terdekat, jual lilin, toko lilin terdekat"
 ---

@@ -7,7 +7,12 @@ order: 20
 code: SOFT-CANDLE
 price: 1
 stock: 999
-images: []
+images:
+  - ../../assets/products/lilin-kristal-marble-stearin-3-jam-pembakaran/01.webp
+  - ../../assets/products/lilin-kristal-marble-stearin-3-jam-pembakaran/02.webp
+  - ../../assets/products/lilin-kristal-marble-stearin-3-jam-pembakaran/03.webp
+  - ../../assets/products/lilin-kristal-marble-stearin-3-jam-pembakaran/04.webp
+  - ../../assets/products/lilin-kristal-marble-stearin-3-jam-pembakaran/05.webp
 i18n:
   id:
     name: Lilin Kristal Marble Stearin (3 Jam Pembakaran)

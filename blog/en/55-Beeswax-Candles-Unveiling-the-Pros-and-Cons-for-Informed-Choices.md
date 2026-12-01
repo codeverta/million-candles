@@ -1,6 +1,7 @@
 ---
 title: "Beeswax Candles: Unveiling the Pros and Cons for Informed Choices"
 date: "2025-08-28"
+image: "/Million-Candles/Lilin MK/3.webp"
 desc: "Explore the advantages & disadvantages of beeswax candles. Discover their natural benefits, drawbacks & if they're right for you. Learn more now!"
 tags: "Beeswax Candles, Natural Candles, Candle Benefits, Candle Drawbacks, Sustainable Candles"
 ---

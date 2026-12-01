@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Mengambil Gambar Lilin Berkualiti Tinggi untuk E-dagang"
 date: "2025-11-02"
+image: "/Million-Candles/Lilin TL Kuning/3.webp"
 desc: "Tingkatkan jualan lilin anda dengan gambar profesional! Ketahui teknik pencahayaan, sudut, & peralatan terbaik untuk fotografi lilin e-dagang. Klik sekarang!"
 tags: "fotografi lilin, e-dagang, produk fotografi, tips fotografi, fotografi produk"
 ---

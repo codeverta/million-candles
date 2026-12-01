@@ -1,6 +1,7 @@
 ---
 title: "Audit Kastam Pasca Import: Prosedur & Tips Mengatasinya dengan Efektif"
 date: "2024-03-08"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/2.webp"
 desc: "Ketahui prosedur audit kastam pasca import di Malaysia. Lindungi perniagaan anda! Panduan lengkap & tips penting untuk menghadapi audit kastam dengan yakin. #auditkastam #importmalaysia"
 tags: "Audit Kastam, Pasca Import, Import Malaysia, Prosedur Kastam, Pemeriksaan Kastam"
 ---

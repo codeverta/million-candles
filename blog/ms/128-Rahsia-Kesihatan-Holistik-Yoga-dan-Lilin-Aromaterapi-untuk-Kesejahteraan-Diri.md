@@ -1,6 +1,7 @@
 ---
 title: "Rahsia Kesihatan Holistik: Yoga dan Lilin Aromaterapi untuk Kesejahteraan Diri"
 date: "2025-10-28"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Temui rahsia kesejahteraan holistik dengan yoga dan lilin aromaterapi! Tips relaksasi, kurangkan stres, dan tingkatkan fokus. Panduan lengkap untuk hidup sihat!"
 tags: "yoga, lilin aromaterapi, kesejahteraan, relaksasi, kesihatan holistik"
 ---

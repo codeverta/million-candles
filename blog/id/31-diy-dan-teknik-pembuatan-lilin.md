@@ -1,6 +1,7 @@
 ---
 title: "DIY dan Teknik Pembuatan Lilin"
 date: "2025-04-1"
+image: "/Million-Candles/Lilin MT/IMG_9577.webp"
 desc: "Pembuatan lilin secara mandiri atau DIY (Do-It-Yourself) semakin populer di kalangan pecinta kerajinan tangan. Selain sebagai hobi yang menyenangkan, membuat lilin sendiri juga memberikan kebebasan dalam menentukan warna, aroma, dan bentuk yang diinginkan. Artikel ini akan membahas secara lengkap mengenai DIY dan teknik pembuatan lilin dengan berbagai metode dan tips praktis."
 tags: "Toko Lilin Terdekat, Lilin Aromaterapi, Lilin, lilin aromaterapi terdekat, bahan dasar lilin"
 ---

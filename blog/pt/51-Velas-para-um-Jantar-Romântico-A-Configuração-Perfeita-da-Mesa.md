@@ -1,6 +1,7 @@
 ---
 title: "Velas para um Jantar Romântico: A Configuração Perfeita da Mesa"
 date: "2025-11-30"
+image: "/Million-Candles/Lilin Memories Putih  /1.webp"
 desc: "Crie o ambiente ideal para um jantar romântico inesquecível! Descubra como as velas certas transformam sua mesa em um cenário mágico e apaixonante."
 tags: "velas românticas, jantar romântico, decoração de mesa, ambiente romântico, souvenirlilin.id"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "As Melhores Mechas para Velas de Soja: Guia Completo para Escolher"
 date: "2025-11-23"
+image: "/Million-Candles/Lilin-Gelas-Biru/1.webp"
 desc: "Descubra as melhores mechas para velas de soja! Guia essencial com tipos, tamanhos e dicas para criar velas perfeitas. Ilumine com qualidade e segurança!"
 tags: "mechas para velas de soja, velas de soja, tipos de mechas, pavios para velas, como fazer velas"
 ---

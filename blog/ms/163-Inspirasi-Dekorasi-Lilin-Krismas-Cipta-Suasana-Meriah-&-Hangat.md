@@ -1,6 +1,7 @@
 ---
 title: "Inspirasi Dekorasi Lilin Krismas: Cipta Suasana Meriah & Hangat"
 date: "2025-11-06"
+image: "/Million-Candles/Lilin Kristal Putih Sedang/IMG_20240806_075109-Photoroom.webp"
 desc: "Dapatkan inspirasi dekorasi lilin Krismas yang unik & menawan! Jadikan rumah anda lebih meriah & hangat dengan idea kreatif ini. Kunjungi souvenirlilin.id!"
 tags: "Dekorasi Krismas, Lilin Krismas, Hiasan Rumah Krismas, Inspirasi Dekorasi, Suasana Krismas"
 ---

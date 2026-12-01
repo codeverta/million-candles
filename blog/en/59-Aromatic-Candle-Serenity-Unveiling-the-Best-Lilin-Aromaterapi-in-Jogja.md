@@ -1,6 +1,7 @@
 ---
 title: "Aromatic Candle Serenity: Unveiling the Best Lilin Aromaterapi in Jogja"
 date: "2025-08-29"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Discover Jogja's best aromatic candles! Explore local artisans, unique scents, & create a relaxing ambiance. Find your perfect lilin aromaterapi today! #JogjaCandles"
 tags: "aromatic candles Jogja, lilin aromaterapi Jogja, Jogja aromatherapy, scented candles, Jogja souvenirs"
 ---

@@ -6,6 +6,7 @@ desc: "Lilin besar adalah jenis lilin yang memiliki ukuran lebih besar dari lili
 tags: "lilin, pabrik lilin, sejarah lilin, jenis lilin, manfaat lilin, lilin aromaterapi, pembuatan lilin, tips lilin"
 
 date: "2024-08-28"
+image: "/Million-Candles/Lilin-Gelas-Biru/3.webp"
 ---
 
 ## Pengenalan tentang Lilin Besar

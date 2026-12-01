@@ -1,6 +1,7 @@
 ---
 title: "Candles for Sale in Jogja: Find the Perfect Flame for Every Occasion"
 date: "2025-08-27"
+image: "/Million-Candles/Lilin Memories Putih  /2.webp"
 desc: "Looking for candles in Jogja? Discover a wide selection, from fragrant aromatherapy candles to elegant decorative pieces. Illuminate your life with us!"
 tags: "Candles Jogja, Buy Candles Yogyakarta, Candle Shop Jogja, Souvenir Lilin Jogja, Decorative Candles"
 ---

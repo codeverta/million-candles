@@ -1,6 +1,7 @@
 ---
 title: "Toko Lilin di Nusa Tenggara Timur: Pilihan Terbaik untuk Kebutuhan Ibadah & Dekorasi"
 date: "2025-04-17"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 desc: "Cari toko lilin di Nusa Tenggara Timur? Temukan rekomendasi terbaik untuk lilin ibadah, dekoratif, dan souvenir dengan harga terjangkau dan kualitas unggulan."
 tags: "lilin aromaterapi terdekat, jual lilin ntt, toko lilin terdekat"
 ---

@@ -41,6 +41,9 @@ const REMOVED_PAGES = [
   ["/store/orders", "/products"],
   ["/store/profile", "/products"],
   ["/products/glass-candle", "/products"],
+  ["/products/wadah-kaleng-aluminium-hitam", "/products"],
+  ["/products/tali-goni-tali-rami", "/products"],
+  ["/products/cotton-candle-wick-thread", "/products"],
 ];
 
 const RULES = [

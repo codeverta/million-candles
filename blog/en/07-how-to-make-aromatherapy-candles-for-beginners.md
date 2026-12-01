@@ -1,6 +1,7 @@
 ---
 title: "The Complete Guide: How to Make Aromatherapy Candles from Palm Wax at Home for Beginners"
 date: "2025-06-23"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Learn step-by-step how to make eco-friendly scented candles using palm wax. A comprehensive guide for beginners, from preparing tools to tips for avoiding mistakes."
 tags: "how to make candles, palm wax, aromatherapy candle, DIY candles, candle gift, Million Candles"
 ---

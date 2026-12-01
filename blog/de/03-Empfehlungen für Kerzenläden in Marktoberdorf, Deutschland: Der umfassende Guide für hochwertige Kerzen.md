@@ -2,6 +2,7 @@
 
 title: "Empfehlungen für Kerzenläden in Marktoberdorf, Deutschland: Der umfassende Guide für hochwertige Kerzen"
 date: "2025-12-15"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Umfassende Empfehlungen für den Kauf von Kerzen in Marktoberdorf, Deutschland, inklusive lokaler Geschäfte, Tipps zur Auswahl und Inspiration für jeden Anlass."
 tags: "Kerzen Marktoberdorf, Kerzenladen Deutschland, Duftkerzen Bayern, Kerzen kaufen"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Peraturan Import Telefon Bimbit (HP) dan Peranti Elektronik Terpakai untuk Dijual Semula di Malaysia"
 date: "2025-10-19"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Panduan lengkap peraturan import telefon bimbit (HP) & peranti elektronik terpakai ke Malaysia. Ketahui syarat, prosedur, cukai & elakkan masalah kastam! Kembangkan bisnes anda!"
 tags: "Import HP, Peranti Elektronik Terpakai, Peraturan Import Malaysia, Kastam Malaysia, Bisnes Elektronik"
 ---

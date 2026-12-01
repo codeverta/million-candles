@@ -1,6 +1,7 @@
 ---
 title: "Velas para Meditação e Yoga: Guia Completo para Relaxamento e Foco"
 date: "2025-11-21"
+image: "/Million-Candles/Memories 2 Biji/IMG_5233.webp"
 desc: "Descubra como as velas potencializam a meditação e o yoga. Explore cores, aromas e rituais para criar um ambiente de paz e concentração. #Meditação #Yoga #Velas"
 tags: "Meditação com Velas, Yoga com Velas, Aromaterapia, Bem-Estar, Relaxamento"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "How Long Does Aromatherapy Candle Last? Maximize Burn Time & Scent"
 date: "2025-08-30"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/2.webp"
 desc: "Discover how long aromatherapy candles typically last & learn expert tips to maximize burn time, fragrance, and get the most out of your scented candles."
 tags: "aromatherapy candle, burn time, candle care, scented candle, candle longevity"
 ---

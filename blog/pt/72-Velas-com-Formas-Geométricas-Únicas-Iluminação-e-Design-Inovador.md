@@ -1,6 +1,7 @@
 ---
 title: "Velas com Formas Geométricas Únicas: Iluminação e Design Inovador"
 date: "2025-12-06"
+image: "/Million-Candles/KL20 Merah/IMG_9596.webp"
 desc: "Descubra a elegância e originalidade das velas com formas geométricas únicas. Ilumine seu espaço com design inovador e sofisticação. Visite souvenirlilin.id!"
 tags: "velas geométricas, design de velas, decoração com velas, velas artesanais, formas geométricas"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Candle Wax Types for Crafts: A Comprehensive Guide"
 date: "2025-08-25"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Explore various candle wax types perfect for crafting! Discover the best wax for DIY projects, from soy to beeswax, and unleash your creativity. Visit souvenirlilin.id!"
 tags: "Candle Wax, Crafts, DIY Candles, Wax Types, Candle Making"
 ---

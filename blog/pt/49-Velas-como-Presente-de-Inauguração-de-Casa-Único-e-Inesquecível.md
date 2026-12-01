@@ -1,6 +1,7 @@
 ---
 title: "Velas como Presente de Inauguração de Casa Único e Inesquecível"
 date: "2025-11-30"
+image: "/Million-Candles/Lilin Gelas Ungu/2.webp"
 desc: "Surpreenda com velas! Um presente de inauguração único, elegante e com aroma inesquecível. Ilumine a nova casa com o presente perfeito! Descubra em souvenirlilin.id."
 tags: "velas aromáticas, presente de inauguração, ideias de presentes, decoração de casa, souvenirlilin.id"
 ---

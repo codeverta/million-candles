@@ -1,6 +1,7 @@
 ---
 title: "Cara Mengira Tarif Bea Masuk Anti-Dumping: Panduan Lengkap untuk Produk Import"
 date: "2025-10-22"
+image: "/Million-Candles/Lilin Memories Putih  /IMG_9651.webp"
 desc: "Fahami cara mengira tarif bea masuk anti-dumping untuk produk import tertentu. Artikel ini membongkar formula, contoh, dan tips penting. Elakkan kejutan kos import!"
 tags: "Bea Masuk Anti-Dumping, Tarif Import, Perdagangan Antarabangsa, Import Produk, Kiraan Bea Masuk"
 ---

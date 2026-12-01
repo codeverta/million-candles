@@ -1,6 +1,7 @@
 ---
 title: "Pasar Dalam Talian Terbaik: Di Mana Hendak Jual Lilin Anda Secara Online di Malaysia"
 date: "2025-11-02"
+image: "/Million-Candles/BCS Pink/2.webp"
 desc: "Nak jual lilin online di Malaysia? Ketahui platform terbaik untuk mengembangkan bisnes anda! Panduan lengkap tentang pasar dalam talian terbaik untuk lilin."
 tags: "jual lilin online, pasar dalam talian, perniagaan lilin, e-dagang lilin, Malaysia"
 ---

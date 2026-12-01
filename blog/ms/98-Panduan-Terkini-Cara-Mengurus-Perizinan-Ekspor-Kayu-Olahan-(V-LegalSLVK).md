@@ -1,6 +1,7 @@
 ---
 title: "Panduan Terkini: Cara Mengurus Perizinan Ekspor Kayu Olahan (V-Legal/SLVK)"
 date: "2025-10-20"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /4.webp"
 desc: "Ekspor kayu olahan kini lebih mudah! Pelajari cara mengurus perizinan V-Legal/SLVK terbaru dengan panduan lengkap ini. Pastikan bisnis anda patuh & berkembang!"
 tags: "Ekspor Kayu Olahan, V-Legal, SLVK, Perizinan Ekspor, Kayu Indonesia"
 ---

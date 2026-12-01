@@ -1,6 +1,7 @@
 ---
 title: "Indomaret Candle Prices: A Deep Dive into Affordability & Usage"
 date: "2025-08-22"
+image: "/Million-Candles/Lilin-Gelas-Biru/1.webp"
 desc: "Discover Indomaret's candle prices, types, and uses. From emergency lighting to creating ambiance, understand the cost & benefits of these everyday essentials."
 tags: "Indomaret Candles, Candle Prices, Emergency Lighting, Cheap Candles, Souvenir Lilin"
 ---

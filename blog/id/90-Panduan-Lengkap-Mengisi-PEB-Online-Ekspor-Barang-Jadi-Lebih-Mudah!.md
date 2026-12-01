@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap Mengisi PEB Online: Ekspor Barang Jadi Lebih Mudah!"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Ekspor barang kini lebih mudah! Pelajari panduan lengkap pengisian PEB online. Hindari kesalahan, ekspor lancar, bisnis berkembang. Baca sekarang!"
 tags: "PEB Online, Ekspor Barang, Pemberitahuan Ekspor Barang, Bea Cukai, Panduan Ekspor"
 ---

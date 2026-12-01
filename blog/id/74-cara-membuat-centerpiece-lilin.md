@@ -1,6 +1,7 @@
 ---
 title: "DIY: Cara Membuat Centerpiece Lilin yang Elegan untuk Meja Makan"
 date: "2025-05-15"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Ingin meja makan Anda tampil elegan tanpa repot? Ikuti panduan DIY lengkap untuk membuat centerpiece lilin estetik dengan bahan-bahan sederhana dan mudah ditemukan."
 tags: "DIY dekorasi, centerpiece lilin, dekorasi meja makan"
 toc: true

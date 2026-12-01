@@ -1,6 +1,7 @@
 ---
 title: "Candle Crafts: Unveiling Their Multifaceted Purposes & Uses"
 date: "2025-08-28"
+image: "/Million-Candles/Lilin MK/4.webp"
 desc: "Explore the diverse world of candle crafts! From illuminating homes to aromatherapy, discover the functional and aesthetic purposes of candle creations."
 tags: "candle crafts, candle making, candle art, decorative candles, candle purposes"
 ---

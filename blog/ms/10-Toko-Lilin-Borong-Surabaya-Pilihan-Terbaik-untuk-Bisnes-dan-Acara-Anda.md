@@ -1,6 +1,7 @@
 ---
 title: "Toko Lilin Borong Surabaya: Pilihan Terbaik untuk Bisnes dan Acara Anda"
 date: "2024-09-11"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Cari pembekal lilin borong di Surabaya? Dapatkan harga terbaik, pilihan lilin lengkap, & penghantaran pantas. Sesuai untuk bisnes, majlis, & kegunaan harian!"
 tags: "Toko Lilin Surabaya, Lilin Borong, Pembekal Lilin, Harga Lilin Grosir, Lilin Murah Surabaya"
 ---

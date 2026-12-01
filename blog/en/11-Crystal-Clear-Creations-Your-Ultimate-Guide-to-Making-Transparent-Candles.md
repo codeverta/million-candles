@@ -1,6 +1,7 @@
 ---
 title: "Crystal Clear Creations: Your Ultimate Guide to Making Transparent Candles"
 date: "2025-08-13"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Unleash your inner artisan! Learn the secrets to crafting stunning, transparent candles at home. A comprehensive guide to supplies, techniques & troubleshooting."
 tags: "clear candles, transparent candles, candle making, DIY candles, candle tutorial"
 ---

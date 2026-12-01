@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Surat Pernyataan Mutu (SPM) dan Impaknya dalam Eksport Malaysia"
 date: "2025-10-22"
+image: "/Million-Candles/Memories 2 Biji/IMG_5233.webp"
 desc: "Ketahui selok-belok Surat Pernyataan Mutu (SPM) & peranan pentingnya dalam melancarkan eksport Malaysia. Panduan lengkap untuk pengeksport! Lawati souvenirlilin.id."
 tags: "Surat Pernyataan Mutu, SPM, Eksport Malaysia, Perdagangan Antarabangsa, Piawaian Kualiti"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Unveiling the Radiant Benefits of Beeswax Candles: A Comprehensive Guide"
 date: "2025-09-27"
+image: "/Million-Candles/Lilin Kristal Putih Sedang/IMG_20240806_075109-Photoroom.webp"
 desc: "Discover the amazing benefits of beeswax candles! From air purification to natural fragrance, explore why these candles are a healthier & eco-friendly choice."
 tags: "beeswax candles, candle benefits, natural candles, air purification, sustainable candles"
 ---

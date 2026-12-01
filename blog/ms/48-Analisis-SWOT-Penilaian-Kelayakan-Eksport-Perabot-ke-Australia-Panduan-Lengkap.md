@@ -1,6 +1,7 @@
 ---
 title: "Analisis SWOT: Penilaian Kelayakan Eksport Perabot ke Australia - Panduan Lengkap"
 date: "2025-10-08"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Kaji potensi pasaran Australia! Analisis SWOT lengkap untuk eksport perabot. Kenalpasti peluang, ancaman, kekuatan & kelemahan anda. Mula eksport dengan yakin!"
 tags: "Analisis SWOT, Eksport Perabot, Pasaran Australia, Strategi Perniagaan, Peluang Eksport"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Tips Memilih Lilin yang Aman dan Berkualitas Tinggi"
 date: "2023-03-24"
+image: "/Million-Candles/Lilin Gelas Putih/2.webp"
 desc: "Lilin sering kali menjadi pilihan untuk memperindah dekorasi rumah atau untuk memberikan aroma yang menenangkan. Namun, ada beberapa hal yang perlu dipertimbangkan ketika memilih lilin, terutama dalam hal keamanan dan kualitas. Berikut adalah beberapa tips memilih lilin yang aman dan berkualitas tinggi."
 tags: "lilin, dekorasi rumah, aroma terapi, bahan baku lilin, keamanan lilin"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Velas e Astrologia: Desvendando Significados e Influências Cósmicas"
 date: "2025-11-28"
+image: "/Million-Candles/Lilin TL Putih/2.webp"
 desc: "Explore a fascinante ligação entre velas e astrologia. Descubra como cores, aromas e rituais de velas se conectam com os signos e influenciam sua vida. ✨"
 tags: "velas, astrologia, significados, rituais, signos"
 ---

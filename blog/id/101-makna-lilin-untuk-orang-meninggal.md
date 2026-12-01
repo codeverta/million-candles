@@ -1,6 +1,7 @@
 ---
 title: "Arti Lilin Merah di Kuburan dan Makam: Makna, Sejarah, dan Perspektif Islam"
 date: "2026-09-23"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Arti lilin merah di kuburan dan makam: makna simbolik, latar budaya, sejarah, hingga perspektif Islam tentang kenapa orang meninggal dikasih lilin."
 tags: "lilin merah, lilin kuburan, lilin makam, arti lilin, lilin orang meninggal"
 ---

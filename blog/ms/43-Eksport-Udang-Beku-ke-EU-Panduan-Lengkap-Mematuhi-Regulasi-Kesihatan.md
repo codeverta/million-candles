@@ -1,6 +1,7 @@
 ---
 title: "Eksport Udang Beku ke EU: Panduan Lengkap Mematuhi Regulasi Kesihatan"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin TL Putih/2.webp"
 desc: "Panduan komprehensif eksport udang beku ke EU! Fahami regulasi kesihatan, prosedur, dan dapatkan tips agar produk anda menepati piawaian tertinggi."
 tags: "Eksport Udang Beku, Regulasi EU, Kesihatan Makanan, Prosedur Eksport, Piawaian Perikanan"
 ---

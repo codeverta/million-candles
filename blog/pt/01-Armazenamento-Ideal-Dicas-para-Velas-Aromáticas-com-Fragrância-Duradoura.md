@@ -1,6 +1,7 @@
 ---
 title: "Armazenamento Ideal: Dicas para Velas Aromáticas com Fragrância Duradoura"
 date: "2025-11-18"
+image: "/Million-Candles/Lilin Memories Putih  /2.webp"
 desc: "Prolongue o aroma das suas velas! Descubra dicas infalíveis de armazenamento para preservar a fragrância por mais tempo. Aromatize sua casa por mais tempo!"
 tags: "armazenamento de velas, fragrância duradoura, dicas velas, velas aromáticas, conservação de velas"
 ---

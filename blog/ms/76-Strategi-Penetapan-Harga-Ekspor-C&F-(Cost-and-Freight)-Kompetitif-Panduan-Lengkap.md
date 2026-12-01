@@ -1,6 +1,7 @@
 ---
 title: "Strategi Penetapan Harga Ekspor C&F (Cost and Freight) Kompetitif: Panduan Lengkap"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin TL Putih/2.webp"
 desc: "Pelajari strategi penetapan harga ekspor C&F yang kompetitif! Tingkatkan keuntungan dan daya saing produk anda di pasaran global. Temui rahsia kejayaan eksport!"
 tags: "Harga Ekspor, C&F, Cost and Freight, Strategi Harga, Daya Saing Ekspor"
 ---

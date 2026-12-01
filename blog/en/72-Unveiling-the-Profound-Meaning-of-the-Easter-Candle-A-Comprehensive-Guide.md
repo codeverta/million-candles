@@ -1,6 +1,7 @@
 ---
 title: "Unveiling the Profound Meaning of the Easter Candle: A Comprehensive Guide"
 date: "2025-09-03"
+image: "/Million-Candles/KL20 Merah/IMG_9596.webp"
 desc: "Explore the rich symbolism and deep spiritual meaning of the Easter Candle. Learn its history, significance, and how it illuminates the Easter season."
 tags: "Easter Candle, Paschal Candle, Easter Symbolism, Liturgy, Resurrection"
 ---

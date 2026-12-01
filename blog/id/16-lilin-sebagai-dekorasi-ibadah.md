@@ -3,6 +3,7 @@ title: "Lilin sebagai Dekorasi Ibadah: Menyemarakkan Natal dan Momen Spiritual L
 desc: "Lilin telah lama menjadi bagian integral dari berbagai ritual dan perayaan spiritual di seluruh dunia. Dari gereja yang dihiasi oleh deretan lilin yang menyala terang hingga rumah-rumah yang dipenuhi dengan cahaya hangat selama Natal, lilin bukan hanya sumber cahaya, tetapi juga simbol ketenangan, harapan, dan spiritualitas."
 tags: "lilin, dekorasi rumah, aroma terapi, bahan baku lilin, keamanan lilin"
 date: "2024-7-27"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 ---
 
 Lilin telah lama menjadi bagian integral dari berbagai ritual dan perayaan spiritual di seluruh dunia. Dari gereja yang dihiasi oleh deretan lilin yang menyala terang hingga rumah-rumah yang dipenuhi dengan cahaya hangat selama Natal, lilin bukan hanya sumber cahaya, tetapi juga simbol ketenangan, harapan, dan spiritualitas.

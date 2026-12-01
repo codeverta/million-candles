@@ -1,6 +1,7 @@
 ---
 title: "Analisis Mendalam: Kaedah Pembayaran Pendahuluan (Advance Payment) dalam Import - Panduan Lengkap"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin MK/7.webp"
 desc: "Ketahui selok-belok kaedah pembayaran pendahuluan (advance payment) dalam import. Analisis risiko, kelebihan, & strategi untuk import yang berjaya. Panduan lengkap!"
 tags: "Advance Payment, Import, Pembayaran Pendahuluan, Perdagangan Antarabangsa, Risiko Import"
 ---

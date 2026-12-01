@@ -1,6 +1,7 @@
 ---
 title: "Velas Perfumadas de Limão: O Segredo para um Ar Fresco e Revigorante"
 date: "2025-11-19"
+image: "/Million-Candles/Lilin-Gelas-Biru/1.webp"
 desc: "Descubra como as velas perfumadas de limão purificam o ar e criam um ambiente energizante.  Aroma cítrico para um lar mais fresco e acolhedor.  Visite souvenirlilin.id!"
 tags: "Velas de limão, Purificador de ar, Aromaterapia, Fragrância cítrica, Ambiente fresco"
 ---

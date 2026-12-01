@@ -1,6 +1,7 @@
 ---
 title: "Aromatherapy Candles for Pregnancy: Safe Scents & Relaxation Tips"
 date: "2025-08-31"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Discover the safe & soothing benefits of aromatherapy candles during pregnancy. Learn about essential oils, choosing the right candle, & safety tips for expecting mothers."
 tags: "pregnancy, aromatherapy, candles, essential oils, relaxation"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Paraffin Wax Price Per KG: A Comprehensive Guide to Costs and Factors"
 date: "2025-08-22"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /3.webp"
 desc: "Discover the current paraffin wax price per KG & factors influencing it. From bulk purchases to market trends, understand paraffin wax costs. Visit souvenirlilin.id!"
 tags: "paraffin wax price, wax price per kg, candle making supplies, wax cost, souvenirlilin.id"
 ---

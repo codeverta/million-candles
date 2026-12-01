@@ -1,6 +1,7 @@
 ---
 title: "Velas com Flores Secas Naturais Dentro: Beleza Aromática e Natural"
 date: "2025-12-06"
+image: "/Million-Candles/BCS Pink/3.webp"
 desc: "Descubra a beleza e o aroma das velas com flores secas naturais. Decoração elegante e natural para um ambiente relaxante e acolhedor. Compre em souvenirlilin.id!"
 tags: "velas com flores secas, velas aromáticas naturais, decoração com velas, presentes artesanais, souvenirlilin.id"
 ---

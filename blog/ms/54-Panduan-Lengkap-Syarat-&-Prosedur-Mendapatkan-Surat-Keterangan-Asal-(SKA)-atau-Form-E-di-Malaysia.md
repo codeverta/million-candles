@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Syarat & Prosedur Mendapatkan Surat Keterangan Asal (SKA) atau Form E di Malaysia"
 date: "2025-10-09"
+image: "/Million-Candles/Lilin MK/2.webp"
 desc: "Eksport produk Malaysia? Dapatkan SKA (Form E) dengan mudah! Panduan lengkap ini membongkar syarat, prosedur & manfaatnya. Tingkatkan daya saing produk anda!"
 tags: "Surat Keterangan Asal, SKA, Form E, Eksport Malaysia, Perdagangan Antarabangsa"
 ---

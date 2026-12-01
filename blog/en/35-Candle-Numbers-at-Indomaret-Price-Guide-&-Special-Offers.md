@@ -1,6 +1,7 @@
 ---
 title: "Candle Numbers at Indomaret: Price Guide & Special Offers"
 date: "2025-08-21"
+image: "/Million-Candles/Lilin Gelas Ungu/4.webp"
 desc: "Discover the prices of number candles at Indomaret. Find deals, sizes, and tips for birthday celebrations. Plus, explore unique souvenir candle options!"
 tags: "candle numbers, indomaret prices, birthday candles, number candle price, souvenir candles"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "DIY Delight: The Ultimate Guide to Making Candles with Palm Wax"
 date: "2025-08-14"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Unlock the secrets to crafting stunning candles with palm wax! Learn a simple, eco-friendly method for creating beautiful, long-lasting candles at home. Visit souvenirlilin.id!"
 tags: "Palm Wax Candles, Candle Making, DIY Candles, Natural Candles, Home Fragrance"
 ---

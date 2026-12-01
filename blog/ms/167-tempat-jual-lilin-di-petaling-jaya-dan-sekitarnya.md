@@ -1,6 +1,7 @@
 ---
 title: "Tempat Jual Lilin di Petaling Jaya dan Sekitarnya yang Paling Lengkap dan Terpercaya"
 date: "2025-12-12"
+image: "/Million-Candles/Lilin MK/2.webp"
 desc: "Panduan lengkap mencari tempat jual lilin di Petaling Jaya dan sekitarnya untuk dekorasi, aromaterapi, acara, ibadah, dan keperluan komersial."
 tags: "jual lilin petaling jaya, lilin aromaterapi pj, kedai lilin malaysia, lilin dekorasi pj, supplier lilin malaysia"
 ---

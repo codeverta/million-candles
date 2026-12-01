@@ -1,6 +1,7 @@
 ---
 title: "Makna Lilin dalam Perayaan Jumat Agung dan Paskah 2025"
 date: "2025-04-18"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Temukan cara membuat Reed diffuser sendiri di rumah dengan bahan alami. Panduan lengkap, mudah, dan hemat untuk mengharumkan ruangan secara alami."
 tags: "jumat agung, jual lilin paskah, toko lilin terdekat, lilin paskah"
 ---

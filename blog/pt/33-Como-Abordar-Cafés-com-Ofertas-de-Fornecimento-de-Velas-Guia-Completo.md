@@ -1,6 +1,7 @@
 ---
 title: "Como Abordar Cafés com Ofertas de Fornecimento de Velas: Guia Completo"
 date: "2025-11-26"
+image: "/Million-Candles/BCM/1.webp"
 desc: "Descubra como abordar cafés com ofertas de velas de forma eficaz! Estratégias, dicas de apresentação, e como construir parcerias duradouras e lucrativas."
 tags: "fornecimento de velas, cafés, vendas B2B, parcerias comerciais, velas para restaurantes"
 ---

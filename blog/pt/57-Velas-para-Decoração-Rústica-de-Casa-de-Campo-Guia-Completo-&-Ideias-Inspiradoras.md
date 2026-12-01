@@ -1,6 +1,7 @@
 ---
 title: "Velas para Decoração Rústica de Casa de Campo: Guia Completo & Ideias Inspiradoras"
 date: "2025-12-02"
+image: "/Million-Candles/Lilin Gelas Putih/2.webp"
 desc: "Ilumine sua casa com velas! Descubra como velas rústicas transformam sua decoração farmhouse, criando um ambiente acolhedor e cheio de charme. Dicas e inspirações!"
 tags: "velas rústicas, decoração farmhouse, decoração com velas, casa de campo, iluminação ambiente"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Strategi Penjenamaan Produk Buatan Tangan: Tarik Pelanggan & Tingkatkan Jualan"
 date: "2025-11-01"
+image: "/Million-Candles/BCS Pink/1.webp"
 desc: "Panduan lengkap strategi penjenamaan produk buatan tangan. Tarik pelanggan dengan jenama yang kuat, unik & bermakna. Tingkatkan jualan produk anda!"
 tags: "produk buatan tangan, penjenamaan, strategi pemasaran, kraf tangan, perniagaan kecil"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Tips & Trik Lulus Verifikasi Kastam Laluan Merah untuk Pengimport Berisiko Rendah"
 date: "2025-10-07"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Laluan Merah Kastam bikin pening kepala? Jangan risau! Ketahui tips & trik lulus verifikasi dengan mudah. Import barang lancar, bisnes pun berkembang! #KastamMalaysia #ImportExport"
 tags: "Laluan Merah Kastam, Verifikasi Pabean, Importir Malaysia, Tips Import, Prosedur Kastam"
 ---

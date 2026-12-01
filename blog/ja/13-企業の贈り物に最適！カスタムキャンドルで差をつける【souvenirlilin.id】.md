@@ -1,6 +1,7 @@
 ---
 title: "企業の贈り物に最適！カスタムキャンドルで差をつける【souvenirlilin.id】"
 date: "2025-11-08"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/3.webp"
 desc: "企業の印象を格上げするカスタムキャンドル。企業のロゴやメッセージを添えて、記憶に残る特別な贈り物を。souvenirlilin.idで最高のギフトを見つけよう！"
 tags: "カスタムキャンドル, 企業ギフト, オリジナルギフト, 記念品, souvenir"
 ---

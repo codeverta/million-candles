@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Syarat Teknikal & Pensijilan Mutu Eksport Produk Herba ke Jepun"
 date: "2025-10-04"
+image: "/Million-Candles/BCM/1.webp"
 desc: "Eksport herba ke Jepun? Ketahui syarat teknikal & pensijilan mutu terkini! Panduan komprehensif untuk pastikan produk anda mematuhi piawaian Jepun. #eksportherba #jepun #pensijilan"
 tags: "Eksport Herba Jepun, Syarat Teknikal, Pensijilan Mutu, MHLW, Piawaian Kualiti"
 ---

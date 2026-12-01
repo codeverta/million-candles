@@ -1,6 +1,7 @@
 ---
 title: "Where to Buy Soy Wax: Your Ultimate Guide to Finding the Perfect Source"
 date: "2025-08-20"
+image: "/Million-Candles/Lilin MT/IMG_9577.webp"
 desc: "Discover the best places to buy soy wax for your candle making, from local craft stores to online retailers. Find quality soy wax & pricing tips here!"
 tags: "soy wax, candle making supplies, soy wax vendors, where to buy soy wax, candle making"
 ---

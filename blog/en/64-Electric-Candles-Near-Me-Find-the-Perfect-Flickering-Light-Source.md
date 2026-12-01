@@ -1,6 +1,7 @@
 ---
 title: "Electric Candles Near Me: Find the Perfect Flickering Light Source"
 date: "2025-08-31"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Looking for electric candles nearby? Discover the best options for safe, realistic flameless candles! Find stores, brands, and tips in our guide."
 tags: "electric candles, flameless candles, LED candles, battery operated candles, candles near me"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Velas que Combinam com os Signos do Zodíaco: Encontre a Sua Vela Astrológica Perfeita"
 date: "2025-11-28"
+image: "/Million-Candles/Lilin TL Kuning/1.webp"
 desc: "Descubra as velas perfeitas para cada signo do zodíaco! Explore aromas e cores que ressoam com a sua energia astrológica e eleve o seu ambiente. Personalize sua experiência agora!"
 tags: "velas astrológicas, signos do zodíaco, aromas para signos, presentes personalizados, souvenirlilin.id"
 ---

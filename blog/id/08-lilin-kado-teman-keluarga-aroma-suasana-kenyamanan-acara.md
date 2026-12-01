@@ -1,6 +1,7 @@
 ---
 title: "Lilin sebagai Kado yang Paling Disukai oleh Teman dan Keluarga Anda"
 date: "2023-03-24"
+image: "/Million-Candles/Lilin TL Putih/9.webp"
 desc: "Ciptakan suasana yang nyaman dan tenang dengan koleksi lilin terbaik. Lilin bukan hanya sekedar pemanis ruangan, tetapi juga bisa menjadi hadiah kado yang bermanfaat dan bermakna bagi teman dan keluarga Anda. Dengan aroma yang menenangkan dan kemampuan untuk membersihkan udara, lilin bisa membantu Anda merelaksasi tubuh dan pikiran dari kelelahan sehari-hari."
 tags: "lilin, kado, teman, keluarga, aroma, suasana, kenyamanan, acara."
 ---

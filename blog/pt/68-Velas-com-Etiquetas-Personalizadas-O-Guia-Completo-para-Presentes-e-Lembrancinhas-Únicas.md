@@ -1,6 +1,7 @@
 ---
 title: "Velas com Etiquetas Personalizadas: O Guia Completo para Presentes e Lembrancinhas Únicas"
 date: "2025-12-05"
+image: "/Million-Candles/Lilin TL Hitam/2.webp"
 desc: "Descubra o mundo das velas com etiquetas personalizadas! Ideais para presentes, lembrancinhas e eventos especiais. Crie memórias inesquecíveis! souvenirlilin.id"
 tags: "velas personalizadas, etiquetas personalizadas, lembrancinhas, presentes personalizados, velas artesanais"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Velas com Efeito Mármore: Elegância e Sofisticação na Decoração"
 date: "2025-12-06"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Descubra a beleza das velas com efeito mármore! Decore com elegância e sofisticação. Crie ambientes únicos com a nossa coleção exclusiva. Visite souvenirlilin.id!"
 tags: "velas efeito mármore, velas decorativas, decoração elegante, velas artesanais, souvenirlilin.id"
 ---

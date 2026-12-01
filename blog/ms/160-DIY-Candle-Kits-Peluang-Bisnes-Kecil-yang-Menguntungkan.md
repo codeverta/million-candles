@@ -1,6 +1,7 @@
 ---
 title: "DIY Candle Kits: Peluang Bisnes Kecil yang Menguntungkan"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Kristal Putih Sedang/2.webp"
 desc: "Mulakan bisnes lilin anda sendiri dengan DIY candle kits! Panduan lengkap dan praktikal untuk bisnes kecil, dari pemilihan kit hingga strategi pemasaran."
 tags: "DIY Lilin, Bisnes Lilin Kecil, Candle Kits, Perniagaan Lilin, Souvenir Lilin"
 ---

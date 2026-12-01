@@ -1,6 +1,7 @@
 ---
 title: "Affordable Ambiance: Cheap Home Decor Ideas with Candles"
 date: "2025-09-28"
+image: "/Million-Candles/Lilin MK/3.webp"
 desc: "Transform your space with stunning candle decor! Discover cheap home decor ideas with candles that add warmth and style without breaking the bank. #CandleDecor #HomeDecor"
 tags: "Candle Decor, Home Decor, Cheap Decor, Affordable Decor, DIY Decor"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Lilin Wangi Terbaik Sebagai Hadiah Krismas: Pilihan Aroma Memukau"
 date: "2024-11-06"
+image: "/Million-Candles/Lilin-Gelas-Biru/1.webp"
 desc: "Cari hadiah Krismas sempurna? Temui lilin wangi terbaik! Aroma memukau, suasana perayaan & pilihan ideal untuk insan tersayang. Souvenirlilin.id ada jawapannya!"
 tags: "Lilin Wangi Krismas, Hadiah Krismas, Aroma Krismas, Lilin Souvenir, Souvenirlilin.id"
 ---

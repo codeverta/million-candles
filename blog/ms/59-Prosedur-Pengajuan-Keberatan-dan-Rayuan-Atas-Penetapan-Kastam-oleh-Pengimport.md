@@ -1,6 +1,7 @@
 ---
 title: "Prosedur Pengajuan Keberatan dan Rayuan Atas Penetapan Kastam oleh Pengimport"
 date: "2025-10-10"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Fahami prosedur lengkap pengajuan keberatan & rayuan penetapan kastam! Panduan importir tentang hak, dokumen, & langkah penting. Elakkan kerugian! Layari souvenirlilin.id!"
 tags: "keberatan pabean, rayuan kastam, importir, penetapan pabean, prosedur import"
 ---

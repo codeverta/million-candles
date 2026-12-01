@@ -1,6 +1,7 @@
 ---
 title: "Meditasi Cahaya Lilin: Panduan Lengkap Praktik Mindfulness"
 date: "2025-10-30"
+image: "/Million-Candles/Lilin Memories Putih  /IMG_9651.webp"
 desc: "Temukan ketenangan batin dengan meditasi cahaya lilin. Panduan lengkap mindfulness, teknik pernafasan, dan tips mencipta suasana damai. Souvenirlilin.id"
 tags: "meditasi lilin, mindfulness, relaksasi, ketenangan batin, meditasi"
 ---

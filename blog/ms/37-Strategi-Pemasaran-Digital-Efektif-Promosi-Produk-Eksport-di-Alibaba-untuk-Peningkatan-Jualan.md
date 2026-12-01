@@ -1,6 +1,7 @@
 ---
 title: "Strategi Pemasaran Digital Efektif: Promosi Produk Eksport di Alibaba untuk Peningkatan Jualan"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /3.webp"
 desc: "Kuasai strategi pemasaran digital ampuh untuk promosi produk eksport anda di Alibaba! Tingkatkan visibiliti, tarik pelanggan global, dan lonjakkan jualan anda sekarang!"
 tags: "Pemasaran Digital, Alibaba, Eksport, Strategi Pemasaran, E-Dagang"
 ---

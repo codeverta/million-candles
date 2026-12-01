@@ -1,6 +1,7 @@
 ---
 title: "Velas para Rituais Noturnos de Relaxamento: O Guia Completo"
 date: "2025-12-04"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Descubra como as velas transformam seus rituais noturnos em momentos mágicos de relaxamento. Acalme a mente e revitalize o corpo com a luz suave e aromas relaxantes."
 tags: "velas, rituais noturnos, relaxamento, aromaterapia, bem-estar"
 ---

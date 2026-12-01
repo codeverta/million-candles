@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Mencari Supplier Terpercaya di Vietnam untuk Bahan Baku Tekstil"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin TL Kuning/1.webp"
 desc: "Temukan supplier bahan baku tekstil terpercaya di Vietnam! Artikel ini membongkar strategi jitu, tips negosiasi, dan cara menghindari penipuan. Impor tekstil aman!"
 tags: "supplier tekstil Vietnam, bahan baku tekstil, impor tekstil, sourcing Vietnam, tekstil murah"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "How to Make Carved Candles: Expert Guide + 17 Creative Tips"
 date: "2025-05-07"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Discover how to make carved candles with this expert guide, including tools, techniques, and 17 pro tips to perfect your candle art."
 tags: "carved candles, tutorial, expert guide"
 toc: true

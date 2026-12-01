@@ -1,6 +1,7 @@
 ---
 title: "Prosedur dan Kos Mendapatkan Sijil Fitosanitari untuk Eksport Tumbuhan: Panduan Lengkap"
 date: "2024-10-26"
+image: "/Million-Candles/Lilin MK/2.webp"
 desc: "Eksport tumbuhan? Ketahui prosedur lengkap & kos mendapatkan sijil Fitosanitari di Malaysia. Pastikan tumbuhan anda mematuhi piawaian antarabangsa. Lawati souvenirlilin.id!"
 tags: "Sijil Fitosanitari, Eksport Tumbuhan, Kuarantin Tumbuhan, Prosedur Eksport, Kos Eksport"
 ---

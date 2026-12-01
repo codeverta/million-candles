@@ -1,6 +1,7 @@
 ---
 title: "Minyak Pati Terbaik untuk Relaksasi: Panduan Lengkap & Mendalam"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin KL10 Kuning/1.webp"
 desc: "Temui minyak pati terbaik untuk relaksasi & kurangkan stres. Panduan lengkap tentang manfaat, cara guna & pilihan terbaik untuk ketenangan jiwa."
 tags: "Minyak Pati, Relaksasi, Aromaterapi, Stres, Ketenangan"
 ---

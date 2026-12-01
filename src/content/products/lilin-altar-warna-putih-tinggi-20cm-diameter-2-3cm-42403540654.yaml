@@ -1,0 +1,78 @@
+# Lilin Altar Warna Putih Tinggi 20cm Diameter 2.3cm
+# URL: /products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654 (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# video: opsional; src di public/, poster di src/assets.
+# i18n.id wajib; bahasa lain opsional (kosong: en, lalu id).
+order: 30
+code: "42403540654"
+price: 20000
+stock: 999
+images:
+  - ../../assets/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654/01.webp
+  - ../../assets/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654/02.webp
+video:
+  src: /videos/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654.mp4
+  poster: ../../assets/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654/poster.webp
+  duration: 16
+i18n:
+  id:
+    name: Lilin Altar Warna Putih Tinggi 20cm Diameter 2.3cm
+    description: |-
+      Lilin Altar Warna Putih Tinggi 20 cm Diameter 2.3 cm
+
+      - Tahan lama hingga 4 jam
+
+      - Desain elegan dengan tekstur marble
+
+      - Terbuat dari stearin
+
+      - Tersedia dalam berbagai macam warna
+
+      - Digunakan untuk berbagai acara spesial seperti pernikahan, ibadah, dll
+
+      Bahan:
+
+      - Stearin berkualitas tinggi
+
+      Ukuran:
+
+      - Tinggi: 20 cm
+
+      - Diameter: 2.3 cm
+
+      - Berat: 190 gram
+
+      Lilin marble kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga lebih dari 4 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari stearin, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!
+
+      *Sticker label dapat dilepas
+  en:
+    name: White Altar Candle, 20 cm High × 2.3 cm Diameter
+    description: |-
+      White Altar Candle Height 20 cm Diameter 2.3 cm
+
+      - Long lasting up to 4 hours
+
+      - Elegant design with marble texture
+
+      - Made from stearin
+
+      - Available in various colors
+
+      - Used for various special events such as weddings, worship, etc
+
+      Material:
+
+      - High quality stearin
+
+      Size:
+
+      - Height: 20 cm
+
+      - Diameter: 2.3 cm
+
+      - Weight: 190 grams
+
+      Crystal marble candles from Million Candles come with an elegant design and last more than 4 hours. Suitable for beautifying room decoration or providing a calm and comfortable atmosphere. Made from stearin, this candle is available in various colors to suit your needs. Add to cart now and feel the difference!
+
+      *Label stickers can be removed

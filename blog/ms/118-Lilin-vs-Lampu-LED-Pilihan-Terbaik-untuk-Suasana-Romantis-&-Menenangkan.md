@@ -1,6 +1,7 @@
 ---
 title: "Lilin vs Lampu LED: Pilihan Terbaik untuk Suasana Romantis & Menenangkan?"
 date: "2025-10-25"
+image: "/Million-Candles/Lilin TL Kuning/2.webp"
 desc: "Ciptakan suasana idaman! Lilin atau lampu LED untuk ambien? Bandingkan kehangatan, kos, keselamatan & impak alam sekitar. Panduan lengkap untuk pilihan terbaik anda!"
 tags: "Lilin, Lampu LED, Ambien, Pencahayaan, Dekorasi Rumah"
 ---

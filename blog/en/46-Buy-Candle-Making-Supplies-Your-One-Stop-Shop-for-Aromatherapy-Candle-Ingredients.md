@@ -1,6 +1,7 @@
 ---
 title: "Buy Candle Making Supplies: Your One-Stop Shop for Aromatherapy Candle Ingredients"
 date: "2025-08-25"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Find premium aromatherapy candle making supplies online! Discover waxes, fragrances, wicks, and more. Start crafting your scented candles today. Visit souvenirlilin.id!"
 tags: "Candle Making Supplies, Aromatherapy Candles, Candle Ingredients, Candle Wax, Fragrance Oils"
 ---

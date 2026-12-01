@@ -1,6 +1,7 @@
 ---
 title: "Ciptakan Pengalaman Spa Mewah Di Rumah Dengan Lilin Aromaterapi"
 date: "2025-10-29"
+image: "/Million-Candles/Lilin-Gelas-Biru/2.webp"
 desc: "Rileks & manjakan diri! Panduan lengkap mencipta pengalaman spa mewah di rumah dengan lilin aromaterapi. Hilangkan stres, tenang, dan segarkan jiwa!"
 tags: "Spa di Rumah, Aromaterapi, Lilin Aromaterapi, Relaksasi, Kesehatan Mental"
 ---

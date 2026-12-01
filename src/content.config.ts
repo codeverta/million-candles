@@ -41,6 +41,14 @@ const products = defineCollection({
       price: z.number().int().min(0),
       stock: z.number().int().min(0),
       images: z.array(image()).default([]),
+      // Klip produk: src = file di public/, poster = gambar di src/assets.
+      video: z
+        .object({
+          src: z.string(),
+          poster: image(),
+          duration: z.number().optional(),
+        })
+        .optional(),
       i18n: z
         .object({ id: productText.required({ name: true, description: true }) })
         .catchall(productText),

@@ -1,6 +1,7 @@
 ---
 title: "Ideias Criativas com Velas para Surpresas de Aniversário Inesquecíveis"
 date: "2025-11-30"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Descubra ideias incríveis com velas para tornar a surpresa de aniversário inesquecível! Dicas criativas e originais para emocionar quem você ama. Visite souvenirlilin.id!"
 tags: "velas aniversário, surpresa aniversário, ideias criativas, decoração com velas, presentes personalizados"
 ---

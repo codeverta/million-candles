@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Negosiasi Jadual Penghantaran (ETD/ETA) dengan Syarikat Perkapalan"
 date: "2025-10-22"
+image: "/Million-Candles/Lilin MT/IMG_9577.webp"
 desc: "Kuasai seni negosiasi ETD/ETA dengan syarikat perkapalan! Panduan ini mendedahkan strategi, tips & trik untuk dapatkan jadual penghantaran terbaik & elak kelewatan."
 tags: "ETD, ETA, Negosiasi Perkapalan, Logistik, Rantaian Bekalan"
 ---

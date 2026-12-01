@@ -1,6 +1,7 @@
 ---
 title: "Dekorasi Rumah Minimalis dengan Lilin: Sentuhan Hangat dan Elegan"
 date: "2025-10-25"
+image: "/Million-Candles/Lilin KL20 Pink/3.webp"
 desc: "Ciptakan ruang minimalis yang nyaman dan menawan dengan lilin. Panduan lengkap dekorasi rumah minimalis dengan lilin untuk suasana hangat dan elegan. Temukan inspirasi di sini!"
 tags: "Dekorasi Rumah Minimalis, Lilin, Dekorasi Lilin, Gaya Minimalis, Souvenir Lilin"
 ---

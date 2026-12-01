@@ -1,6 +1,7 @@
 ---
 title: "Panduan Efisien: Sertifikasi Halal untuk Eksport Produk ke Negara Muslim"
 date: "2025-10-12"
+image: "/Million-Candles/Lilin KL10 Kuning/3.webp"
 desc: "Eksport ke negara Muslim? Sertifikasi Halal WAJIB! Pelajari cara efisien, langkah demi langkah, dan tips penting agar produk Anda diterima pasar global Halal."
 tags: "Sertifikasi Halal, Eksport Produk, Negara Muslim, Panduan Halal, Souvenirlilin.id"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "DIY Candle Making: A Comprehensive Guide to Crafting Perfect Pillar Candles"
 date: "2025-08-13"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Master the art of candle making! Learn step-by-step how to create beautiful and long-lasting pillar candles. From wax selection to wick placement, we've got you covered."
 tags: "pillar candles, candle making, DIY candles, candle making tutorial, homemade candles"
 ---

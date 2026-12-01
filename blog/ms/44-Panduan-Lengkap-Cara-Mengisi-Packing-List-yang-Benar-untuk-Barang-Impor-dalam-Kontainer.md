@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Mengisi *Packing List* yang Benar untuk Barang Impor dalam Kontainer"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 desc: "Pelajari cara mengisi *Packing List* yang tepat untuk barang impor dalam kontainer. Elakkan kelewatan kastam & pastikan import berjalan lancar! Panduan langkah demi langkah."
 tags: "Packing List, Barang Impor, Kontainer, Kastam, Import"
 ---

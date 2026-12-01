@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Pengajuan Restitusi Bea Masuk dan PDRI (Cukai Import)"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin-Gelas-Biru/1.webp"
 desc: "Ketahui cara pengajuan restitusi Bea Masuk & PDRI (Pajak Dalam Rangka Impor) langkah demi langkah. Panduan lengkap untuk importir di Malaysia. Optimalkan kewangan import anda!"
 tags: "Restitusi Bea Masuk, PDRI, Cukai Import, Import Malaysia, Prosedur Restitusi"
 ---

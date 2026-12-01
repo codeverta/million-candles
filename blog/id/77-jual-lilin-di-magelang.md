@@ -1,6 +1,7 @@
 ---
 title: "6 Tempat Jual Lilin Terdekat di Magelang + Rekomendasi Souvenir Unik dari Souvenirlilin.id"
 date: "2025-05-15"
+image: "/Million-Candles/Lilin MT/2.webp"
 desc: "Butuh lilin darurat, aromaterapi, atau souvenir unik di Magelang? Temukan tempat jual lilin terdekat dan kunjungi Souvenirlilin.id untuk produk eksklusif!"
 tags: "lilin, magelang, souvenir lilin, aromaterapi"
 toc: true

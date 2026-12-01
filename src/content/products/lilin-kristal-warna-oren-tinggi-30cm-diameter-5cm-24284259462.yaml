@@ -1,0 +1,52 @@
+# Lilin Kristal Warna Oren Tinggi 30cm Diameter 5cm
+# URL: /products/lilin-kristal-warna-oren-tinggi-30cm-diameter-5cm-24284259462 (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# video: opsional; src di public/, poster di src/assets.
+# i18n.id wajib; bahasa lain opsional (kosong: en, lalu id).
+order: 43
+code: "24284259462"
+price: 49000
+stock: 999
+images:
+  - ../../assets/products/lilin-kristal-warna-oren-tinggi-30cm-diameter-5cm-24284259462/01.webp
+  - ../../assets/products/lilin-kristal-warna-oren-tinggi-30cm-diameter-5cm-24284259462/02.webp
+  - ../../assets/products/lilin-kristal-warna-oren-tinggi-30cm-diameter-5cm-24284259462/03.webp
+  - ../../assets/products/lilin-kristal-warna-oren-tinggi-30cm-diameter-5cm-24284259462/04.webp
+  - ../../assets/products/lilin-kristal-warna-oren-tinggi-30cm-diameter-5cm-24284259462/05.webp
+video:
+  src: /videos/products/lilin-kristal-warna-oren-tinggi-30cm-diameter-5cm-24284259462.mp4
+  poster: ../../assets/products/lilin-kristal-warna-oren-tinggi-30cm-diameter-5cm-24284259462/poster.webp
+  duration: 15
+i18n:
+  id:
+    name: Lilin Kristal Warna Oren Tinggi 30cm Diameter 5cm
+    description: |-
+      Lilin Kristal Warna Oren Tinggi 30cm Diameter 5cm
+
+      - Dapat menyala hingga 10 jam
+      - Murah dan ekonomis
+      - Terbuat dari stearin
+       
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Lilin ini adalah pilihan sempurna untuk berbagai kebutuhan penerangan Anda. Lilin ini terbuat dari stearin berkualitas tinggi. Setiap batang lilin dapat menyala hingga 10 jam, memberikan pencahayaan yang stabil dan terang. Lilin ini sangat ekonomis dan cocok untuk digunakan sehari-hari atau acara khusus.
+
+      *label sticker/plastik dapat dilepas jika tidak diperlukan
+  en:
+    name: Orange Crystal Candle Height 30cm Diameter 5cm
+    description: |-
+      Colorful Marble Crystal Candle Height 30cm Diameter 5cm
+
+      - Can be on for up to 10 hours
+      - Cheap and economical
+      - Made from stearin
+
+      Material:
+      - High quality stearin
+
+      This candle is the perfect choice for your various lighting needs. This candle is made from high-quality stearin. Each candle can burn for up to 10 hours, providing stable, bright lighting. This candle is very economical and suitable for everyday use or special occasions.
+
+      *sticker/plastic label can be removed if not needed

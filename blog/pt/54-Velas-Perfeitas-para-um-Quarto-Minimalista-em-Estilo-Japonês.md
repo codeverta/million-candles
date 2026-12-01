@@ -1,6 +1,7 @@
 ---
 title: "Velas Perfeitas para um Quarto Minimalista em Estilo Japonês"
 date: "2025-12-01"
+image: "/Million-Candles/Lilin MK/2.webp"
 desc: "Descubra as velas ideais para criar uma atmosfera serena e elegante em seu quarto minimalista japonês. Iluminação suave e aromas relaxantes garantidos."
 tags: "velas japonesas, quarto minimalista, decoração zen, velas aromáticas, souvenirlilin.id"
 ---

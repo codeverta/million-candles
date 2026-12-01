@@ -1,6 +1,7 @@
 ---
 title: "Velas de Rosas para uma Atmosfera Romântica: O Guia Definitivo"
 date: "2025-11-19"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Crie uma atmosfera romântica com velas de rosas! Descubra como escolher as melhores, seus benefícios, e dicas para uma noite inesquecível. Visite souvenirlilin.id."
 tags: "velas de rosas, atmosfera romântica, decoração romântica, aromaterapia, presentes românticos"
 ---

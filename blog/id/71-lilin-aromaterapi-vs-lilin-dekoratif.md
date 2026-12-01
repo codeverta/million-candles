@@ -1,6 +1,7 @@
 ---
 title: "Lilin Aromaterapi vs Lilin Dekoratif: Mana yang Cocok untuk Interior Rumahmu?"
 date: "2025-05-15"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Pilih lilin yang tepat untuk memperindah ruangan Anda. Bandingkan kelebihan lilin aromaterapi dan lilin dekoratif untuk menemukan yang paling sesuai dengan gaya hidup dan interior rumah Anda."
 tags: "lilin aromaterapi, lilin dekoratif, dekorasi rumah"
 toc: true

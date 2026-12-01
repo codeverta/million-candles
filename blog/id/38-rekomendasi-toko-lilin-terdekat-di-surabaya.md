@@ -1,6 +1,7 @@
 ---
 title: "15+ Rekomendasi Toko Penjual Lilin Surabaya Terdekat & Terpercaya"
 date: "2025-04-8"
+image: "/Million-Candles/Lilin KL20 Pink/1.webp"
 desc: "Sedang cari toko penjual lilin Surabaya terdekat? Temukan rekomendasi toko terpercaya serta tips belanja lilin kualitas terbaik. Cek juga toko online terdepan: [www.souvenirlilin.id](https://www.souvenirlilin.id) dari Million Candles!"
 tags: "lilin aromaterapi terdekat, jual lilin, toko lilin terdekat"
 toc: true

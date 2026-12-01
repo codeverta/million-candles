@@ -1,6 +1,7 @@
 ---
 title: "Strategi Media Sosial Efektif: Tingkatkan Jualan Kedai Lilin Kecil Anda"
 date: "2024-11-02"
+image: "/Million-Candles/BCS Pink/3.webp"
 desc: "Panduan lengkap pemasaran media sosial untuk kedai lilin kecil! Tarik pelanggan, bina jenama, dan gandakan jualan anda dengan strategi yang terbukti berkesan."
 tags: "Pemasaran Media Sosial, Kedai Lilin Kecil, Strategi Pemasaran, Media Sosial, Jualan Lilin"
 ---

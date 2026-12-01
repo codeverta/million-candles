@@ -1,6 +1,7 @@
 ---
 title: "Mengoptimalkan Peluang dari High CTR pada Niche Queries di Industri Lilin"
 date: "2025-04-1"
+image: "/Million-Candles/Lilin KL20 Pink/4.webp"
 desc: "Dalam dunia digital marketing, Click-Through Rate (CTR) yang tinggi adalah indikator kuat bahwa suatu kata kunci memiliki daya tarik bagi audiens yang spesifik. Meskipun trafiknya rendah, CTR yang tinggi menunjukkan bahwa pengguna yang melihat hasil pencarian sangat tertarik dan kemungkinan besar akan melakukan pembelian atau tindakan lebih lanjut."
 tags: "Lilin Aromaterapi, Meningkatkan Kualitas Tidur, Aroma Lavender, Chamomile, Vanilla, Kesehatan Fisik dan Mental"
 ---

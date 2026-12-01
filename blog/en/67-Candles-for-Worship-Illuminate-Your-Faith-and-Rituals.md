@@ -1,6 +1,7 @@
 ---
 title: "Candles for Worship: Illuminate Your Faith and Rituals"
 date: "2025-09-01"
+image: "/Million-Candles/TL Putih Tumpul/3.webp"
 desc: "Explore the rich symbolism and significance of candles in worship across religions. Discover the perfect candle for your spiritual practice. Shop now at souvenirlilin.id!"
 tags: "Candles, Worship, Religious Rituals, Spiritual Practice, Religious Items"
 ---

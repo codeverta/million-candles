@@ -1,6 +1,7 @@
 ---
 title: "50+ Idea Hiasan Lilin Ruang Tamu: Cipta Suasana Cozy & Elegan"
 date: "2024-10-26"
+image: "/Million-Candles/Lilin KL20 Pink/2.webp"
 desc: "Transformasikan ruang tamu anda dengan idea hiasan lilin yang kreatif! Temukan inspirasi untuk suasana romantik, santai, dan elegan. Panduan lengkap dan terkini!"
 tags: "Hiasan Lilin, Ruang Tamu, Dekorasi Rumah, Lilin Aromaterapi, Suasana Cozy"
 ---

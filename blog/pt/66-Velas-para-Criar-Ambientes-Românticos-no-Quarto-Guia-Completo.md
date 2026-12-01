@@ -1,6 +1,7 @@
 ---
 title: "Velas para Criar Ambientes Românticos no Quarto: Guia Completo"
 date: "2025-12-04"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Descubra como velas aromáticas e decorativas transformam seu quarto em um refúgio romântico. Dicas, tipos de velas e onde comprar! Visite souvenirlilin.id"
 tags: "velas aromáticas, decoração romântica, ambiente romântico, quarto romântico, souvenirlilin.id"
 ---

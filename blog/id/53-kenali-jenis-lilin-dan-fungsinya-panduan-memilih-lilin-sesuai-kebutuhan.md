@@ -1,6 +1,7 @@
 ---
 title: "Kenali Jenis Lilin & Fungsinya: Panduan Memilih Lilin Sesuai Kebutuhan"
 date: "2025-04-21"
+image: "/Million-Candles/Lilin MK/1.webp"
 desc: "Temukan berbagai jenis lilin, karakteristik lilin terbaik, dan perbedaan lilin sumbu dalam panduan lengkap ini. Bantu kamu pilih lilin sesuai kebutuhan dan suasana!"
 tags: "jenis lilin, lilin sumbu, karakteristik lilin"
 ---

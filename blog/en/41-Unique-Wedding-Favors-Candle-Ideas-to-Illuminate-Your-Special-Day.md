@@ -1,6 +1,7 @@
 ---
 title: "Unique Wedding Favors: Candle Ideas to Illuminate Your Special Day"
 date: "2025-08-23"
+image: "/images/blog/lilin-pilar-ibadah.webp"
 desc: "Discover enchanting wedding favor ideas with candles! Explore unique designs, scents, and personalization tips to create unforgettable keepsakes. Light up your love story!"
 tags: "Wedding Favors, Candle Favors, Unique Wedding Ideas, Personalized Gifts, Souvenir Lilin"
 ---

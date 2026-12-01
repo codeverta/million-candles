@@ -1,6 +1,7 @@
 ---
 title: "Ramalan: Produk Lilin Trend 2025 - Inovasi & Kelestarian!"
 date: "2025-11-04"
+image: "/Million-Candles/Lilin TL Putih/9.webp"
 desc: "Jelajah trend produk lilin 2025! Dari inovasi aroma, bahan lestari, hingga reka bentuk unik. Temui lilin yang akan menerangi masa depan anda!"
 tags: "Lilin Trend 2025, Produk Lilin, Lilin Aromaterapi, Lilin Lestari, Inovasi Lilin"
 ---

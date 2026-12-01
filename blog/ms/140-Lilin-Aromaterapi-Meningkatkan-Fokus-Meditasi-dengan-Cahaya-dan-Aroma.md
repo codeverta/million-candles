@@ -1,6 +1,7 @@
 ---
 title: "Lilin Aromaterapi: Meningkatkan Fokus Meditasi dengan Cahaya dan Aroma"
 date: "2025-10-31"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/2.webp"
 desc: "Temukan cara lilin aromaterapi dapat meningkatkan fokus meditasi. Cahaya lembut dan aroma menenangkan bantu mencapai ketenangan batin. Tips dan trik meditasi dengan lilin."
 tags: "Meditation, Lilin Aromaterapi, Fokus, Ketenangan, Relaksasi"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Ideias Criativas de Colaboração para Marketing de Marca de Velas: Maximize Seu Alcance!"
 date: "2025-11-25"
+image: "/Million-Candles/Lilin KL20 Pink/3.webp"
 desc: "Descubra ideias inovadoras de colaboração para impulsionar sua marca de velas! Estratégias de marketing criativas e parcerias estratégicas para o sucesso."
 tags: "marketing de velas, colaboração de marcas, parcerias estratégicas, branding de velas, crescimento de negócios"
 ---

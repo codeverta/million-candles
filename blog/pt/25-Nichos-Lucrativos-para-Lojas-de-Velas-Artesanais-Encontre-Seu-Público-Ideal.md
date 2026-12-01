@@ -1,6 +1,7 @@
 ---
 title: "Nichos Lucrativos para Lojas de Velas Artesanais: Encontre Seu Público Ideal"
 date: "2025-11-24"
+image: "/Million-Candles/Lilin MT/1.webp"
 desc: "Descubra os melhores nichos para sua loja de velas artesanais! Atraia clientes apaixonados e impulsione suas vendas com as estratégias certas. #velasartesanais #nichosdelucro"
 tags: "velas artesanais, nichos de mercado, ideias de negócio, artesanato, loja online"
 ---

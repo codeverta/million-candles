@@ -1,6 +1,7 @@
 ---
 title: "Beza Ketara Bill of Lading (B/L) dan Air Waybill (AWB) dalam Logistik: Panduan Lengkap"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Fahami perbezaan utama Bill of Lading (B/L) & Air Waybill (AWB) dalam logistik. Dokumen penting, fungsi, risiko & bila menggunakannya. Pilihan tepat menjimatkan kos!"
 tags: "Bill of Lading, Air Waybill, Logistik, Penghantaran, Dokumen Perkapalan"
 ---

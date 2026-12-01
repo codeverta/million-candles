@@ -1,6 +1,7 @@
 ---
 title: "Guía Definitiva para Encontrar el Mejor Vendedor de Velas en Indonesia: Descubre Million Candles" 
 date: "2025-06-23" 
+image: "/Million-Candles/Lilin Memories Putih  /2.webp"
 desc: "¿Buscas velas únicas como souvenirs o para decorar tu hogar? Indonesia es un tesoro escondido de artesanos de velas. En este artículo, te guiaremos para encontrar el mejor vendedor de velas en Indonesia, con un enfoque especial en Million Candles, una marca local líder." 
 tags: "vendedor de velas, velas en Indonesia, souvenirs de Indonesia, Million Candles, velas aromáticas, velas artesanales, comprar velas online"
 ---

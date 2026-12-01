@@ -1,6 +1,7 @@
 ---
 title: "DIY Reed Diffuser: The Ultimate Guide to Making Your Own Scented Oasis"
 date: "2025-08-17"
+image: "/Million-Candles/Lilin-Gelas-Biru/3.webp"
 desc: "Create your own luxurious reed diffuser at home! This guide offers easy, step-by-step instructions & expert tips.  Transform your space with custom scents."
 tags: "DIY Reed Diffuser, Homemade Diffuser, Aromatherapy, Home Fragrance, Room Scent"
 ---

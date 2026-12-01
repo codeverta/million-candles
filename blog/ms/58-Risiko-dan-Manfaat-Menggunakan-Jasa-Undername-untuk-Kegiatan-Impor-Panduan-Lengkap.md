@@ -1,6 +1,7 @@
 ---
 title: "Risiko dan Manfaat Menggunakan Jasa *Undername* untuk Kegiatan Impor: Panduan Lengkap"
 date: "2024-10-26"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Impor lancar dengan jasa *Undername*? Ketahui risiko & manfaatnya sebelum menggunakan! Panduan komprehensif untuk pengimpor di Malaysia. Baca sekarang!"
 tags: "Jasa Undername, Impor Malaysia, Risiko Impor, Manfaat Undername, Perdagangan Internasional"
 ---

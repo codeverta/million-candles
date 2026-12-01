@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Prosedur Import Bahan Baku Industri Garmen Dengan Fasilitas *Bonded Zone*"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin TL Merah/4.webp"
 desc: "Ketahui prosedur import bahan baku garmen dengan *Bonded Zone*! Dapatkan panduan langkah demi langkah, dokumen penting & tips memaksimalkan fasilitas. Tingkatkan efisiensi & kurangkan kos!"
 tags: "Bonded Zone, Import Bahan Baku Garmen, Prosedur Import, Industri Garmen, Fasilitas Kepabeanan"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "10 Cara Kreatif Menggunakan Lilin untuk Dekorasi Rumah yang Estetik"
 date: "2025-05-15"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /2.webp"
 desc: "Ingin rumah tampil lebih hangat dan estetik? Temukan 10 ide kreatif menggunakan lilin untuk mempercantik ruang tamu, kamar tidur, kamar mandi, hingga meja makan."
 tags: "dekorasi rumah, lilin aromaterapi, lilin estetik"
 toc: true

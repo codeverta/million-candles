@@ -1,6 +1,7 @@
 ---
 title: "Velas Perfumadas Duradouras: Segredos para Prolongar a Vida da Sua Vela"
 date: "2025-11-22"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Descubra como fazer velas perfumadas durarem mais! Técnicas simples, dicas de manutenção e truques para maximizar o aroma e a longevidade da sua vela."
 tags: "Velas Perfumadas, Longevidade Velas, Dicas Velas, Manutenção Velas, Aromaterapia"
 ---

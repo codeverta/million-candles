@@ -1,6 +1,7 @@
 ---
 title: "Kira Tarif PPN & PPh Pasal 22 Import Barang Modal: Panduan Lengkap"
 date: "2025-10-16"
+image: "/Million-Candles/Lilin Gelas Ungu/2.webp"
 desc: "Fahami cara kira tarif PPN dan PPh Pasal 22 import barang modal dengan tepat. Panduan lengkap, contoh pengiraan, dan tips penting untuk importir."
 tags: "PPN Import, PPh Pasal 22, Barang Modal, Cukai Import, Import Malaysia"
 ---

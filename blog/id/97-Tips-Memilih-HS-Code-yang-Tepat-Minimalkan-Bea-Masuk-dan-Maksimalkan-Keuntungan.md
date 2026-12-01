@@ -1,6 +1,7 @@
 ---
 title: "Tips Memilih HS Code yang Tepat: Minimalkan Bea Masuk dan Maksimalkan Keuntungan"
 date: "2025-10-01"
+image: "/Million-Candles/Lilin MK/7.webp"
 desc: "Pelajari cara memilih HS Code yang tepat untuk impor Anda! Minimalkan bea masuk, hindari kesalahan klasifikasi, dan optimalkan rantai pasok Anda. Cek tipsnya di sini!"
 tags: "HS Code, Bea Masuk, Impor, Klasifikasi Barang, Tarif Bea"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Peranan Bank Devisa Memudahkan Transaksi Pembayaran Eksport Import: Panduan Lengkap"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Pelajari peranan penting Bank Devisa dalam melancarkan transaksi eksport import. Urus niaga antarabangsa jadi lebih mudah & selamat! Lawati souvenirlilin.id."
 tags: "Bank Devisa, Eksport Import, Pembayaran Antarabangsa, Perdagangan Antarabangsa, Kewangan Antarabangsa"
 ---

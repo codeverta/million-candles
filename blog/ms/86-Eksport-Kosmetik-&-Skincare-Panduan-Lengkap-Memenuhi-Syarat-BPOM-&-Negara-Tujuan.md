@@ -1,6 +1,7 @@
 ---
 title: "Eksport Kosmetik & Skincare: Panduan Lengkap Memenuhi Syarat BPOM & Negara Tujuan"
 date: "2025-10-17"
+image: "/Million-Candles/Lilin Kristal Putih Sedang/3.webp"
 desc: "Panduan eksport kosmetik & skincare! Penuhi syarat BPOM & negara tujuan. Dapatkan izin, label tepat, & jangkau pasaran global. Raih potensi eksport anda!"
 tags: "Eksport Kosmetik, Eksport Skincare, BPOM, Peraturan Eksport, Pasaran Global"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Velas com Pavio de Madeira Estalante: O Segredo para um Ambiente Aconchegante e Relaxante"
 date: "2025-12-04"
+image: "/Million-Candles/Lilin KL10 Kuning/3.webp"
 desc: "Descubra o charme das velas com pavio de madeira que estala, criando um ambiente acolhedor e relaxante. Ilumine e aromatize seus momentos!"
 tags: "velas com pavio de madeira, som de estalo, relaxamento, aromatização, souvenirlilin.id"
 ---

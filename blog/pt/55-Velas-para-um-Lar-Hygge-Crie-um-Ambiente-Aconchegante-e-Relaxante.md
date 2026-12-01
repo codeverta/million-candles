@@ -1,6 +1,7 @@
 ---
 title: "Velas para um Lar Hygge: Crie um Ambiente Aconchegante e Relaxante"
 date: "2025-12-01"
+image: "/Million-Candles/Lilin MK/3.webp"
 desc: "Descubra como velas podem transformar sua casa em um refúgio hygge. Iluminação suave, aromas acolhedores e bem-estar.  Inspire-se para um lar mais feliz!"
 tags: "hygge, velas, decoração, bem-estar, lar"
 ---

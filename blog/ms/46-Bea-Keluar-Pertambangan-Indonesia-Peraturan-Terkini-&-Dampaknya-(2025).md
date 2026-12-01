@@ -1,6 +1,7 @@
 ---
 title: "Bea Keluar Pertambangan Indonesia: Peraturan Terkini & Dampaknya (2025)"
 date: "2025-10-07"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Ketahui peraturan terbaru bea keluar komoditas pertambangan di Indonesia! Analisis mendalam, dampak ekonomi, & implikasi bagi industri. Info lengkap di sini!"
 tags: "Bea Keluar Pertambangan, Peraturan Pertambangan Indonesia, Komoditas Tambang, Industri Pertambangan, Ekonomi Indonesia"
 ---

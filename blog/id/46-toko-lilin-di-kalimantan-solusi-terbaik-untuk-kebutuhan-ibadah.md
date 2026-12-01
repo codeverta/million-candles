@@ -1,6 +1,7 @@
 ---
 title: "Toko Lilin di Kalimantan: Panduan Lengkap untuk Mendapatkan Lilin Berkualitas"
 date: "2025-04-17"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Temukan toko lilin di Kalimantan dengan pilihan lengkap untuk ibadah, dekorasi, dan souvenir. Beli lilin custom berkualitas hanya di www.souvenirlilin.id!"
 tags: "lilin aromaterapi terdekat, jual lilin kalimantan, toko lilin terdekat"
 ---

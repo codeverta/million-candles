@@ -1,6 +1,7 @@
 ---
 title: "Candle Making Supplies for Beginners: Your Ultimate Guide"
 date: "2025-09-29"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Ready to craft your own candles? This beginner's guide covers essential candle making supplies, from wax and wicks to fragrances and safety tips. Start your candle journey today!"
 tags: "candle making, candle making supplies, candle making for beginners, DIY candles, candle supplies"
 ---
