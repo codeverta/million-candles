@@ -1,7 +1,6 @@
 ---
 title: "Kenali Jenis Lilin & Fungsinya: Panduan Memilih Lilin Sesuai Kebutuhan"
 date: "2025-04-21"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FV3kq1X85NIuiH4lhlsGrPpuaQjbG932lKdjWjHFe.png?alt=media"
 desc: "Temukan berbagai jenis lilin, karakteristik lilin terbaik, dan perbedaan lilin sumbu dalam panduan lengkap ini. Bantu kamu pilih lilin sesuai kebutuhan dan suasana!"
 tags: "jenis lilin, lilin sumbu, karakteristik lilin"
 ---

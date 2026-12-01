@@ -1,0 +1,388 @@
+---
+// Port dari components/Header.tsx + NavbarMenu.tsx + MegaMenu.tsx + Drawer.tsx
+// + molecules/LanguageDropodown.tsx. Login dan dark-mode toggle tidak dibawa
+// (butuh backend / tidak dirender di versi lama).
+import { LOCALES, localizedPath, useTranslations, type Locale } from "../i18n";
+import { LANGUAGES } from "../site";
+
+interface Props {
+  locale: Locale;
+  /** Path tanpa prefix locale. */
+  path: string;
+  /** Bahasa yang punya versi halaman ini. Bahasa lain diarahkan ke berandanya. */
+  availableLocales?: readonly Locale[];
+}
+
+const { locale, path, availableLocales = LOCALES } = Astro.props;
+// Jangan menautkan versi bahasa yang tidak ada (artikel & tag sering hanya
+// ada di 1-2 bahasa): link 404 memboroskan crawl budget.
+const switchHref = (code: Locale) =>
+  localizedPath(availableLocales.includes(code) ? path : "/", code);
+const t = useTranslations(locale);
+const href = (p: string) => localizedPath(p, locale);
+
+type Item = { name: string; url: string };
+type Sub = { name: string; items: Item[] };
+type Category = { id: string; name: string; subcategories: Sub[] };
+
+const md = (key: string) => t(`menuData.${key}`);
+
+// URL sama dengan menu lama. Kolom "Featured" lama tidak dibawa: semua
+// targetnya (/essential-oils/new, /guides/*, /candle-making/kits) 404 di situs lama.
+const categories: Category[] = [
+  {
+    id: "all-products",
+    name: md("all-products.name"),
+    subcategories: [
+      {
+        name: md("all-products.subcategories.all_products_section.name"),
+        items: [
+          { name: md("all-products.subcategories.all_products_section.item_all_products"), url: "/products" },
+        ],
+      },
+      {
+        name: md("all-products.subcategories.crystal_candle_section.name"),
+        items: [
+          { name: md("all-products.subcategories.crystal_candle_section.item_small"), url: "/products/crystal-small-candle" },
+          { name: md("all-products.subcategories.crystal_candle_section.item_medium"), url: "/products/big-small-candle" },
+          { name: md("all-products.subcategories.crystal_candle_section.item_large"), url: "/products/tall-large-candle" },
+        ],
+      },
+      {
+        name: md("all-products.subcategories.memories_candle_section.name"),
+        items: [
+          { name: md("all-products.subcategories.memories_candle_section.item_sharp_tip"), url: "/products/memories-sharp-candle" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "glass-candle",
+    name: md("glass-candle.name"),
+    subcategories: [
+      {
+        name: md("glass-candle.subcategories.glass_candle_section.name"),
+        items: [
+          { name: md("glass-candle.subcategories.glass_candle_section.item_premium"), url: "/products/lilin-gelas" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "candle-making",
+    name: md("candle-making.name"),
+    subcategories: [
+      {
+        name: md("candle-making.subcategories.wick_section.name"),
+        items: [
+          { name: md("candle-making.subcategories.wick_section.item_jute_rope"), url: "/products/tali-goni-tali-rami" },
+          { name: md("candle-making.subcategories.wick_section.item_cotton_thread"), url: "/products/cotton-candle-wick-thread" },
+        ],
+      },
+      {
+        name: md("candle-making.subcategories.containers_section.name"),
+        items: [
+          { name: md("candle-making.subcategories.containers_section.item_black_aluminum"), url: "/products/wadah-kaleng-aluminium-hitam" },
+        ],
+      },
+    ],
+  },
+];
+
+const menus = [
+  { label: t("menu.home"), url: "/" },
+  { label: t("menu.products"), url: "/products", mega: true },
+  { label: t("menu.how_to_order"), url: "/cara-order" },
+  { label: t("menu.address"), url: "/address" },
+  { label: t("menu.blog"), url: "/posts" },
+  { label: t("menu.gallery"), url: "/gallery" },
+  { label: t("menu.about"), url: "/about" },
+];
+
+const isActive = (url: string) => path === url || (url !== "/" && path.startsWith(url));
+
+const current = LANGUAGES.find((l) => l.code === locale)!;
+
+const linkBase =
+  "relative block py-2 transition-colors after:absolute after:bottom-0 after:start-0 after:h-0.5 after:bg-blue-600 after:transition-all";
+const linkOn = "text-blue-600 font-semibold after:w-full";
+const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full";
+---
+
+<header class="sticky top-0 z-50 print:hidden" data-site-header>
+  <nav
+    class="border-b border-gray-200/60 bg-white/90 px-4 py-2.5 shadow-sm backdrop-blur-md lg:px-6"
+    aria-label="Menu utama"
+  >
+    <div class="mx-auto flex max-w-screen-xl items-center justify-between gap-3">
+      <a href={href("/")} class="flex items-center">
+        <img
+          src="/logolilin.png"
+          width="48"
+          height="48"
+          class="me-3 h-9 w-9 rounded-full transition-transform hover:scale-105 sm:h-12 sm:w-12"
+          alt="Million Candles Logo"
+        />
+        <span class="flex flex-col">
+          <span class="whitespace-nowrap text-xl font-semibold text-gray-800">{t("brand")}</span>
+          <!-- Key `established` tidak ada di locale JSON; situs lama memakai default ini. -->
+          <span class="text-xs text-gray-600">Est. 2007</span>
+        </span>
+      </a>
+
+      <!-- Desktop menu -->
+      <ul class="hidden items-center gap-8 font-medium lg:flex">
+        {
+          menus.map((menu) => (
+            <li>
+              {menu.mega ? (
+                <button
+                  type="button"
+                  class:list={[linkBase, "flex items-center gap-1", linkOff]}
+                  aria-expanded="false"
+                  aria-controls="mega-menu"
+                  data-mega-toggle
+                >
+                  {menu.label}
+                  <svg class="h-4 w-4 transition-transform" data-mega-chevron viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                </button>
+              ) : (
+                <a
+                  href={href(menu.url)}
+                  class:list={[linkBase, isActive(menu.url) ? linkOn : linkOff]}
+                  aria-current={isActive(menu.url) ? "page" : undefined}
+                >
+                  {menu.label}
+                </a>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+
+      <div class="flex items-center gap-1">
+        <!-- Keranjang (badge diisi src/scripts/cart.ts) -->
+        <a
+          href={href("/cart")}
+          class="relative rounded-lg p-2 text-gray-700 transition-colors hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-300"
+          aria-label="Keranjang"
+          data-cart-link
+        >
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1" /><circle cx="18" cy="20" r="1" /><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h8.1a2 2 0 0 0 2-1.5L21 8H6" /></svg>
+          <span
+            hidden
+            data-cart-count
+            aria-hidden="true"
+            class="absolute -end-0.5 -top-0.5 flex h-5 min-w-5 items-center justify-center rounded-full bg-amber-600 px-1 text-xs font-bold text-white"
+          ></span>
+        </a>
+
+        <!-- Pemilih bahasa -->
+        <div class="relative" data-lang>
+          <button
+            type="button"
+            class="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-300"
+            aria-expanded="false"
+            aria-controls="lang-menu"
+            aria-label="Language"
+            data-lang-toggle
+          >
+            <span aria-hidden="true">{current.flag}</span>
+            <span class="hidden sm:inline">{current.name}</span>
+            <span class="sm:hidden uppercase">{current.code}</span>
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+          </button>
+          <ul
+            id="lang-menu"
+            hidden
+            class="absolute end-0 z-10 mt-2 max-h-96 w-52 overflow-y-auto rounded-lg border border-gray-200 bg-white py-1 shadow-lg"
+          >
+            {
+              LANGUAGES.map((lang) => (
+                <li>
+                  <a
+                    href={switchHref(lang.code)}
+                    hreflang={lang.code === "kr" ? "ko" : lang.code}
+                    lang={lang.code === "kr" ? "ko" : lang.code}
+                    class:list={[
+                      "flex items-center gap-2 px-4 py-2 text-sm hover:bg-gray-100",
+                      lang.code === locale && "bg-gray-50 font-semibold",
+                    ]}
+                    aria-current={lang.code === locale ? "true" : undefined}
+                  >
+                    <span aria-hidden="true">{lang.flag}</span>
+                    {lang.name}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+
+        <!-- Tombol menu mobile -->
+        <button
+          type="button"
+          class="inline-flex items-center rounded-lg p-2 text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 lg:hidden"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          data-mobile-toggle
+        >
+          <span class="sr-only">Toggle menu</span>
+          <svg data-icon-open class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
+          <svg data-icon-close class="hidden h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" hidden class="max-h-[80vh] overflow-y-auto border-b border-gray-200 bg-white px-4 py-3 shadow-md lg:hidden">
+    <ul class="space-y-1">
+      {
+        menus.map((menu) => (
+          <li>
+            <a
+              href={href(menu.url)}
+              class:list={[
+                "block rounded-lg p-2 text-base text-gray-900 hover:bg-gray-100",
+                isActive(menu.url) && "bg-gray-50 font-semibold",
+              ]}
+              aria-current={isActive(menu.url) ? "page" : undefined}
+            >
+              {menu.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+
+  <!-- Mega menu (desktop) -->
+  <div
+    id="mega-menu"
+    hidden
+    class="absolute inset-x-0 top-full z-50 border-t border-gray-200 bg-white shadow-lg max-lg:hidden"
+  >
+    <div class="mx-auto max-w-screen-xl px-6 py-6">
+      <div class="flex">
+        <ul class="w-1/5 border-e border-gray-200 pe-4" role="tablist" aria-orientation="vertical">
+          {
+            categories.map((cat, i) => (
+              <li class="mb-2">
+                <button
+                  type="button"
+                  role="tab"
+                  id={`mega-tab-${cat.id}`}
+                  aria-controls={`mega-panel-${cat.id}`}
+                  aria-selected={i === 0 ? "true" : "false"}
+                  data-mega-tab={cat.id}
+                  class="w-full rounded-lg px-3 py-2 text-start text-gray-700 transition-colors hover:bg-gray-100 aria-selected:bg-blue-100 aria-selected:font-medium aria-selected:text-blue-600"
+                >
+                  {cat.name}
+                </button>
+              </li>
+            ))
+          }
+        </ul>
+        <div class="w-4/5 ps-6">
+          {
+            categories.map((cat, i) => (
+              <div
+                role="tabpanel"
+                id={`mega-panel-${cat.id}`}
+                aria-labelledby={`mega-tab-${cat.id}`}
+                data-mega-panel={cat.id}
+                hidden={i !== 0}
+                class="grid grid-cols-3 gap-6"
+              >
+                {cat.subcategories.map((sub) => (
+                  <div class="mb-6">
+                    <p class="mb-3 border-b border-gray-200 pb-2 font-bold text-gray-900">{sub.name}</p>
+                    <ul class="space-y-2">
+                      {sub.items.map((item) => (
+                        <li>
+                          <a href={href(item.url)} class="text-gray-600 transition-colors hover:text-blue-600">
+                            {item.name}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  const header = document.querySelector<HTMLElement>("[data-site-header]");
+  if (header) {
+    const $ = <T extends HTMLElement>(sel: string) => header.querySelector<T>(sel);
+
+    const mobileBtn = $("[data-mobile-toggle]")!;
+    const mobileMenu = $("#mobile-menu")!;
+    const megaBtn = $("[data-mega-toggle]")!;
+    const megaMenu = $("#mega-menu")!;
+    const langBtn = $("[data-lang-toggle]")!;
+    const langMenu = $("#lang-menu")!;
+
+    const setOpen = (btn: HTMLElement, panel: HTMLElement, open: boolean) => {
+      btn.setAttribute("aria-expanded", String(open));
+      panel.hidden = !open;
+    };
+    const closeAll = (except?: HTMLElement) => {
+      if (except !== mobileMenu) {
+        setOpen(mobileBtn, mobileMenu, false);
+        $("[data-icon-open]")?.classList.remove("hidden");
+        $("[data-icon-close]")?.classList.add("hidden");
+      }
+      if (except !== megaMenu) {
+        setOpen(megaBtn, megaMenu, false);
+        $("[data-mega-chevron]")?.classList.remove("rotate-180");
+      }
+      if (except !== langMenu) setOpen(langBtn, langMenu, false);
+    };
+
+    mobileBtn.addEventListener("click", () => {
+      const open = mobileMenu.hidden;
+      closeAll(open ? mobileMenu : undefined);
+      setOpen(mobileBtn, mobileMenu, open);
+      $("[data-icon-open]")?.classList.toggle("hidden", open);
+      $("[data-icon-close]")?.classList.toggle("hidden", !open);
+    });
+    megaBtn.addEventListener("click", () => {
+      const open = megaMenu.hidden;
+      closeAll(open ? megaMenu : undefined);
+      setOpen(megaBtn, megaMenu, open);
+      $("[data-mega-chevron]")?.classList.toggle("rotate-180", open);
+    });
+    langBtn.addEventListener("click", () => {
+      const open = langMenu.hidden;
+      closeAll(open ? langMenu : undefined);
+      setOpen(langBtn, langMenu, open);
+    });
+
+    header.querySelectorAll<HTMLElement>("[data-mega-tab]").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        header.querySelectorAll<HTMLElement>("[data-mega-tab]").forEach((x) =>
+          x.setAttribute("aria-selected", String(x === tab))
+        );
+        header.querySelectorAll<HTMLElement>("[data-mega-panel]").forEach((p) => {
+          p.hidden = p.dataset.megaPanel !== tab.dataset.megaTab;
+        });
+      });
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!header.contains(e.target as Node)) closeAll();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAll();
+    });
+    window.addEventListener("scroll", () => !megaMenu.hidden && closeAll(), { passive: true });
+  }
+</script>

@@ -1,0 +1,85 @@
+---
+// Cara order. Port dari pages/cara-order.tsx (teks dari namespace `order`).
+// Blok iklan AdSense lama dibuang: iklan hanya di artikel blog.
+import Site from "../../layouts/Site.astro";
+import Icon from "../../components/Icon.astro";
+import { allLocalePaths, useTranslations, type Locale } from "../../i18n";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, whatsappLink } from "../../site";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+const t = useTranslations(locale, "order");
+
+const steps = [
+  { n: "step3", icon: "card" },
+  { n: "step4", icon: "truck" },
+  { n: "step5", icon: "clock" },
+] as const;
+---
+
+<Site locale={locale} path="/cara-order" title={DEFAULT_TITLE} description={DEFAULT_DESCRIPTION}>
+  <div class="min-h-screen p-4 text-gray-800 md:p-8">
+    <div class="mx-auto max-w-4xl">
+      <header class="mb-10 text-center">
+        <h1 class="mb-4 text-3xl font-bold text-amber-800 md:text-4xl">{t("howToOrder.title")}</h1>
+        <p class="text-lg text-amber-700 md:text-xl">{t("header.subtitle")}</p>
+      </header>
+
+      <div class="mb-8 rounded-lg bg-white p-6 shadow-lg md:p-8">
+        <div class="space-y-8">
+          <div class="flex flex-col items-start gap-4 md:flex-row md:items-center">
+            <div class="rounded-full bg-amber-100 p-3 text-amber-600"><Icon name="phone" class="h-8 w-8" /></div>
+            <div class="flex-1">
+              <h2 class="mb-2 text-xl font-medium text-amber-700">{t("howToOrder.step1.title")}</h2>
+              <p class="text-gray-600">
+                {t("howToOrder.step1.description")}{" "}
+                <span class="font-medium text-green-600">{t("howToOrder.step1.phone")}</span>{" "}
+                {t("howToOrder.step1.contactNote")}
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-col items-start gap-4 md:flex-row md:items-center">
+            <div class="rounded-full bg-amber-100 p-3 text-amber-600"><Icon name="bag" class="h-8 w-8" /></div>
+            <div class="flex-1">
+              <h2 class="mb-2 text-xl font-medium text-amber-700">{t("howToOrder.step2.title")}</h2>
+              <p class="mb-2 text-gray-600">{t("howToOrder.step2.description")}</p>
+              <ul class="list-disc space-y-1 ps-5 text-gray-600">
+                <li><span class="font-medium">{t("howToOrder.step2.pickupTitle")}:</span>{" "}{t("howToOrder.step2.pickupDescription")}</li>
+                <li><span class="font-medium">{t("howToOrder.step2.deliveryTitle")}:</span>{" "}{t("howToOrder.step2.deliveryDescription")}</li>
+              </ul>
+              <p class="mt-2 italic text-gray-600">{t("howToOrder.step2.note")}</p>
+            </div>
+          </div>
+
+          {
+            steps.map((s) => (
+              <div class="flex flex-col items-start gap-4 md:flex-row md:items-center">
+                <div class="rounded-full bg-amber-100 p-3 text-amber-600"><Icon name={s.icon} class="h-8 w-8" /></div>
+                <div class="flex-1">
+                  <h2 class="mb-2 text-xl font-medium text-amber-700">{t(`howToOrder.${s.n}.title`)}</h2>
+                  <p class="text-gray-600">{t(`howToOrder.${s.n}.description`)}</p>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+
+      <div class="rounded-lg bg-amber-100 p-6 text-center">
+        <h2 class="mb-3 text-xl font-semibold text-amber-800">{t("cta.title")}</h2>
+        <p class="mb-4 text-amber-700">{t("cta.subtitle")}</p>
+        <a
+          href={whatsappLink("Halo, saya ingin bertanya tentang cara memesan lilin.")}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-placement="order-guide"
+          class="mx-auto flex w-fit items-center justify-center rounded-full bg-amber-600 px-6 py-2 font-medium text-white transition duration-300 hover:bg-amber-700"
+        >
+          <Icon name="phone" class="me-2 h-5 w-5" />
+          {t("cta.button")}
+        </a>
+      </div>
+    </div>
+  </div>
+</Site>

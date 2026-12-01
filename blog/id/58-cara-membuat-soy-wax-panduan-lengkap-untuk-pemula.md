@@ -1,7 +1,7 @@
 ---
 title: "Cara Membuat Soy Wax: Panduan Lengkap dan Praktis untuk Pemula"
 date: "2025-04-21"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FLILXxlETubzhZ9kdR27S0KwYgxVPRPFXdCfvk85s.png?alt=media"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Cara membuat soy wax bisa dilakukan di rumah dengan alat sederhana. Ikuti panduan lengkap ini untuk hasil lilin wangi, aman, dan ramah lingkungan!"
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
 ---

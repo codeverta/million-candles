@@ -1,0 +1,74 @@
+import { getCollection, type CollectionEntry } from "astro:content";
+import { DEFAULT_LOCALE, type Locale } from "../i18n";
+
+export type ProductEntry = CollectionEntry<"products">;
+
+export type Product = {
+  /** Nama file YAML = segmen URL /products/<slug>. */
+  slug: string;
+  code: string;
+  price: number;
+  stock: number;
+  images: ProductEntry["data"]["images"];
+  entry: ProductEntry;
+};
+
+let cache: Product[] | undefined;
+
+export async function getProducts(): Promise<Product[]> {
+  cache ??= (await getCollection("products"))
+    .map((entry) => ({
+      slug: entry.id,
+      code: entry.data.code,
+      price: entry.data.price,
+      stock: entry.data.stock,
+      images: entry.data.images,
+      entry,
+    }))
+    // Field `order` di YAML (awalnya urutan API lama), lalu slug.
+    .sort(
+      (a, b) =>
+        a.entry.data.order - b.entry.data.order || a.slug.localeCompare(b.slug)
+    );
+  return cache;
+}
+
+/** Nama & deskripsi di `locale`, fallback ke `id` per field. */
+export function productText(product: Product, locale: Locale) {
+  const i18n = product.entry.data.i18n as Record<
+    string,
+    { name?: string; description?: string }
+  >;
+  const base = i18n[DEFAULT_LOCALE] as { name: string; description: string };
+  const own = i18n[locale] ?? {};
+  return {
+    name: own.name || base.name,
+    description: own.description || base.description,
+  };
+}
+
+const idr = new Intl.NumberFormat("id-ID", {
+  style: "currency",
+  currency: "IDR",
+  maximumFractionDigits: 0,
+});
+
+/** Format harga IDR, mis. "Rp 6.000". Semua bahasa memakai IDR. */
+export function formatPrice(price: number): string {
+  if (price <= 0) return "Tanya harga";
+  return idr.format(price).replace(/ /g, " ");
+}
+
+/** Ringkasan polos untuk meta description (± 155 karakter). */
+export function summarize(text: string, max = 155): string {
+  const plain = text
+    .replace(/[#*_>`~-]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (plain.length <= max) return plain;
+  const cut = plain.slice(0, max - 1);
+  return `${cut.slice(
+    0,
+    cut.lastIndexOf(" ") > 80 ? cut.lastIndexOf(" ") : cut.length
+  )}…`;
+}

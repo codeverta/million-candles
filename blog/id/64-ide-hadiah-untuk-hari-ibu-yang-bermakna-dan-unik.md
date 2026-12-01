@@ -1,7 +1,7 @@
 ---
 title: "15+ Ide Hadiah untuk Hari Ibu yang Bermakna dan Unik – Termasuk Lilin Aromaterapi dari Toko Lilin Terdekat!"
 date: "2025-05-3"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FLILXxlETubzhZ9kdR27S0KwYgxVPRPFXdCfvk85s.png?alt=media"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Temukan lebih dari 15 ide hadiah untuk Hari Ibu yang menyentuh hati, termasuk lilin aromaterapi dari toko lilin terdekat. Cek juga produk spesial dari [www.souvenirlilin.id](http://www.souvenirlilin.id)!"
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
 toc: true

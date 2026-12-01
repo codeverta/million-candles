@@ -1,0 +1,17 @@
+{
+  // Cloudflare Workers + Static Assets: situs statis dari `pnpm build` (dist/).
+  // _redirects dan _headers di dist/ dibaca Cloudflare. worker.js hanya untuk
+  // URL artikel (lihat komentar di file itu).
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "souvenirlilin",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    // URL tanpa trailing slash, sama dengan trailingSlash: "never" di Astro.
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/posts/*", "/*/posts/*", "/Million-Candles/*"]
+  }
+}

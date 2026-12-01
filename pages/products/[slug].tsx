@@ -20,8 +20,7 @@ import SEOComponents from "components/product/SEOComponents";
 import useProduct from "hooks/useProduct";
 import ProductActions from "components/product/ProductActions";
 import ProductReview from "components/product/ProductReview";
-import axios from "axios";
-import { currency } from "lib/currency";
+import { getProductDocument, getProductSlugs } from "lib/productData";
 import { SITE_URL } from "lib/seo";
 // eslint-disable-next-line @typescript-eslint/no-var-requires
 const nextI18NextConfig = require("../../next-i18next.config");
@@ -138,55 +137,23 @@ ProductDetail.getLayout = function (page) {
   return <Layout>{page}</Layout>;
 };
 
-const API_BASE =
-  process.env.NEXT_PUBLIC_BASE_API || "https://api.souvenirlilin.id/api/v1";
-const JSON_API_HEADERS = { Accept: "application/vnd.api+json" };
-
-// Halaman produk di-render statis (ISR). Pembaruan datang dari Laravel lewat
-// /api/revalidate saat produk diubah; revalidate harian hanya jaring pengaman.
-const REVALIDATE_SECONDS = 60 * 60 * 24;
-
-export async function getStaticPaths() {
-  // Pre-render locale default saja; locale lain dibuat saat hit pertama lalu
-  // di-cache (fallback: "blocking").
-  try {
-    const res = await axios.get(`${API_BASE}/products`, {
-      params: { "page[size]": 500, "fields[products]": "slug" },
-      headers: JSON_API_HEADERS,
-    });
-    const paths = (res.data?.data || [])
-      .map((it) => it?.attributes?.slug)
-      .filter(Boolean)
-      .map((slug) => ({ params: { slug }, locale: "id" }));
-    return { paths, fallback: "blocking" };
-  } catch (error) {
-    console.error("Gagal mengambil daftar produk untuk getStaticPaths:", error);
-    return { paths: [], fallback: "blocking" };
-  }
+// Data produk di-snapshot dari API lama ke data/products/<locale>.json
+// (scripts/export-api-data.mjs). Semua halaman dibangun saat build: tidak ada
+// panggilan API dan tidak ada Vercel Function untuk halaman produk.
+export async function getStaticPaths({ locales }) {
+  const paths = locales.flatMap((locale) =>
+    getProductSlugs(locale).map((slug) => ({ params: { slug }, locale }))
+  );
+  return { paths, fallback: false };
 }
 
 export async function getStaticProps({ locale, params }) {
-  const { slug } = params;
-
-  // Error API sengaja tidak ditangkap: Next tetap menyajikan versi cache
-  // sebelumnya alih-alih menyimpan 404 palsu.
-  const res = await axios.get(`${API_BASE}/products`, {
-    params: {
-      "filter[slug]": slug,
-      locale,
-      currency: currency[locale] || "IDR",
-      include: "documents",
-    },
-    headers: JSON_API_HEADERS,
-  });
-
-  if (!res.data?.data?.length) {
-    return { notFound: true, revalidate: REVALIDATE_SECONDS };
-  }
+  const product = getProductDocument(locale, params.slug);
+  if (!product) return { notFound: true };
 
   return {
     props: {
-      product: res.data,
+      product,
       initialLocale: locale,
       ...(await serverSideTranslations(
         locale,
@@ -194,7 +161,6 @@ export async function getStaticProps({ locale, params }) {
         nextI18NextConfig
       )),
     },
-    revalidate: REVALIDATE_SECONDS,
   };
 }
 export default ProductDetail;

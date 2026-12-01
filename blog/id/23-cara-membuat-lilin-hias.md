@@ -1,9 +1,7 @@
 ---
 title: "Cara Membuat Lilin Hias: Panduan Lengkap untuk Dekorasi Rumah"
 
-desc: "
-Lilin hias adalah lilin yang dirancang khusus untuk keperluan dekoratif. Berbeda dengan lilin biasa, lilin hias memiliki bentuk, warna, dan desain yang menarik. Lilin ini sering digunakan untuk memperindah ruangan, menambah suasana romantis, atau sebagai hadiah kreatif untuk berbagai kesempatan.
-"
+desc: " Lilin hias adalah lilin yang dirancang khusus untuk keperluan dekoratif. Berbeda dengan lilin biasa, lilin hias memiliki bentuk, warna, dan desain yang menarik. Lilin ini sering digunakan untuk memperindah ruangan, menambah suasana romantis, atau sebagai hadiah kreatif untuk berbagai kesempatan. "
 
 tags: "lilin dibuat dengan cara, nama produk lilin aromaterapi, kerajinan lilin hias, lilin aromaterapi unik, souvenir kantor jogja, candles adalah, cara membuat lilin hias, jual soy wax terdekat, pabrik lilin, candle wax, souvenir lilin aromaterapi, souvenir lilin, stearin lilin, lilin sumbu, sumbu lilin aromaterapi, souvenir pernikahan lilin aromaterapi, jual lilin aromaterapi terdekat, lilin 138, soy candle, soy wax candle, pabrik lilin, lilin aromaterapi, blog, souvenir, hiasan, romantis"
 

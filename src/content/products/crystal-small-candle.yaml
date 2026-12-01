@@ -1,0 +1,90 @@
+# Lilin Kristal Marbel Warna Merah - 9.5cm x 2.5cm
+# URL: /products/crystal-small-candle (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 6
+code: KL10
+price: 5000
+stock: 0
+images:
+  - ../../assets/products/crystal-small-candle/01.webp
+  - ../../assets/products/crystal-small-candle/02.webp
+  - ../../assets/products/crystal-small-candle/03.webp
+i18n:
+  id:
+    name: Lilin Kristal Marbel Warna Merah - 9.5cm x 2.5cm
+    description: |-
+      Lilin Kristal Marbel Warna Merah - 9.5cm x 2.5cm
+
+      Deskripsi:
+      Dengan tinggi 9.5cm dan diameter 2.5cm, lilin ini sempurna untuk menambah sentuhan elegan di setiap ruangan. Warna biru yang memikat dan tekstur unik seperti kristal menjadikannya pilihan dekorasi yang menarik.
+
+      Fitur:
+      - Ukuran: Tinggi 9.5cm dan diameter 2.5cm.
+      - Warna: Merah, ideal untuk menciptakan suasana yang meriah.
+      - Bahan: Terbuat dari stearin berkualitas tinggi, memastikan pembakaran yang tahan lama.
+      - Waktu Pembakaran: Dirancang untuk menyala lebih lama, memberikan penerangan berjam-jam.
+      - Tekstur: Tekstur unik seperti kristal, menambah elemen dekoratif pada koleksi lilin Anda.
+      - Paket: Terdiri dari dua lilin, menggandakan keindahan dan cahayanya.
+
+      Mengapa Anda Harus Membeli:
+      - Desain Elegan: Tekstur seperti kristal biru menawarkan tampilan yang canggih dan mempercantik dekorasi.
+      - Tahan Lama: Nikmati waktu pembakaran yang panjang, ideal untuk acara spesial atau penggunaan sehari-hari.
+      - Bahan Berkualitas: Terbuat dari stearin premium, memastikan pembakaran yang bersih dan konsisten.
+      - Buatan Tangan: Dibuat dengan bangga oleh UMKM Indonesia, mendukung pengrajin lokal.
+
+      Cocok Untuk:
+      - Pecinta dekorasi rumah
+      - Acara spesial seperti ibadah, pernikahan dan pesta
+      - Hadiah untuk teman dan keluarga
+      - Menciptakan suasana yang tenang dan santai
+
+      *Sticker label dapat dilepas
+
+      lilin aromaterapi jogja, pabrik lilin, aromaterapi, jual stearin terdekat, million candles, jual lilin besar terdekat, toko stearin terdekat, logo lilin, aromaterapi toko lilin terdekat, soy wax, pabrik lilin terdekat
+  ar:
+    name: Crystal Small Candle
+    description: fdsa
+  bn:
+    name: Crystal Small Candle
+    description: fdsa
+  de:
+    name: Crystal Small Candle
+    description: fdsa
+  en:
+    name: Crystal Small Candle
+    description: fdsa
+  es:
+    name: Crystal Small Candle
+    description: fdsa
+  fr:
+    name: Crystal Small Candle
+    description: fdsa
+  hi:
+    name: Crystal Small Candle
+    description: fdsa
+  ja:
+    name: Crystal Small Candle
+    description: fdsa
+  kr:
+    name: Crystal Small Candle
+    description: fdsa
+  ms:
+    name: Crystal Small Candle
+    description: fdsa
+  pt:
+    name: Crystal Small Candle
+    description: fdsa
+  ru:
+    name: Crystal Small Candle
+    description: fdsa
+  th:
+    name: Crystal Small Candle
+    description: fdsa
+  vi:
+    name: Crystal Small Candle
+    description: fdsa
+  zh:
+    name: Crystal Small Candle
+    description: fdsa

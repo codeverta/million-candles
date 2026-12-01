@@ -1,0 +1,17 @@
+---
+import DocPage from "../../components/docs/DocPage.astro";
+import { allLocalePaths, type Locale } from "../../i18n";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+---
+
+<DocPage
+  locale={locale}
+  path="/shipping-policy"
+  name="shipping-policy"
+  fallbackTitle="Terms & Conditions"
+  fallbackDescription="Terms and conditions of our service"
+  fixedTitle="Terms & Conditions"
+  header="Terms & Conditions"
+/>

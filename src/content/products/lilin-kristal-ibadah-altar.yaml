@@ -1,0 +1,669 @@
+# Lilin Kristal Ibadah
+# URL: /products/lilin-kristal-ibadah-altar (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 11
+code: BCSA
+price: 15000
+stock: 999
+images:
+  - ../../assets/products/lilin-kristal-ibadah-altar/01.webp
+  - ../../assets/products/lilin-kristal-ibadah-altar/02.webp
+i18n:
+  id:
+    name: Lilin Kristal Ibadah
+    description: |-
+      Lilin Kristal Ibadah
+
+      Ukuran: Tinggi 11 cm | Diameter 6 cm
+
+      ✨ Fitur
+
+      Tahan lama hingga 12 jam
+
+      Desain elegan dengan tekstur marble
+
+      Ramah lingkungan, terbuat dari stearin
+
+      Tersedia dalam berbagai macam warna
+
+      🧾 Bahan
+
+      Stearin berkualitas tinggi
+
+      📏 Dimensi
+
+      Tinggi: 11 cm
+
+      Diameter: 6 cm
+
+      Berat: 256 gram
+
+      📌 Deskripsi Produk
+
+      Lilin kristal dari Million Candles hadir dengan desain elegan dan daya tahan hingga 12 jam.
+      Sangat cocok untuk mempercantik dekorasi ruangan atau menciptakan suasana yang tenang dan nyaman.
+      Terbuat dari bahan stearin ramah lingkungan, lilin ini tersedia dalam berbagai macam warna sesuai kebutuhan Anda.
+
+      ✨ Tambahkan ke keranjang sekarang dan rasakan perbedaannya!
+
+      Sticker label dapat dilepas
+
+      Tags / Keywords:
+      lilin aromaterapi jogja, pabrik lilin, aromaterapi, jual stearin terdekat, million candles, jual lilin besar terdekat, toko stearin terdekat, logo lilin, aromaterapi toko lilin terdekat, soy wax, pabrik lilin terdekat
+  ar:
+    name: شمعة كريستال للعبادة
+    description: |-
+      شمعة كريستال للعبادة
+
+      المقاس: الارتفاع 11 سم | القطر 6 سم
+
+      ✨ المميزات
+
+      مدة احتراق طويلة تصل إلى 12 ساعة
+
+      تصميم أنيق مع ملمس رخامي
+
+      صديقة للبيئة مصنوعة من شمع الستيارين عالي الجودة
+
+      متوفرة بعدة ألوان متنوعة
+
+      🧾 المواد
+
+      ستيرارين ممتاز
+
+      📏 الأبعاد
+
+      الارتفاع: 11 سم
+
+      القطر: 6 سم
+
+      الوزن: 256 غرام
+
+      📌 وصف المنتج
+
+      شمعة الكريستال من Million Candles تأتي بتصميم أنيق ومدة احتراق تصل حتى 12 ساعة.
+      مناسبة تمامًا لتزيين المنازل أو خلق أجواء هادئة ومريحة.
+      مصنوعة من ستيرارين صديق للبيئة، وتتوفر بعدة ألوان لتناسب احتياجاتك.
+
+      ✨ أضفها إلى سلة التسوق الآن واشعر بالفرق!
+
+      ملصق الاستيكر قابل للإزالة
+
+      الكلمات المفتاحية:
+      شموع عطرية الرياض، شموع عطرية جدة، شموع عطرية مكة، شموع عطرية المدينة المنورة، شموع عطرية الدمام، شموع عطرية القاهرة، شموع عطرية الإسكندرية، شموع عطرية دبي، شموع عطرية أبوظبي، شموع عطرية الشارقة، شموع عطرية الكويت، شموع عطرية الدوحة، شموع عطرية المنامة، شموع عطرية عمان، شموع عطرية بيروت، شموع عطرية إسطنبول، شموع عطرية الدار البيضاء، شموع عطرية الرباط، شموع عطرية الجزائر، شموع عطرية تونس
+  bn:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  de:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  en:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  es:
+    name: Vela Cristal de Oración
+    description: |-
+      Vela Cristal de Oración
+
+      Tamaño: Altura 11 cm | Diámetro 6 cm
+
+      ✨ Características
+
+      Tiempo de combustión prolongado hasta 12 horas
+
+      Diseño elegante con textura de mármol
+
+      Ecológica, hecha de estearina de alta calidad
+
+      Disponible en una amplia variedad de colores
+
+      🧾 Material
+
+      Estearina de primera calidad
+
+      📏 Dimensiones
+
+      Altura: 11 cm
+
+      Diámetro: 6 cm
+
+      Peso: 256 g
+
+      📌 Descripción del producto
+
+      La vela de cristal de Million Candles ofrece un diseño elegante y un tiempo de combustión de hasta 12 horas.
+      Ideal para embellecer la decoración del hogar o crear un ambiente tranquilo y acogedor.
+      Elaborada con estearina ecológica, esta vela está disponible en varios colores para adaptarse a tus necesidades.
+
+      ✨ ¡Añádela a tu carrito ahora y siente la diferencia!
+
+      La etiqueta adhesiva es removible
+
+      Palabras clave:
+      vela aromática Madrid, vela aromática Barcelona, vela aromática Valencia, vela aromática Sevilla, vela aromática Bilbao, vela aromática Málaga, vela aromática Zaragoza, vela aromática Murcia, vela aromática Palma de Mallorca, vela aromática Granada, vela aromática Lisboa, vela aromática Oporto, vela aromática Ciudad de México, vela aromática Guadalajara, vela aromática Monterrey, vela aromática Buenos Aires, vela aromática Santiago de Chile, vela aromática Bogotá, vela aromática Lima, vela aromática Quito
+  fr:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  hi:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  ja:
+    name: クリスタル礼拝キャンドル
+    description: |-
+      クリスタル礼拝キャンドル
+
+      サイズ: 高さ 11 cm | 直径 6 cm
+
+      ✨ 特徴
+
+      最大 12時間 の長時間燃焼
+
+      大理石模様 のエレガントなデザイン
+
+      環境に優しい 高品質ステアリン製
+
+      豊富なカラーバリエーション
+
+      🧾 材質
+
+      プレミアムステアリン
+
+      📏 寸法
+
+      高さ: 11 cm
+
+      直径: 6 cm
+
+      重量: 256 g
+
+      📌 商品説明
+
+      Million Candles のクリスタルキャンドルは、エレガントなデザインと最大 12時間 の燃焼時間を誇ります。
+      お部屋のインテリアを彩ったり、落ち着いた心地よい雰囲気を演出するのに最適です。
+      環境に優しいステアリン を使用し、ニーズに合わせて様々なカラーからお選びいただけます。
+
+      ✨ 今すぐカートに追加して、その違いを体感してください！
+
+      ステッカーラベルは取り外し可能です
+
+      キーワード:
+      アロマキャンドル 東京, アロマキャンドル 大阪, アロマキャンドル 横浜, アロマキャンドル 名古屋, アロマキャンドル 福岡, アロマキャンドル 札幌, アロマキャンドル 京都, アロマキャンドル 神戸, アロマキャンドル 広島, アロマキャンドル 仙台, アロマキャンドル 新潟, アロマキャンドル 千葉, アロマキャンドル 埼玉, アロマキャンドル 静岡, アロマキャンドル 那覇
+  kr:
+    name: 크리스탈 예배용 캔들
+    description: |-
+      크리스탈 예배용 캔들
+
+      사이즈: 높이 11cm | 지름 6cm
+
+      ✨ 특징
+
+      최대 12시간 동안 오래 타는 연소 시간
+
+      대리석 질감의 우아한 디자인
+
+      친환경적, 고급 스테아린으로 제작
+
+      다양한 색상으로 제공
+
+      🧾 소재
+
+      프리미엄 스테아린
+
+      📏 규격
+
+      높이: 11cm
+
+      지름: 6cm
+
+      무게: 256g
+
+      📌 제품 설명
+
+      Million Candles의 크리스탈 캔들은 우아한 디자인과 최대 12시간의 긴 연소 시간을 자랑합니다.
+      집안 인테리어를 한층 돋보이게 하거나 차분하고 아늑한 분위기를 연출하기에 완벽합니다.
+      친환경 스테아린으로 제작되었으며, 필요에 맞게 다양한 색상으로 만나보실 수 있습니다.
+
+      ✨ 지금 장바구니에 추가하고 차이를 경험해 보세요!
+
+      스티커 라벨은 제거 가능합니다
+
+      키워드:
+      아로마 캔들 서울, 아로마 캔들 부산, 아로마 캔들 인천, 아로마 캔들 대구, 아로마 캔들 대전, 아로마 캔들 광주, 아로마 캔들 울산, 아로마 캔들 수원, 아로마 캔들 창원, 아로마 캔들 전주, 아로마 캔들 제주, 아로마 캔들 포항, 아로마 캔들 청주, 아로마 캔들 성남, 아로마 캔들 고양
+  ms:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  pt:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  ru:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  th:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  vi:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne
+  zh:
+    name: Crystal Worship Candle
+    description: |-
+      Crystal Worship Candle
+
+      Size: Height 11 cm | Diameter 6 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 12 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from premium stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      High-quality stearin
+
+      📏 Dimensions
+
+      Height: 11 cm
+
+      Diameter: 6 cm
+
+      Weight: 256 g
+
+      📌 Product Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 12 hours.
+      Perfect for enhancing home décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Sticker label is removable
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle Houston, aromatherapy candle Miami, aromatherapy candle San Francisco, aromatherapy candle Seattle, aromatherapy candle Toronto, aromatherapy candle London, aromatherapy candle Manchester, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Barcelona, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Dubai, aromatherapy candle Sydney, aromatherapy candle Melbourne

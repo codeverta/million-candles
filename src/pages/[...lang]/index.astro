@@ -1,0 +1,71 @@
+---
+import Site from "../../layouts/Site.astro";
+import Hero from "../../components/home/Hero.astro";
+import BusinessStats from "../../components/home/BusinessStats.astro";
+import FeatureTrio from "../../components/home/FeatureTrio.astro";
+import Intro from "../../components/home/Intro.astro";
+import Premium from "../../components/home/Premium.astro";
+import Wholesale from "../../components/home/Wholesale.astro";
+import BlogPreview from "../../components/home/BlogPreview.astro";
+import Testimonials from "../../components/home/Testimonials.astro";
+import { allLocalePaths, useTranslations, type Locale } from "../../i18n";
+
+export const getStaticPaths = allLocalePaths;
+
+const { locale } = Astro.props as { locale: Locale };
+const t = useTranslations(locale);
+
+// FAQPage identik dengan situs lama (pages/index.tsx): teks Indonesia di semua
+// locale, karena memang begitu yang terindeks sekarang.
+const faq = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "Apakah lilin dari Million Candles aman digunakan di dalam ruangan?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Ya, lilin kami menggunakan bahan alami seperti soy wax dan palm wax yang aman dan tidak menghasilkan asap berbahaya.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Apakah tersedia pengiriman ke seluruh Indonesia?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Tentu! Kami melayani pengiriman ke seluruh Indonesia termasuk Jogja, Jakarta, Bali, Bandung, dan kota lainnya.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Apakah bisa request custom lilin atau gift set?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Bisa! Kami menyediakan layanan custom label, aroma, dan kemasan khusus untuk keperluan hadiah atau souvenir event.",
+      },
+    },
+  ],
+};
+---
+
+<Site
+  locale={locale}
+  path="/"
+  title={t("homepage.title")}
+  description={t("homepage.description")}
+  keywords={t("homepage.keywords")}
+  ogImage="/Million-Candles/Lilin Memories Biru/1.webp"
+  jsonLd={[faq]}
+>
+  <Hero locale={locale} />
+  <!-- AdSense dihilangkan: iklan hanya di artikel blog. -->
+  <BusinessStats locale={locale} />
+  <FeatureTrio locale={locale} />
+  <Intro locale={locale} />
+  <Premium locale={locale} />
+  <Wholesale locale={locale} />
+  <!-- TODO Fase 2/3: daftar artikel terbaru di BlogPreview. -->
+  <BlogPreview locale={locale} />
+  <Testimonials locale={locale} />
+</Site>

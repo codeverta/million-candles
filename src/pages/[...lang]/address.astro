@@ -1,0 +1,34 @@
+---
+// Alamat. Port dari pages/address.tsx + components/Map.tsx (iframe Google
+// Maps, sekarang lazy-load). Situs lama hanya berisi peta; judul alamat di
+// atas peta ditambahkan supaya teks alamat ada di HTML.
+import Site from "../../layouts/Site.astro";
+import { allLocalePaths, useTranslations, type Locale } from "../../i18n";
+import { DEFAULT_DESCRIPTION } from "../../site";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+const t = useTranslations(locale);
+
+const MAP_SRC =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.6106123594213!2d110.39570481518518!3d-7.724859178690616!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a59f2a05006cf%3A0x74754efb3dcc01a1!2sMillion%20Candle%20-%20Produsen%20Lilin%20Batang!5e0!3m2!1sen!2sid!4v1679300429832!5m2!1sen!2sid";
+---
+
+<Site
+  locale={locale}
+  path="/address"
+  title="Alamat Kami | UD Million Candles - Produsen Lilin Aromaterapi Souvenir Lilin Jogja, Lilin Warna, Lilin Hias dan Lain-lain"
+  description={DEFAULT_DESCRIPTION}
+>
+  <div class="px-4 py-6 text-center">
+    <h2 class="text-2xl font-bold text-gray-900">{t("address.title")}</h2>
+    <p class="mt-1 text-gray-600">{t("address.full")}</p>
+  </div>
+  <iframe
+    src={MAP_SRC}
+    title={t("address.title")}
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+    allowfullscreen
+    class="block h-screen w-full border-0"></iframe>
+</Site>

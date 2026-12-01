@@ -1,7 +1,7 @@
 ---
 title: "Makna Mendalam Hari Raya Waisak di Indonesia 2025: Tradisi, Perayaan, dan Pesona Spiritual"
 date: "2025-05-3"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FLILXxlETubzhZ9kdR27S0KwYgxVPRPFXdCfvk85s.png?alt=media"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Hari raya Waisak di Indonesia 2025 dirayakan dengan penuh makna, dari prosesi sakral di Candi Borobudur hingga pelepasan lampion yang menggetarkan jiwa. Temukan sejarah, tradisi, dan cara ikut serta dalam perayaan ini."
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
 toc: true

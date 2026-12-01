@@ -1,0 +1,65 @@
+---
+// Satu halaman per (bahasa, tag). Tag berbeda tiap bahasa, jadi hreflang
+// hanya menunjuk bahasa ini. Dua tag dengan slug sama digabung. Hanya tag
+// dengan minimal MIN_POSTS_PER_TAG artikel (lihat lib/blog).
+import Site from "../../../../layouts/Site.astro";
+import { LOCALES, langParam, langTag, localizedPath, type Locale } from "../../../../i18n";
+import { getTagPages, tagSlug, type Post } from "../../../../lib/blog";
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const locale of LOCALES) {
+    for (const { slug, label, posts } of (await getTagPages(locale)).values()) {
+      paths.push({ params: { lang: langParam(locale), tag: slug }, props: { locale, tag: label, posts } });
+    }
+  }
+  return paths;
+}
+
+const { locale, tag, posts } = Astro.props as { locale: Locale; tag: string; posts: Post[] };
+const slug = tagSlug(tag);
+
+const dateFmt = new Intl.DateTimeFormat(langTag(locale), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const fmt = (d: string) => {
+  const date = new Date(d);
+  return Number.isNaN(date.getTime()) ? d : dateFmt.format(date);
+};
+const description = `${tag}: ${posts
+  .slice(0, 3)
+  .map((p) => p.title)
+  .join(" · ")}`;
+---
+
+<Site
+  locale={locale}
+  path={`/posts/tag/${slug}`}
+  title={`${tag} | Blog | Million Candles`}
+  description={description}
+  availableLocales={[locale]}
+>
+  <div class="min-h-screen bg-gray-50 pb-12">
+    <div class="mx-auto max-w-5xl px-4 pt-4 sm:px-6 lg:px-8">
+      <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 text-sm text-gray-500">
+        <a href={localizedPath("/", locale)} class="hover:text-blue-600">Home</a>
+        <span aria-hidden="true" class="rtl:rotate-180">›</span>
+        <a href={localizedPath("/posts", locale)} class="hover:text-blue-600">Blog</a>
+      </nav>
+      <h1 class="mb-8 text-3xl font-bold tracking-tight text-gray-900 md:text-4xl">{tag}</h1>
+      <ul class="space-y-4">
+        {
+          posts.map((post) => (
+            <li class="rounded-xl border border-gray-100 bg-white p-5 shadow-sm">
+              <h2 class="mb-1 text-lg font-bold text-gray-900">
+                <a href={localizedPath(`/posts/${post.slug}`, locale)} class="hover:text-blue-600">
+                  {post.title}
+                </a>
+              </h2>
+              <p class="line-clamp-2 text-sm text-gray-600">{post.desc}</p>
+              <time datetime={post.date} class="mt-2 block text-xs text-gray-500">{fmt(post.date)}</time>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</Site>

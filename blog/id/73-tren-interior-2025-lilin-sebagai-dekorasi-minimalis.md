@@ -1,7 +1,6 @@
 ---
 title: "Tren Interior 2025: Lilin sebagai Elemen Dekorasi Minimalis dan Natural"
 date: "2025-05-15"
-image: "https://images.unsplash.com/photo-1616627562230-efb15bc16cc7"
 desc: "Lilin kini bukan hanya penerangan, tapi juga bagian dari tren interior 2025. Temukan bagaimana lilin menjadi elemen dekorasi minimalis dan natural yang memperindah rumah Anda."
 tags: "tren interior 2025, dekorasi lilin, desain minimalis"
 toc: true

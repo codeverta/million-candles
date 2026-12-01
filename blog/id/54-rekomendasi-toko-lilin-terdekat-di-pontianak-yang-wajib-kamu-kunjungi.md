@@ -1,7 +1,6 @@
 ---
 title: "7 Rekomendasi Toko Lilin Terdekat di Pontianak yang Wajib Kamu Kunjungi"
 date: "2025-04-21"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FV3kq1X85NIuiH4lhlsGrPpuaQjbG932lKdjWjHFe.png?alt=media"
 desc: "7 Rekomendasi Toko Lilin Terdekat di Pontianak yang Wajib Kamu Kunjungi – Temukan lilin aromaterapi dan lilin besar terbaik di toko lilin terdekat Pontianak, termasuk Souvenirlilin.id!"
 tags: "toko lilin terdekat, toko lilin aromaterapi, jual lilin besar terdekat"
 ---

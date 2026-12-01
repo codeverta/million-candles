@@ -1,0 +1,88 @@
+---
+import { Picture } from "astro:assets";
+import { useTranslations, type Locale } from "../../i18n";
+import lilin from "../../../public/assets/lilin.webp";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+
+const words = t("premium_collection.subtitle").split(" ");
+const features = [
+  { name: t("quality_section.product_quality"), description: t("quality_section.product_quality_description") },
+  { name: t("quality_section.size_and_color"), description: t("quality_section.size_and_color_description") },
+  { name: t("quality_section.calming_aroma"), description: t("quality_section.calming_aroma_description") },
+];
+const badge = "absolute flex items-center gap-3 rounded-lg bg-white p-4 shadow-lg";
+const iconWrap = "rounded-full bg-amber-100 p-2";
+const icon = "h-6 w-6 text-amber-600";
+---
+
+<div class="overflow-hidden bg-gradient-to-b from-white to-amber-50 py-24 sm:py-32">
+  <div class="mx-auto max-w-screen-xl px-6 lg:px-8">
+    <div class="mx-auto grid max-w-lg grid-cols-1 items-center gap-x-12 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2">
+      <div class="lg:pe-8 lg:pt-4">
+        <div class="lg:max-w-lg">
+          <span class="mb-4 inline-block rounded-full bg-amber-100 px-3 py-1 text-sm font-medium text-amber-700">
+            {t("premium_collection.title")}
+          </span>
+          <h2 class="mt-2 text-3xl font-bold leading-tight tracking-tight text-gray-900 sm:text-4xl">
+            {words[0]}{" "}
+            <span class="text-amber-600">{words.slice(1).join(" ")}</span>
+          </h2>
+          <div class="mt-6 h-1 w-20 rounded-full bg-amber-500"></div>
+          <p class="mt-6 text-lg leading-8 text-gray-600">{t("premium_collection.description")}</p>
+          <dl class="mt-10 max-w-xl space-y-6 text-base leading-7 text-gray-600 lg:max-w-none">
+            {
+              features.map((f) => (
+                <div class="relative rounded-xl p-12 transition-all duration-300 hover:bg-white hover:shadow-md">
+                  <dt class="mb-1 text-lg font-semibold text-gray-900">{f.name}</dt>
+                  <dd class="text-gray-600">{f.description}</dd>
+                </div>
+              ))
+            }
+          </dl>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 rounded-3xl bg-gradient-to-r from-amber-200 to-amber-100 opacity-30 blur-3xl" aria-hidden="true"></div>
+        <div class="relative">
+          <Picture
+            src={lilin}
+            formats={["avif", "webp"]}
+            fallbackFormat="webp"
+            widths={[480, 869]}
+            sizes="(min-width: 1024px) 48rem, 100vw"
+            alt={t("premium_collection.subtitle")}
+            loading="lazy"
+            class="h-[30rem] w-full max-w-none rounded-2xl object-cover shadow-2xl ring-1 ring-gray-400/10 lg:w-[48rem]"
+          />
+          <div class:list={[badge, "-bottom-6 -end-6"]}>
+            <div class={iconWrap}>
+              <svg class={icon} xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-sm font-medium text-gray-900">{t("lifespan.title")}</p>
+              <p class="text-xs text-gray-600">{t("lifespan.description")}</p>
+            </div>
+          </div>
+        </div>
+        <div class:list={[badge, "-start-4 -top-4"]}>
+          <div class={iconWrap}>
+            <svg class={icon} xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <p class="text-sm font-medium text-gray-900">{t("natural.title")}</p>
+            <p class="text-xs text-gray-600">{t("natural.description")}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

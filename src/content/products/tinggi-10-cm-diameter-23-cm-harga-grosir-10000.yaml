@@ -1,0 +1,368 @@
+# Lilin Pink & Ungu Isi 4 (2 Pink + 2 Ungu) – Tinggi 10 cm
+# URL: /products/tinggi-10-cm-diameter-23-cm-harga-grosir-10000 (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 18
+code: KL10-MULTIPACK
+price: 10000
+stock: 999
+images: []
+i18n:
+  id:
+    name: Lilin Pink & Ungu Isi 4 (2 Pink + 2 Ungu) – Tinggi 10 cm
+    description: |-
+      Lilin dekoratif berkualitas dengan kombinasi warna pink & ungu. Set isi 4 batang, tinggi 10 cm, diameter 2,3 cm, dan sudah berlapis plastik agar tetap bersih dan rapi. Cocok untuk dekorasi, ibadah, ulang tahun, atau kebutuhan harian.
+
+      Harga grosir: Rp10.000 per pack
+      Langsung dari pabrik. Tahan lama, awet, dan tidak mudah patah.
+
+      Spesifikasi:
+      • Isi: 4 batang (2 pink + 2 ungu)
+      • Tinggi: 10 cm
+      • Diameter: 2,3 cm
+      • Kondisi: Baru
+      • Kualitas: Awet & tahan lama
+
+      lilin grosir, lilin dekorasi, lilin warna, lilin pink ungu, lilin ibadah, lilin ulang tahun, lilin dekoratif, lilin murah, lilin pack, lilin 10cm, lilin diameter 2.3cm, lilin kecil, lilin berkualitas, lilin pabrik, lilin plastik, lilin aromatherapy (non aroma), lilin non fragrance, lilin warna pink, lilin warna ungu, lilin 4 batang
+  ar:
+    name: 🕯️ شموع وردية وأرجوانية – عبوة من 4 (2 وردي + 2 أرجواني) – 10 سم
+    description: |-
+      تحتوي كل عبوة على 4 شموع (2 وردي + 2 أرجواني)، مغلفة بعناية في غلاف واقٍ. بارتفاع 10 سم وقطر 2.3 سم، تعتبر مثالية للزينة، الصلاة، المناسبات، أو الاستخدام اليومي.
+
+      سعر الجملة: 10,000 روبية إندونيسية للعبوة.
+
+      إنتاج المصنع مباشرة. متينة، قوية، وليس من السهل كسرها.
+
+      مواصفات:
+      المحتوى: 4 شموع (2 وردي + 2 أرجواني)
+
+      الارتفاع: 10 سم
+
+      القطر: 2.3 سم
+
+      الحالة: جديدة
+
+      الجودة: قوية ومتينة
+
+      الوسوم (Tags):
+      شموع وردية، شموع أرجوانية، شموع زينة، شموع جملة، شموع صلاة، شموع مناسبات، شموع متينة، شموع قوية، شموع ملونة، شموع 10 سم، شموع صغيرة، شموع مغلفة، شموع عالية الجودة، عبوة شموع، شموع بدون رائحة، شموع ديكور منزلي، شموع حفلات، شموع شمعية، شموع مصنع مباشر، عبوة 4 شموع.
+  bn:
+    name: গোলাপী ও বেগুনি মোমবাতি – ৪ প্যাক (২ গোলাপী + ২ বেগুনি) – ১০ সেমি
+    description: |-
+      গোলাপী ও বেগুনি মোমবাতি – ৪ প্যাক (২ গোলাপী + ২ বেগুনি) – ১০ সেমি
+      গোলাপী ও বেগুনি রঙের সুন্দর সংমিশ্রণে উচ্চ মানের আলংকারিক মোমবাতি। প্রতিটি প্যাকে আছে ৪টি মোমবাতি (২ গোলাপী + ২ বেগুনি), যা সুরক্ষা ফয়েলে সুন্দরভাবে মোড়ানো। ১০ সেমি উচ্চতা এবং ২.৩ সেমি ব্যাস সহ, এগুলি সজ্জা, প্রার্থনা, অনুষ্ঠান বা দৈনন্দিন ব্যবহারের জন্য আদর্শ।
+
+      পাইকারি মূল্য: প্রতি প্যাক ১০,০০০ ইন্দোনেশিয়ান রুপিয়া (IDR)।
+
+      কারখানা থেকে সরাসরি উত্পাদিত। দীর্ঘস্থায়ী, মজবুত এবং সহজে ভঙ্গুর নয়।
+
+      বিশেষ বিবরণ:
+
+      পরিমাণ: ৪টি মোমবাতি (২ গোলাপী + ২ বেগুনি)
+
+      উচ্চতা: ১০ সেমি
+
+      ব্যাসার্ধ: ২.৩ সেমি
+
+      অবস্থা: নতুন
+
+      গুণমান: মজবুত এবং দীর্ঘস্থায়ী
+
+      #গোলাপীমোমবাতি #বেগুনিমোমবাতি #সজ্জা_মোমবাতি #পাইকারি_মোমবাতি #প্রার্থনা_মোমবাতি #অনুষ্ঠান_মোমবাতি #টেকসই_মোমবাতি #মজবুত_মোমবাতি #রঙিন_মোমবাতি #10সেমি_মোমবাতি #ছোট_মোমবাতি #ফয়েল_মোমবাতি #উচ্চ_মানের_মোমবাতি #মোমবাতি_প্যাক #গন্ধহীন_মোমবাতি #হোম_ডেকোর_মোমবাতি #পার্টি_মোমবাতি #মোমের_মোমবাতি #কারখানা_মোমবাতি #4প্যাক_মোমবাতি
+  de:
+    name: Pink und Lila Kerzen – 4er Pack (2 Pink + 2 Lila) – 10 cm
+    description: |-
+      Pink und Lila Kerzen – 4er Pack (2 Pink + 2 Lila) – 10 cm
+
+      Hochwertige dekorative Kerzen in einer schönen Pink- und Lila-Kombination. Jede Packung enthält 4 Kerzen (2 pink + 2 lila), sauber in Schutzfolie verpackt. Mit einer Höhe von 10 cm und einem Durchmesser von 2,3 cm eignen sie sich ideal für Dekorationen, Gebete, Events oder den täglichen Gebrauch.
+
+      Großhandelspreis: 10.000 IDR pro Packung
+      Direkt aus der Fabrik produziert. Langlebig, robust und nicht leicht zerbrechlich.
+
+      Spezifikationen:
+      • Inhalt: 4 Kerzen (2 pink + 2 lila)
+      • Höhe: 10 cm
+      • Durchmesser: 2,3 cm
+      • Zustand: Neu
+      • Qualität: Robust & langlebig
+
+      Tags: pink kerzen, lila kerzen, dekor kerzen, kerzen großhandel, gebetskerzen, event kerzen, langlebige kerzen, robuste kerzen, farbige kerzen, 10cm kerzen, kleine kerzen, folienverpackte kerzen, hochwertige kerzen, kerzen packung, duftfreie kerzen, home decor kerzen, party kerzen, wachskerzen, fabrik direkt kerzen, 4er kerzen pack
+  en:
+    name: Pink & Purple Candles – Pack of 4 (2 Pink + 2 Purple) – 10 cm
+    description: |-
+      Pink & Purple Candles – Pack of 4 (2 Pink + 2 Purple) – 10 cm
+
+      High-quality decorative candles with a beautiful pink and purple color combination. Each pack contains 4 sticks (2 pink + 2 purple), wrapped in protective plastic to keep them clean. With a height of 10 cm and diameter of 2.3 cm, these candles are perfect for decoration, prayer use, events, or daily needs.
+
+      Wholesale price: Rp10,000 per pack
+      Directly produced from the factory. Long-lasting, durable, and not easily broken.
+
+      Specifications:
+      • Contents: 4 sticks (2 pink + 2 purple)
+      • Height: 10 cm
+      • Diameter: 2.3 cm
+      • Condition: New
+      • Quality: Durable & long-lasting
+
+      Tags: pink candles, purple candles, decorative candles, wholesale candles, prayer candles, event candles, long lasting candles, durable candles, colored candles, 10cm candles, small candles, plastic wrapped candles, high quality candles, candle pack, non fragrance candles, home decor candles, party candles, wax candles, factory direct candles, 4 stick candle pack
+  es:
+    name: Velas Rosas y Moradas – Paquete de 4 (2 Rosas + 2 Moradas) – 10 cm
+    description: |-
+      Velas Rosas y Moradas – Paquete de 4 (2 Rosas + 2 Moradas) – 10 cm
+      Velas decorativas de alta calidad en una hermosa combinación rosa y morada. Cada paquete contiene 4 velas (2 rosas + 2 moradas), cuidadosamente envueltas en film protector. Con una altura de 10 cm y un diámetro de 2.3 cm, son ideales para decoraciones, oración, eventos o uso diario.
+
+      Precio al por mayor: 10,000 IDR por paquete.
+
+      Producidas directamente de fábrica. Duraderas, robustas y no se rompen fácilmente.
+
+      Especificaciones:
+
+      Contenido: 4 velas (2 rosas + 2 moradas)
+
+      Altura: 10 cm
+
+      Diámetro: 2.3 cm
+
+      Condición: Nuevo
+
+      Calidad: Robusto y duradero
+
+      #velasrosas #velasmoradas #velasdecoración #velasaldetalle #velasoración #velaseventos #velasduraderas #velasresistentes #velasdecolores #velas10cm #velaspequeñas #velasenvueltas #velasdecalidad #paquetevelas #velassinperfume #velasdecocasa #velasfiesta #velasdecera #velasdirectodefabrica #paquete4velas
+  fr:
+    name: Bougies Roses et Mauves – Paquet de 4 (2 Roses + 2 Mauves) – 10 cm
+    description: |-
+      Bougies Roses et Mauves – Paquet de 4 (2 Roses + 2 Mauves) – 10 cm
+      Bougies décoratives de haute qualité dans une belle combinaison de rose et de mauve (violet). Chaque paquet contient 4 bougies (2 roses + 2 mauves), soigneusement emballées sous film protecteur. Avec une hauteur de 10 cm et un diamètre de 2.3 cm, elles sont idéales pour la décoration, la prière, les événements ou l'usage quotidien.
+
+      Prix de gros: 10 000 IDR par paquet.
+
+      Produites directement de l'usine. Durables, robustes et ne se cassent pas facilement.
+
+      Spécifications:
+
+      Contenu: 4 bougies (2 roses + 2 mauves)
+
+      Hauteur: 10 cm
+
+      Diamètre: 2.3 cm
+
+      État: Neuf
+
+      Qualité: Robuste et durable
+
+      #bougiesroses #bougiesmauves #bougiesdéco #bougiesgros #bougiesprière #bougiesévénement #bougiesdurables #bougiesrobustes #bougiescouleur #bougies10cm #petitesbougies #bougiesfilmées #bougieshautequalité #packbougies #bougiessansparfum #bougiesdécomaison #bougiesfête #bougiescire #bougiesdirectusine #pack4bougies
+  hi:
+    name: गुलाबी और बैंगनी मोमबत्तियाँ – 4 का पैक (2 गुलाबी + 2 बैंगनी) – 10 सेमी
+    description: |-
+      गुलाबी और बैंगनी मोमबत्तियाँ – 4 का पैक (2 गुलाबी + 2 बैंगनी) – 10 सेमी
+      सुंदर गुलाबी और बैंगनी संयोजन में उच्च गुणवत्ता वाली सजावटी मोमबत्तियाँ। प्रत्येक पैक में 4 मोमबत्तियाँ (2 गुलाबी + 2 बैंगनी) हैं, जिन्हें सुरक्षात्मक फ़ॉइल में करीने से पैक किया गया है। 10 सेमी की ऊँचाई और 2.3 सेमी के व्यास के साथ, वे सजावट, प्रार्थना, आयोजनों या दैनिक उपयोग के लिए आदर्श हैं।
+
+      थोक मूल्य: प्रति पैक 10,000 इंडोनेशियाई रुपिया (IDR)।
+
+      सीधे कारखाने से उत्पादित। टिकाऊ, मजबूत और आसानी से टूटने वाली नहीं।
+
+      विशेष विवरण:
+
+      सामग्री: 4 मोमबत्तियाँ (2 गुलाबी + 2 बैंगनी)
+
+      ऊँचाई: 10 सेमी
+
+      व्यास: 2.3 सेमी
+
+      स्थिति: नई
+
+      गुणवत्ता: मजबूत और टिकाऊ
+
+      #गुलाबीमोमबत्तियाँ #बैंगनीमोमबत्तियाँ #सजावटीमोमबत्तियाँ #मोमबत्तीथोक #प्रार्थनामोमबत्तियाँ #इवेंटमोमबत्तियाँ #टिकाऊमोमबत्तियाँ #मजबूतमोमबत्तियाँ #रंगीनमोमबत्तियाँ #10सेमीमोमबत्तियाँ #छोटीमोमबत्तियाँ #फॉइलपैकमोमबत्तियाँ #उच्चगुणवत्तामोमबत्तियाँ #मोमबत्तीपैक #खुशबूहीनमोमबत्तियाँ #होमडेकोरमोमबत्तियाँ #पार्टीमोमबत्तियाँ #मोममोमबत्तियाँ #फैक्ट्रीसीधीमोमबत्तियाँ #4पैकमोमबत्तियाँ
+  ja:
+    name: ピンクと紫のキャンドル – 4個パック (ピンク 2個 + 紫 2個) – 10cm
+    description: |-
+      ピンクと紫のキャンドル – 4個パック (ピンク 2個 + 紫 2個) – 10cm
+      美しいピンクと紫の組み合わせの高品質な装飾用キャンドルです。各パックには、保護フィルムで丁寧に梱包された4本のキャンドル（ピンク 2本 + 紫 2本）が含まれています。高さ10 cm、直径2.3 cmで、装飾、祈り、イベント、または日常使いに最適です。
+
+      卸売価格: 1パックあたり 10,000 インドネシア・ルピア (IDR)。
+
+      工場から直接生産されています。耐久性があり、頑丈で、壊れにくいです。
+
+      仕様:
+
+      内容: キャンドル 4本 (ピンク 2本 + 紫 2本)
+
+      高さ: 10 cm
+
+      直径: 2.3 cm
+
+      状態: 新品
+
+      品質: 頑丈で耐久性がある
+
+      #ピンクキャンドル #紫キャンドル #装飾キャンドル #キャンドル卸売 #祈祷キャンドル #イベントキャンドル #耐久性キャンドル #頑丈キャンドル #カラーキャンドル #10cmキャンドル #小さなキャンドル #フィルム包装キャンドル #高品質キャンドル #キャンドルパック #無香料キャンドル #ホームデコキャンドル #パーティーキャンドル #ワックスキャンドル #工場直送キャンドル #4個パックキャンドル
+  kr:
+    name: 핑크 및 보라색 캔들 – 4개 팩 (핑크 2개 + 보라 2개) – 10 cm
+    description: |-
+      핑크 및 보라색 캔들 – 4개 팩 (핑크 2개 + 보라 2개) – 10 cm
+
+      아름다운 핑크와 보라색 조합의 고품질 장식용 캔들. 각 팩에는 보호 필름에 깔끔하게 포장된 4개의 캔들 (핑크 2개 + 보라 2개)이 들어 있습니다. 높이 10 cm, 지름 2.3 cm로, 장식, 기도, 이벤트 또는 일상 사용에 이상적입니다.
+
+      도매 가격: 팩당 10,000 IDR.
+
+      공장 직생산. 내구성이 뛰어나고 튼튼하며 쉽게 깨지지 않습니다.
+
+      사양:
+
+      내용물: 캔들 4개 (핑크 2개 + 보라 2개)
+
+      높이: 10 cm
+
+      지름: 2.3 cm
+
+      상태: 신제품
+
+      품질: 튼튼하고 내구성 뛰어남
+
+      해시태그 (Tags): #핑크캔들 #보라색캔들 #장식캔들 #캔들도매 #기도캔들 #이벤트캔들 #내구성캔들 #튼튼한캔들 #컬러캔들 #10cm캔들 #작은캔들 #필름포장캔들 #고품질캔들 #캔들팩 #무향캔들 #홈데코캔들 #파티캔들 #왁스캔들 #공장직영캔들 #4개캔들팩
+  ms:
+    name: Lilin Merah Jambu dan Ungu – Pek 4 (2 Merah Jambu + 2 Ungu) – 10 cm
+    description: |-
+      Lilin Merah Jambu dan Ungu – Pek 4 (2 Merah Jambu + 2 Ungu) – 10 cm
+
+      Lilin hiasan berkualiti tinggi dalam kombinasi merah jambu dan ungu yang cantik. Setiap pek mengandungi 4 batang lilin (2 merah jambu + 2 ungu), dibungkus kemas dalam filem pelindung. Dengan ketinggian 10 cm dan diameter 2.3 cm, ia sesuai untuk hiasan, sembahyang, acara, atau kegunaan harian.
+
+      Harga Borong: 10,000 IDR setiap pek.
+
+      Dikeluarkan terus dari kilang. Tahan lama, teguh, dan tidak mudah pecah.
+
+      Spesifikasi:
+
+      Kandungan: 4 lilin (2 merah jambu + 2 ungu)
+
+      Ketinggian: 10 cm
+
+      Diameter: 2.3 cm
+
+      Keadaan: Baru
+
+      Kualiti: Teguh & tahan lama
+
+      Tag: #lilinmerahjambu #lilinungu #lilindekorasi #lilinborong #lilinsembahyang #lilinacara #lilintahanlama #lilinteguh #lilinberwarna #lilin10cm #lilinkecil #lilindibalutfilem #lilinkualititinggi #pek_lilin #lilintanpabauan #lilinhiasanrumah #lilinparti #lilin_lilin #lilindirektkilang #pek4lilin
+  pt:
+    name: Velas Rosa e Roxas – Pacote com 4 (2 Rosas + 2 Roxas) – 10 cm
+    description: |-
+      Velas Rosa e Roxas – Pacote com 4 (2 Rosas + 2 Roxas) – 10 cm
+
+      Velas decorativas de alta qualidade em uma linda combinação rosa e roxa. Cada pacote contém 4 velas (2 rosas + 2 roxas), embaladas de forma organizada em filme protetor. Com uma altura de 10 cm e um diâmetro de 2.3 cm, são ideais para decorações, orações, eventos ou uso diário.
+
+      Preço de Atacado: 10.000 IDR por pacote.
+
+      Produzidas diretamente da fábrica. Duráveis, robustas e não se partem facilmente.
+
+      Especificações:
+
+      Conteúdo: 4 velas (2 rosas + 2 roxas)
+
+      Altura: 10 cm
+
+      Diâmetro: 2.3 cm
+
+      Condição: Novo
+
+      Qualidade: Robustas e duráveis
+
+      Tags: #velasrosa #velasroxas #velasdecorativas #velasatacado #velasorações #velaseventos #velasduráveis #velasrobusta #velascoloridas #velas10cm #velaspequenas #velasembaladas #velasdequalidade #pacotedevelas #velassemperfume #velasdecoraçãocasa #velasfesta #velasdecera #velasdiretodafabrica #pacote4velas
+  ru:
+    name: Розовые и Фиолетовые Свечи – Набор из 4 шт. (2 Розовые + 2 Фиолетовые) – 10 см
+    description: |-
+      Розовые и Фиолетовые Свечи – Набор из 4 шт. (2 Розовые + 2 Фиолетовые) – 10 см
+
+      Высококачественные декоративные свечи в красивом розово-фиолетовом сочетании. В каждом наборе 4 свечи (2 розовые + 2 фиолетовые), аккуратно упакованные в защитную пленку. Высота 10 см и диаметр 2.3 см делают их идеальными для украшения, молитвы, мероприятий или ежедневного использования.
+
+      Оптовая цена: 10 000 индонезийских рупий за набор.
+
+      Произведено напрямую с завода. Долговечные, прочные и не легко ломаются.
+
+      Характеристики:
+
+      Содержимое: 4 свечи (2 розовые + 2 фиолетовые)
+
+      Высота: 10 см
+
+      Диаметр: 2.3 см
+
+      Состояние: Новое
+
+      Качество: Прочные и долговечные
+
+      Теги (Tags): #розовыесвечи #фиолетовыесвечи #декоративныесвечи #свечиоптом #молитвенныесвечи #свечинамероприятие #долговечныесвечи #прочныесвечи #цветныесвечи #10смсвечи #маленькиесвечи #свечивупаковке #высококачественныесвечи #наборсвечей #свечибеззапаха #свечидлядекорадома #свечинавечеринку #восковыесвечи #свечиотзавода #набор4свечи
+  th:
+    name: เทียนสีชมพูและสีม่วง – แพ็ค 4 ชิ้น (2 ชมพู + 2 ม่วง) – 10 ซม.
+    description: |-
+      เทียนสีชมพูและสีม่วง – แพ็ค 4 ชิ้น (2 ชมพู + 2 ม่วง) – 10 ซม.
+
+      เทียนตกแต่ง คุณภาพสูง ในการผสมผสานสีชมพูและสีม่วงที่สวยงาม แต่ละแพ็คประกอบด้วย เทียน 4 เล่ม (2 ชมพู + 2 ม่วง) บรรจุอย่างเรียบร้อยในฟิล์มป้องกัน ด้วยความสูง 10 ซม. และเส้นผ่านศูนย์กลาง 2.3 ซม. เหมาะอย่างยิ่งสำหรับการตกแต่ง การสวดมนต์ งานอีเวนต์ หรือการใช้งานในชีวิตประจำวัน
+
+      ราคาส่ง: 10,000 รูเปียห์อินโดนีเซียต่อแพ็ค
+
+      ผลิตโดยตรงจากโรงงาน ทนทาน แข็งแรง และไม่แตกหักง่าย
+
+      ข้อมูลจำเพาะ:
+
+      บรรจุภัณฑ์: เทียน 4 เล่ม (2 ชมพู + 2 ม่วง)
+
+      ความสูง: 10 ซม.
+
+      เส้นผ่านศูนย์กลาง: 2.3 ซม.
+
+      สภาพ: ใหม่
+
+      คุณภาพ: แข็งแรงและทนทาน
+
+      แฮชแท็ก (Tags): #เทียนสีชมพู #เทียนสีม่วง #เทียนตกแต่ง #เทียนราคาส่ง #เทียนสวดมนต์ #เทียนอีเวนต์ #เทียนทนทาน #เทียนแข็งแรง #เทียนสี #เทียน10ซม #เทียนเล็ก #เทียนห่อฟิล์ม #เทียนคุณภาพสูง #แพ็คเทียน #เทียนไม่มีกลิ่น #เทียนตกแต่งบ้าน #เทียนปาร์ตี้ #เทียนไข #เทียนตรงจากโรงงาน #เทียนแพ็ค4
+  vi:
+    name: Nến Hồng và Tím – Gói 4 chiếc (2 Hồng + 2 Tím) – 10 cm
+    description: |-
+      Nến Hồng và Tím – Gói 4 chiếc (2 Hồng + 2 Tím) – 10 cm
+
+      Nến trang trí chất lượng cao với sự kết hợp đẹp mắt giữa màu hồng và màu tím. Mỗi gói chứa 4 cây nến (2 hồng + 2 tím), được đóng gói gọn gàng trong màng bảo vệ. Với chiều cao 10 cm và đường kính 2.3 cm, chúng lý tưởng cho việc trang trí, cầu nguyện, sự kiện hoặc sử dụng hàng ngày.
+
+      Giá bán buôn: 10.000 IDR mỗi gói.
+
+      Sản xuất trực tiếp từ nhà máy. Bền, chắc chắn và không dễ vỡ.
+
+      Thông số kỹ thuật:
+
+      Nội dung: 4 cây nến (2 hồng + 2 tím)
+
+      Chiều cao: 10 cm
+
+      Đường kính: 2.3 cm
+
+      Tình trạng: Mới
+
+      Chất lượng: Chắc chắn & bền
+
+      Thẻ (Tags): #nếnhồng #nếntím #nếntrangtrí #nếnbánbuôn #nếncầunguyện #nếnsựkiện #nếnbền #nếnchắckhỏe #nếnmàusắc #nến10cm #nếnnhỏ #nếnđónggóifoil #nếnchấtlượngcao #gói_nến #nếnkhôngmùi #nếntrangtrínhà #nếnparty #nến_sáp #nếntrựctiếptừnhàmáy #gói4nến
+  zh:
+    name: 粉色和紫色蜡烛 – 4支装 (2粉色 + 2紫色) – 10 厘米
+    description: |-
+      粉色和紫色蜡烛 – 4支装 (2粉色 + 2紫色) – 10 厘米
+
+      精美的粉色和紫色组合的高品质装饰蜡烛。每包包含 4支蜡烛（2粉色 + 2紫色），用保护膜整齐包裹。高度 10 厘米，直径 2.3 厘米，非常适合装饰、祈祷、活动或日常使用。
+
+      批发价: 每包 10,000 印尼盾 (IDR)。
+
+      工厂直接生产。耐用、坚固、不易破碎。
+
+      规格:
+
+      内容: 4支蜡烛（2粉色 + 2紫色）
+
+      高度: 10 厘米
+
+      直径: 2.3 厘米
+
+      状态: 全新
+
+      质量: 坚固耐用
+
+      标签 (Tags): #粉色蜡烛 #紫色蜡烛 #装饰蜡烛 #蜡烛批发 #祈祷蜡烛 #活动蜡烛 #耐用蜡烛 #坚固蜡烛 #彩色蜡烛 #10厘米蜡烛 #小蜡烛 #薄膜包装蜡烛 #高品质蜡烛 #蜡烛套装 #无味蜡烛 #家居装饰蜡烛 #派对蜡烛 #石蜡蜡烛 #工厂直供蜡烛 #4支装蜡烛

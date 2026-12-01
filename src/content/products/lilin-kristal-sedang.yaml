@@ -1,0 +1,36 @@
+# Lilin Kristal Sedang
+# URL: /products/lilin-kristal-sedang (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 12
+code: BCM
+price: 18000
+stock: 999
+images:
+  - ../../assets/products/lilin-kristal-sedang/01.webp
+  - ../../assets/products/lilin-kristal-sedang/02.webp
+  - ../../assets/products/lilin-kristal-sedang/03.webp
+  - ../../assets/products/lilin-kristal-sedang/04.webp
+i18n:
+  id:
+    name: Lilin Kristal Sedang
+    description: |-
+      Lilin Kristal Warna Warni Tinggi 13cm Diameter 7cm
+
+      - Tahan lama hingga 12 jam
+      - Desain elegan dengan tekstur marble
+      - Ramah lingkungan, terbuat dari stearin
+      - Tersedia dalam berbagai macam warna
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Ukuran:
+      - Tinggi: 13 cm
+      - Diameter: 6.5 cm
+      - Berat: 256 gram
+
+      Lilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 12 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!
+
+      *Sticker label dapat dilepas

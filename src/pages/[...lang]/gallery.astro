@@ -1,0 +1,93 @@
+---
+// Galeri statis dari src/assets/gallery (30 foto, diunduh dari API lama).
+// Port dari pages/gallery.tsx; photoswipe diganti <dialog> bawaan browser.
+import { Picture } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import Site from "../../layouts/Site.astro";
+import { allLocalePaths, useTranslations, type Locale } from "../../i18n";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from "../../site";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+const t = useTranslations(locale);
+
+const modules = import.meta.glob<{ default: ImageMetadata }>("/src/assets/gallery/*.webp", { eager: true });
+const photos = Object.entries(modules)
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([, mod]) => mod.default);
+// Situs lama merender <title> dan description bawaan di HTML (NextSeo baru
+// jalan di browser), jadi itu yang dipertahankan.
+// H1 sengaja ditambahkan: situs lama tidak punya H1 di HTML (konten dimuat
+// lewat JS). Ini perbaikan SEO, jadi cek paritas H1 halaman ini akan beda.
+---
+
+<Site locale={locale} path="/gallery" title={DEFAULT_TITLE} description={DEFAULT_DESCRIPTION}>
+  <div class="container mx-auto px-4 py-12">
+    <div class="mx-auto mb-8 max-w-screen-sm text-center lg:mb-16">
+      <h1 class="mb-4 text-4xl font-extrabold tracking-tight text-gray-900">{t("gallery.title")}</h1>
+      <p class="font-light text-gray-500 sm:text-xl">{t("gallery.description")}</p>
+    </div>
+
+    <ul class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+      {
+        photos.map((photo, index) => (
+          <li class="overflow-hidden rounded-lg shadow-lg">
+            <button
+              type="button"
+              data-gallery-open
+              data-full={photo.src}
+              aria-label={`${t("gallery.title")} ${index + 1}`}
+              class="block aspect-square w-full cursor-zoom-in"
+            >
+              <Picture
+                src={photo}
+                alt={`Gallery image ${index + 1}`}
+                formats={["avif", "webp"]}
+                fallbackFormat="webp"
+                widths={[400, 600, 800]}
+                sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                loading={index < 3 ? "eager" : "lazy"}
+                class="h-full w-full object-cover"
+              />
+            </button>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+
+  <dialog
+    data-gallery-dialog
+    class="m-auto max-h-[95vh] max-w-[95vw] overflow-visible bg-transparent p-0 backdrop:bg-black/80"
+    aria-label={t("gallery.title")}
+  >
+    <img data-gallery-image alt="" class="max-h-[90vh] max-w-[95vw] rounded-lg object-contain" />
+    <button
+      type="button"
+      data-gallery-close
+      aria-label="Close"
+      class="absolute end-2 top-2 rounded-full bg-black/60 p-2 text-white hover:bg-black/80"
+    >
+      <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
+    </button>
+  </dialog>
+</Site>
+
+<script>
+  // Klik foto membuka berkas aslinya (webp hasil optimasi build) di <dialog>.
+  const dialog = document.querySelector<HTMLDialogElement>("[data-gallery-dialog]");
+  const big = dialog?.querySelector<HTMLImageElement>("[data-gallery-image]");
+  document.querySelectorAll<HTMLElement>("[data-gallery-open]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const img = btn.querySelector("img");
+      if (!dialog || !big || !img) return;
+      big.src = btn.dataset.full || img.currentSrc || img.src;
+      big.alt = img.alt;
+      dialog.showModal();
+    });
+  });
+  dialog?.addEventListener("click", (e) => {
+    // Klik di luar foto (backdrop) atau tombol tutup.
+    if (e.target === dialog || (e.target as Element).closest("[data-gallery-close]")) dialog.close();
+  });
+</script>

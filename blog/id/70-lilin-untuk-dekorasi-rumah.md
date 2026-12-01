@@ -1,7 +1,6 @@
 ---
 title: "10 Cara Kreatif Menggunakan Lilin untuk Dekorasi Rumah yang Estetik"
 date: "2025-05-15"
-image: "https://images.unsplash.com/photo-1504198458649-3128b932f49b"
 desc: "Ingin rumah tampil lebih hangat dan estetik? Temukan 10 ide kreatif menggunakan lilin untuk mempercantik ruang tamu, kamar tidur, kamar mandi, hingga meja makan."
 tags: "dekorasi rumah, lilin aromaterapi, lilin estetik"
 toc: true

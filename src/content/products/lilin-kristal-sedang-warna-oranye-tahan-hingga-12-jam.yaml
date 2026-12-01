@@ -1,0 +1,31 @@
+# Lilin Kristal Sedang Warna Oranye Tahan Hingga 12 Jam
+# URL: /products/lilin-kristal-sedang-warna-oranye-tahan-hingga-12-jam (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 22
+code: BCM-ORANGE
+price: 15000
+stock: 9999
+images: []
+i18n:
+  id:
+    name: Lilin Kristal Sedang Warna Oranye Tahan Hingga 12 Jam
+    description: |-
+      Lilin Kristal Sedang Warna Oranye
+
+      Spesifikasi:
+      - Tahan lama hingga 12 jam 
+      - Desain elegan dengan tekstur marble 
+      - Ramah lingkungan, terbuat dari stearin 
+      - Tersedia dalam berbagai macam warna  
+
+      Bahan: 
+      - Stearin berkualitas tinggi  
+
+      Ukuran: 
+      - Tinggi: 11 cm 
+      - Diameter: 6 cm 
+      - Berat: 256 gram  
+
+      Lilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 12 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!

@@ -1,7 +1,6 @@
 ---
 title: "Apa Itu Million Candles? Kisah, Produk, dan Keunggulan Lilin Buatan Lokal"
 date: "2025-04-20"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FV3kq1X85NIuiH4lhlsGrPpuaQjbG932lKdjWjHFe.png?alt=media"
 desc: "Kenali Million Candles—produk lilin lokal yang berkualitas tinggi. Temukan kisah, produk unggulan, dan alasan kenapa Million Candles jadi supplier lilin aromaterapi terpercaya. Kunjungi www.souvenirlilin.id sekarang!"
 tags: "million candles, produk lilin lokal, supplier lilin aromaterapi"
 ---

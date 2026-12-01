@@ -1,7 +1,6 @@
 ---
 title: "Warna Lilin dan Psikologi Ruangan: Pilihan Warna yang Tepat untuk Meningkatkan Mood"
 date: "2025-05-15"
-image: "https://images.unsplash.com/photo-1611171711914-8fae6dca5c57"
 desc: "Pelajari bagaimana warna lilin bisa memengaruhi psikologi dan suasana hati di rumah Anda. Temukan warna lilin terbaik untuk setiap ruangan agar energi rumah semakin positif dan nyaman."
 tags: "warna lilin, psikologi warna, lilin estetik"
 toc: true

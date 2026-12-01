@@ -1,0 +1,68 @@
+---
+import { langTag, localizedPath, useTranslations, type Locale } from "../../i18n";
+import { getPosts } from "../../lib/blog";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+
+// Sama dengan pages/index.tsx lama: 9 artikel terbaru, fallback ke `en`.
+let postsLocale: Locale = locale;
+let posts = (await getPosts(locale)).slice(0, 9);
+if (posts.length === 0) {
+  postsLocale = "en";
+  posts = (await getPosts("en")).slice(0, 9);
+}
+const dateFmt = new Intl.DateTimeFormat(langTag(postsLocale), {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "UTC",
+});
+const fmt = (d: string) => {
+  const date = new Date(d);
+  return Number.isNaN(date.getTime()) ? d : dateFmt.format(date);
+};
+---
+
+<div class="py-24 sm:py-32">
+  <div class="mx-auto max-w-screen-lg px-6 lg:px-8">
+    <div class="mx-auto max-w-2xl lg:mx-0">
+      <h2 class="text-3xl font-bold tracking-tight sm:text-4xl">{t("blog_section.title")}</h2>
+      <p class="mt-2 text-lg leading-8 text-gray-600">{t("blog_section.description")}</p>
+    </div>
+    <ul class="mx-auto mt-10 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-12 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+      {
+        posts.map((post) => (
+          <li class="flex flex-col items-start">
+            {post.image && (
+              <a href={localizedPath(`/posts/${post.slug}`, postsLocale)} tabindex="-1" aria-hidden="true" class="w-full">
+                <img
+                  src={post.image}
+                  alt=""
+                  width="600"
+                  height="338"
+                  loading="lazy"
+                  decoding="async"
+                  class="aspect-video w-full rounded-2xl bg-gray-100 object-cover"
+                />
+              </a>
+            )}
+            <time datetime={post.date} class="mt-4 text-xs text-gray-500">{fmt(post.date)}</time>
+            <h3 class="mt-2 text-lg font-semibold leading-6 text-gray-900">
+              <a href={localizedPath(`/posts/${post.slug}`, postsLocale)} class="hover:text-gray-600">{post.title}</a>
+            </h3>
+            <p class="mt-3 line-clamp-3 text-sm leading-6 text-gray-600">{post.desc}</p>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-10">
+      <a href={localizedPath("/posts", locale)} class="text-sm font-semibold text-blue-600 hover:text-blue-500">
+        {t("blog_section.title")} →
+      </a>
+    </p>
+  </div>
+</div>

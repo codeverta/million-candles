@@ -10,7 +10,7 @@ date: "2024-08-28"
 
 ## Pengenalan tentang Stearin
 
-![Lilin Pilar Ibadah](https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FsdpU54JeOjnvFCGmjcvKNBz7aXVsJKyBjxH8U9Yn.png?alt=media)
+![Lilin Pilar Ibadah](/images/blog/lilin-pilar-ibadah.webp)
 
 ### Apa Itu Stearin?
 

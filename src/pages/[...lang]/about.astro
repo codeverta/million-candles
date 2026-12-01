@@ -1,0 +1,100 @@
+---
+// Tentang Kami. Port dari pages/about.tsx. Judul besar (H1) datang dari
+// markdown `about_us.content`, seperti situs lama.
+import { remark } from "remark";
+import html from "remark-html";
+import gfm from "remark-gfm";
+import Site from "../../layouts/Site.astro";
+import { allLocalePaths, localizedPath, useTranslations, type Locale } from "../../i18n";
+import { tOr } from "../../lib/tOr";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+const t = useTranslations(locale);
+const content = String(await remark().use(html).use(gfm).process(t("about_us.content")));
+
+// Key di bawah ini tidak ada di JSON locale: situs lama memakai teks default
+// (Inggris) di semua bahasa, jadi itu yang dipertahankan.
+const stats = [
+  { number: "500+", label: tOr(locale, "about_us.stats.customers", "Happy Customers"), icon: "✨" },
+  { number: "34", label: tOr(locale, "about_us.stats.provinces", "Provinces Reached"), icon: "🏝️" },
+  { number: "100%", label: tOr(locale, "about_us.stats.handcrafted", "Handcrafted"), icon: "🕯️" },
+];
+const mapDescription = tOr(
+  locale,
+  "about_us.map_description",
+  "From Sumatra to Papua, our candles have brought warmth, light, and comfort to homes and businesses across the archipelago. Each location on the map represents a story, a moment, and a loyal customer who trusts the glow of our craftsmanship."
+);
+---
+
+<Site
+  locale={locale}
+  path="/about"
+  title={t("about.title")}
+  description={t("about.description")}
+  keywords={t("about.keywords")}
+>
+  <div class="w-full animate-fade-up bg-gradient-to-b from-amber-50 to-white text-gray-700">
+    <div class="mx-auto max-w-6xl px-4 pb-16 pt-20 sm:px-6 lg:px-8">
+      <div class="overflow-hidden rounded-2xl bg-white shadow-lg">
+        <article
+          class="prose prose-lg max-w-none p-8 md:prose-xl md:p-12 prose-headings:text-amber-800 prose-p:text-gray-700 prose-a:text-amber-600 prose-strong:text-amber-700"
+          set:html={content}
+        />
+      </div>
+    </div>
+  </div>
+
+  <div class="w-full bg-gray-50 py-20">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div class="mb-12 text-center">
+        <h2 class="mb-4 text-3xl font-bold text-amber-800 md:text-4xl">
+          {tOr(locale, "about_us.map_title", "Our Candles Trusted Across Indonesia")}
+        </h2>
+        <div class="mx-auto mb-6 h-1 w-24 rounded bg-amber-500"></div>
+        <p class="mx-auto max-w-3xl text-lg text-gray-700 md:text-xl">{mapDescription}</p>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl bg-white p-4 shadow-lg md:p-6">
+        <img
+          src="/assets/id.svg"
+          alt={tOr(locale, "about_us.map_title", "Our Candles Trusted Across Indonesia")}
+          width="1000"
+          height="368"
+          loading="lazy"
+          decoding="async"
+          class="mx-auto h-auto w-full"
+        />
+      </div>
+
+      <div class="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">
+        {
+          stats.map((stat) => (
+            <div class="rounded-xl bg-white p-6 text-center shadow-md">
+              <div class="mb-3 text-3xl" aria-hidden="true">{stat.icon}</div>
+              <div class="mb-2 text-4xl font-bold text-amber-600">{stat.number}</div>
+              <div class="text-gray-600">{stat.label}</div>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="w-full bg-amber-100 py-16">
+    <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+      <h2 class="mb-6 text-3xl font-bold text-amber-800">
+        {tOr(locale, "about_us.cta_title", "Experience the Warmth of Indonesian Craftsmanship")}
+      </h2>
+      <p class="mx-auto mb-8 max-w-2xl text-lg text-gray-700">
+        {tOr(locale, "about_us.cta_description", "Our candles are more than just products; they're a piece of Indonesia's rich cultural heritage.")}
+      </p>
+      <a
+        href={localizedPath("/products", locale)}
+        class="inline-block rounded-lg bg-amber-600 px-8 py-4 font-medium text-white shadow-md transition duration-300 hover:scale-105 hover:bg-amber-700"
+      >
+        {tOr(locale, "about_us.cta_button", "Shop Our Collection")}
+      </a>
+    </div>
+  </div>
+</Site>

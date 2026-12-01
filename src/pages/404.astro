@@ -1,0 +1,29 @@
+---
+// 404 tunggal (Cloudflare Pages menyajikan /404.html untuk semua path). Port
+// dari pages/404.tsx; daftar produk di bawahnya diganti tautan ke halaman utama.
+import Site from "../layouts/Site.astro";
+import { useTranslations } from "../i18n";
+import { DEFAULT_DESCRIPTION } from "../site";
+
+const locale = "id";
+const t = useTranslations(locale);
+const link =
+  "inline-flex rounded-lg px-5 py-2.5 text-center text-sm font-medium focus:outline-none focus:ring-4 focus:ring-blue-300 my-2";
+---
+
+<Site locale={locale} path="/404" title="404 | UD Million Candles" description={DEFAULT_DESCRIPTION} availableLocales={["id"]} noindex>
+  <section class="bg-white">
+    <div class="mx-auto max-w-screen-xl px-4 py-8 lg:px-6 lg:py-16">
+      <div class="mx-auto max-w-screen-sm text-center">
+        <h1 class="mb-4 text-7xl font-extrabold tracking-tight text-blue-600 lg:text-9xl">404</h1>
+        <p class="mb-4 text-3xl font-bold tracking-tight text-gray-900 md:text-4xl">{t("blog.not_found.title")}</p>
+        <p class="mb-4 text-lg font-light text-gray-400">{t("blog.not_found.description")}</p>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <a href="/" class:list={[link, "bg-blue-600 text-white hover:bg-blue-800"]}>{t("menu.home")}</a>
+          <a href="/products" class:list={[link, "border border-blue-600 text-blue-600 hover:bg-blue-50"]}>{t("menu.products")}</a>
+          <a href="/posts" class:list={[link, "border border-blue-600 text-blue-600 hover:bg-blue-50"]}>{t("menu.blog")}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Site>

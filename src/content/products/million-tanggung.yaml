@@ -1,0 +1,35 @@
+# Million Tanggung
+# URL: /products/million-tanggung (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 2
+code: MT
+price: 11000
+stock: 100
+images:
+  - ../../assets/products/million-tanggung/01.webp
+  - ../../assets/products/million-tanggung/02.webp
+  - ../../assets/products/million-tanggung/03.webp
+  - ../../assets/products/million-tanggung/04.webp
+i18n:
+  id:
+    name: Million Tanggung
+    description: |-
+      Lilin Putih Mati Lampu Stearin 
+
+      - Isi 8 batang dalam setiap kemasan
+      - Terbuat dari stearin berkualitas
+      - Ramah lingkungan dan bebas polusi
+      - Tahan lama, menyala hingga 45 menit per batang
+      - Harga terjangkau
+      - Cocok digunakan ketika mati lampu/mati listrik
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Ukuran:
+      - Tinggi: 15 cm
+      - Diameter: 1 cm
+
+      Lilin putih ini adalah pilihan sempurna untuk berbagai keperluan, baik itu dekorasi, acara khusus, atau penggunaan sehari-hari. Dibuat dari stearin berkualitas yang ramah lingkungan dan bebas polusi, lilin ini tidak hanya tahan lama namun juga aman untuk digunakan. Setiap kemasan berisi 10 batang lilin dengan tinggi 15 cm dan diameter 1 cm, yang dapat menyala hingga 45 menit per batang. Dengan harga yang terjangkau, lilin ini adalah pilihan hemat dan berkualitas untuk Anda. Segera tambahkan ke keranjang belanja Anda dan nikmati manfaatnya!

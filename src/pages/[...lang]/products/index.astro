@@ -1,0 +1,102 @@
+---
+// Daftar produk, statis. Port dari pages/products/index.tsx (dulu tabel yang
+// mengambil data dari API di browser). Head identik dengan situs lama.
+import { Picture } from "astro:assets";
+import Site from "../../../layouts/Site.astro";
+import { absoluteUrl, allLocalePaths, localizedPath, useTranslations, type Locale } from "../../../i18n";
+import { formatPrice, getProducts, productText } from "../../../lib/products";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+const t = useTranslations(locale);
+const products = await getProducts();
+
+const items = products.map((product) => ({ product, ...productText(product, locale) }));
+
+const itemList = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  itemListElement: items.map(({ product, name }, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name,
+    url: absoluteUrl(`/products/${product.slug}`, locale),
+  })),
+};
+// H1 sengaja ditambahkan: situs lama tidak punya H1 di HTML (konten dimuat
+// lewat JS). Ini perbaikan SEO, jadi cek paritas H1 halaman ini akan beda.
+---
+
+<Site
+  locale={locale}
+  path="/products"
+  title="Produk Lilin Aromaterapi Premium | UD Million Candles - Produsen Lilin Aromaterapi Souvenir"
+  description="Temukan koleksi lilin aromaterapi premium handmade kami dengan berbagai pilihan wangi dan bentuk. Ideal untuk souvenir pernikahan, acara khusus, atau hadiah personal. Kualitas terbaik dengan harga terjangkau."
+  ogTitle="Produk Lilin Aromaterapi Premium | UD Million Candles"
+  ogDescription="Lilin aromaterapi handmade berkualitas tinggi dengan berbagai pilihan wangi dan bentuk. Sempurna untuk souvenir atau hadiah spesial."
+  keywords="lilin aromaterapi, scented candles, souvenir pernikahan, wedding favors, handmade candles, lilin wangi, hadiah personal"
+  jsonLd={[itemList]}
+>
+  <div class="flex flex-col items-center bg-white px-4 py-8">
+    <div class="mb-12 animate-fade-up text-center">
+      <h1 class="mb-4 text-3xl font-bold text-gray-900">{t("products.title")}</h1>
+      <p class="mx-auto max-w-2xl text-lg text-gray-600">{t("products.description")}</p>
+    </div>
+
+    <ul class="grid w-full max-w-7xl grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+      {
+        items.map(({ product, name }, index) => (
+          <li
+            data-product
+            class="flex flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm"
+          >
+            <a href={localizedPath(`/products/${product.slug}`, locale)} class="group block flex-1">
+              <div class="aspect-square bg-amber-50">
+                {product.images[0] ? (
+                  <Picture
+                    src={product.images[0]}
+                    alt={name}
+                    formats={["avif", "webp"]}
+                fallbackFormat="webp"
+                    widths={[300, 450, 600]}
+                    sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"
+                    loading={index < 4 ? "eager" : "lazy"}
+                    fetchpriority={index === 0 ? "high" : undefined}
+                    class="h-full w-full object-cover"
+                  />
+                ) : (
+                  <img
+                    src="/logolilin.png"
+                    alt=""
+                    width="96"
+                    height="96"
+                    loading={index < 4 ? "eager" : "lazy"}
+                    class="mx-auto h-full w-1/3 object-contain opacity-40"
+                  />
+                )}
+              </div>
+              <div class="p-3">
+                <h3 class="line-clamp-2 text-sm font-semibold text-gray-900 group-hover:text-amber-700">{name}</h3>
+                <p class="mt-1 text-sm font-bold text-amber-700">{formatPrice(product.price)}</p>
+              </div>
+            </a>
+            <div class="px-3 pb-3">
+              <button
+                type="button"
+                data-cart-add
+                data-slug={product.slug}
+                data-code={product.code}
+                data-name={name}
+                data-price={product.price}
+                data-url={localizedPath(`/products/${product.slug}`, locale)}
+                class="w-full rounded-lg border border-amber-600 px-3 py-2 text-sm font-semibold text-amber-700 hover:bg-amber-50"
+              >
+                + Keranjang
+              </button>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Site>
