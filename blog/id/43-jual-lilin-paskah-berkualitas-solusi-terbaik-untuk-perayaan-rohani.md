@@ -1,9 +1,9 @@
 ---
 title: "Jual Lilin Paskah Berkualitas: Solusi Terbaik untuk Perayaan Rohani"
 date: "2025-04-16"
-desc: "Jual lilin Paskah berkualitas untuk perayaan yang penuh makna. Temukan berbagai jenis lilin Paskah dengan desain eksklusif hanya di www.souvenirlilin.id.
-
-Perayaan Paskah merupakan salah satu momen terpenting dalam kalender umat Kristiani. Di antara berbagai elemen liturgi yang digunakan, lilin menjadi simbol penting yang tidak pernah absen. Tak hanya menjadi pelengkap ibadah, lilin juga membawa makna spiritual yang dalam. Artikel ini akan membahas tuntas segala hal tentang **jual lilin Paskah**, dari jenis-jenisnya hingga tempat terbaik untuk membelinya."
+desc:
+  "Jual lilin Paskah berkualitas untuk perayaan yang penuh makna. Temukan berbagai jenis lilin Paskah dengan desain eksklusif hanya di www.souvenirlilin.id.
+  Perayaan Paskah merupakan salah satu momen terpenting dalam kalender umat Kristiani. Di antara berbagai elemen liturgi yang digunakan, lilin menjadi simbol penting yang tidak pernah absen. Tak hanya menjadi pelengkap ibadah, lilin juga membawa makna spiritual yang dalam. Artikel ini akan membahas tuntas segala hal tentang **jual lilin Paskah**, dari jenis-jenisnya hingga tempat terbaik untuk membelinya."
 tags: "lilin aromaterapi terdekat, jual lilin semarang, toko lilin terdekat"
 ---
 
