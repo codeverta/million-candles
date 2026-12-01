@@ -28,9 +28,8 @@ const LOCALES = [
   "zh",
 ];
 
-/** Path ber-percent-encode seperti yang dikirim browser (spasi -> %20, dst). */
-const enc = (path) =>
-  encodeURI(path).replace(/\?/g, "%3F").replace(/\+/g, "%2B");
+/** Percent-encoding baku (sama dengan bentuk Workers; `, & : +` ikut di-encode). */
+const enc = (path) => path.split("/").map(encodeURIComponent).join("/");
 
 /** Halaman yang dibuang, berlaku juga untuk versi /<lang>/. */
 const REMOVED_PAGES = [

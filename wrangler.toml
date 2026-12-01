@@ -1,4 +1,0 @@
-# Cloudflare Pages: situs statis dari `pnpm build` (folder dist/).
-name = "souvenirlilin"
-pages_build_output_dir = "dist"
-compatibility_date = "2026-11-27"

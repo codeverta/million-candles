@@ -1,67 +1,61 @@
-# Cutover ke Cloudflare Pages (Fase 5)
+# Cutover ke Cloudflare Workers (Fase 5)
 
 DNS `souvenirlilin.id` sudah di Cloudflare (proxied, saat ini menunjuk ke
 Vercel). Cutover tidak perlu pindah nameserver: domain cukup dipasang ke
-project Pages, dan Cloudflare mengganti record DNS-nya sendiri.
+Worker `souvenirlilin`, dan Cloudflare mengganti record DNS-nya sendiri.
 
 Semua langkah di dashboard Cloudflare dikerjakan pemilik akun.
 
-## 0. Kenapa Pages, bukan Workers
+## 0. Kenapa Workers (dan kenapa ada worker.js)
 
-Cloudflare menyarankan Workers untuk proyek baru, dan dashboard menyebut Pages
-"legacy". Pages belum dihentikan dan project yang ada tetap berjalan. Untuk
-situs ini dipilih Pages karena diuji 1 Des 2026 dengan 1.397 URL lama:
+Cloudflare mengarahkan proyek baru ke Workers (Static Assets) dan menyebut
+Pages "legacy", jadi situs ini memakai Workers. Konfigurasinya di
+`wrangler.jsonc`; `_redirects` dan `_headers` dibaca sama seperti di Pages.
 
-| Runtime lokal                          | Hasil             |
-| -------------------------------------- | ----------------- |
-| `wrangler pages dev dist`              | 1.397 OK, 0 gagal |
-| `wrangler dev` (Workers Static Assets) | 139 gagal         |
+Uji 1 Des 2026 dengan 1.397 URL lama (`wrangler dev`): tanpa `worker.js`, 139
+gagal. Workers mencocokkan path persis seperti nama file, sedangkan URL
+artikel yang sudah terindeks ada yang memakai bentuk Unicode non-NFC (ar, bn,
+kr, ru, vi; 59 URL → 404) dan karakter `, & : +` tanpa encoding (80 URL →
+307 sementara). `worker.js` (±20 baris, hanya untuk `/posts/*`,
+`/<lang>/posts/*`, `/Million-Candles/*`) menormalkan permintaan itu dan
+menyajikan halaman yang sama dengan 200 di URL aslinya, jadi tidak ada URL
+terindeks yang berubah. Nama file artikel di `dist/` dinormalkan ke NFC oleh
+`scripts/postbuild.mjs`. Dengan keduanya: 1.397 OK, 0 gagal.
 
-Penyebab di Workers: 59 URL artikel dengan nama file Unicode non-NFC
-(ar, bn, kr, ru, vi) menjadi 404, dan 80 URL ber-karakter `, & : (` yang tidak
-di-encode (sebagian besar dari GSC) dialihkan dulu lewat 307 sementara.
-Karena URL itu sudah terindeks, jangan pindah ke Workers sebelum diuji ulang di
-deployment nyata. Pindah belakangan hanya soal mengganti `wrangler.toml` jadi
-konfigurasi `assets`.
+Halaman selain artikel dan foto lama dilayani langsung oleh aset, tanpa
+menjalankan Worker (tidak ada biaya Worker, tidak ada batas request Worker).
 
-## 1. Buat project Pages (Git integration)
+## 1. Buat project Workers (Git integration)
 
-Di dashboard: Workers & Pages → Create application → klik link kecil
-"Continue to Pages" (bukan "Continue with GitHub" di alur Workers).
+Workers & Pages → Create application → Continue with GitHub →
+`codeverta/million-candles`.
 
-Pakai Git integration, bukan upload manual. Project upload manual tidak bisa
-diubah ke Git integration belakangan, padahal alur "edit kode, push, situs
-ter-update" butuh Git integration.
+| Isian                                | Nilai                                                                     |
+| ------------------------------------ | ------------------------------------------------------------------------- |
+| Project/Worker name                  | `souvenirlilin` (harus sama dengan `name` di `wrangler.jsonc`)            |
+| Production branch                    | `main`                                                                    |
+| Build command                        | `pnpm build`                                                              |
+| Deploy command                       | `npx wrangler deploy` (bawaan)                                            |
+| Non-production branch deploy command | `npx wrangler versions upload` (bawaan, aktifkan "Enable Preview builds") |
+| Variable                             | `NODE_VERSION` = `22`                                                     |
 
-Workers & Pages → Create → Pages → Connect to Git → `codeverta/million-candles`.
+Preview branch lain (termasuk `feat/astro`) mendapat URL
+`https://<versi>-souvenirlilin.<subdomain-akun>.workers.dev`, dan semua
+`*.workers.dev` mengirim `X-Robots-Tag: noindex` (lihat `public/_headers`).
 
-| Isian                  | Nilai                                    |
-| ---------------------- | ---------------------------------------- |
-| Project name           | `souvenirlilin`                          |
-| Production branch      | `main`                                   |
-| Framework preset       | Astro                                    |
-| Build command          | `pnpm build`                             |
-| Build output directory | `dist`                                   |
-| Environment variable   | `NODE_VERSION` = `22` (`.nvmrc` juga 22) |
-
-Preview deployment otomatis dibuat untuk branch lain, termasuk `feat/astro`,
-di `https://feat-astro.souvenirlilin.pages.dev`. Semua `*.pages.dev`
-mengirim `X-Robots-Tag: noindex` (lihat `public/_headers`), jadi tidak
-bersaing dengan domain asli.
-
-Selama `main` masih berisi Next.js, build production akan gagal. Itu tidak
-apa-apa karena domain belum dipasang.
+Selama `main` masih berisi Next.js, build production gagal. Itu tidak apa-apa
+karena domain belum dipasang.
 
 ## 2. Uji preview
 
 ```bash
-node scripts/check-url-parity.mjs --base https://feat-astro.souvenirlilin.pages.dev \
+node scripts/check-url-parity.mjs --base https://<url-preview> \
   --gsc <Pages.csv dari GSC> --urls <daftar URL sitemap lama>
 ```
 
 Harus 0 gagal. Lalu cek manual: beranda di HP, satu artikel, satu produk,
 keranjang → WhatsApp, pencarian `/posts?search=lilin`, satu halaman `/ar`
-(RTL), dan `/sitemap.xml`.
+(RTL), dan `/sitemap.xml`. Cek juga satu artikel bn/vi dengan URL dari GSC.
 
 ## 3. Aturan Cloudflare (sebelum domain dipindah)
 
@@ -92,19 +86,19 @@ Record DNS `www` tetap ada dan proxied (awan oranye) supaya aturan ini jalan.
 
 ## 4. Pindahkan domain
 
-1. Merge `feat/astro` ke `main`, lalu tunggu deploy production Pages hijau.
-2. Pages → `souvenirlilin` → Custom domains → Set up a custom domain →
-   `souvenirlilin.id`. Cloudflare mengganti record DNS apex dari Vercel ke
-   Pages. Perubahannya terasa dalam hitungan menit.
-3. Jangan tambahkan `www` sebagai custom domain Pages; www diurus Redirect
-   Rule di atas.
+1. Merge `feat/astro` ke `main`, lalu tunggu deploy production hijau.
+2. **Catat dulu record DNS apex lama** (A/CNAME ke Vercel) untuk rollback.
+3. Worker `souvenirlilin` → Settings → Domains & Routes → Add → Custom
+   domain → `souvenirlilin.id`. Kalau Cloudflare menolak karena sudah ada
+   record apex, hapus record itu (setelah dicatat) lalu ulangi. Jangan
+   tambahkan `www` sebagai custom domain; www diurus Redirect Rule di atas.
 4. Cek:
    ```bash
-   curl -sI https://souvenirlilin.id/ | grep -iE "^HTTP|server|x-vercel"   # tanpa x-vercel
-   curl -sI https://www.souvenirlilin.id/about | grep -iE "^HTTP|location"  # 301 ke apex
+   curl -sI https://souvenirlilin.id/ | grep -iE "^HTTP|x-vercel"            # tanpa x-vercel
+   curl -sI https://www.souvenirlilin.id/about | grep -iE "^HTTP|location"   # 301 ke apex
    curl -sI "https://souvenirlilin.id/posts?search=lilin" | grep -i x-robots
    ```
-   Lalu jalankan `check-url-parity.mjs --base https://souvenirlilin.id`.
+   Lalu `check-url-parity.mjs --base https://souvenirlilin.id`.
 5. Biarkan project Vercel tetap hidup selama 2 minggu (jalur rollback).
 
 ## 5. Search Console
@@ -124,8 +118,7 @@ sama minggu sebelumnya, laporan Pages → Not found (404), dan Crawl stats.
 Pemicunya: klik turun lebih dari 20% secara konsisten dibandingkan minggu
 yang sama sebelum cutover, atau ada error besar.
 
-1. Pages → Custom domains → hapus `souvenirlilin.id`.
-2. DNS → kembalikan record apex ke Vercel (catat nilai lamanya sebelum
-   langkah 4.2: Vercel memakai `A 76.76.21.21` atau CNAME
-   `cname.vercel-dns.com`).
+1. Worker → Domains & Routes → hapus custom domain `souvenirlilin.id`.
+2. DNS → kembalikan record apex ke Vercel (nilai yang dicatat di langkah 4.2;
+   Vercel biasanya `A 76.76.21.21` atau CNAME `cname.vercel-dns.com`).
 3. Redirect Rule www boleh tetap; middleware Vercel melakukan hal yang sama.

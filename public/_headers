@@ -1,10 +1,10 @@
 # Header Cloudflare Pages (https://developers.cloudflare.com/pages/configuration/headers/)
 
-# Salinan preview di *.pages.dev tidak boleh diindeks (canonical tetap ke souvenirlilin.id).
-https://:project.pages.dev/*
+# Salinan preview di *.workers.dev tidak boleh diindeks (canonical tetap ke souvenirlilin.id).
+https://:worker.:account.workers.dev/*
   X-Robots-Tag: noindex
 
-https://:version.:project.pages.dev/*
+https://:version-:worker.:account.workers.dev/*
   X-Robots-Tag: noindex
 
 /*

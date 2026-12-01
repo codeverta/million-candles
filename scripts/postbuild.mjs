@@ -1,16 +1,15 @@
 #!/usr/bin/env node
 // Dijalankan setelah `astro build`:
-// 1. Nama file HTML dikembalikan ke bentuk Unicode yang sama dengan URL-nya.
-//    Astro menulis nama file dalam bentuk NFC, sedangkan beberapa artikel (bn)
-//    memakai nama file non-NFC; URL yang sudah diindeks Google memakai bentuk
-//    asli itu, dan Cloudflare mencocokkan path byte demi byte.
+// 1. Nama file HTML dinormalkan ke Unicode NFC. Beberapa artikel (bn, ar, kr,
+//    ru, vi) bernama file non-NFC dan URL terindeksnya juga; Cloudflare
+//    mencocokkan path persis, jadi worker.js menormalkan permintaan ke NFC.
 // 2. Membuat dist/sitemap.xml dan dist/image-sitemap.xml dari HTML hasil build.
 //
 // Sitemap dibaca dari tag yang benar-benar ada di tiap halaman, jadi selalu
 // cocok dengan halaman: hanya halaman yang `index` dan canonical-nya menunjuk
 // dirinya sendiri yang masuk, lengkap dengan hreflang yang sama dengan <head>.
 import { readdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
-import { dirname, join, relative, sep } from "node:path";
+import { basename, dirname, join, relative, sep } from "node:path";
 
 const DIST = "dist";
 const SITE = "https://souvenirlilin.id";
@@ -89,13 +88,15 @@ for (const file of htmlFiles(DIST)) {
     canonicalPath !== path &&
     canonicalPath.normalize("NFC") === path.normalize("NFC")
   ) {
-    const target = join(
-      dirname(file),
-      `${canonicalPath.split("/").pop()}.html`
-    );
-    renameSync(file, target);
-    renamed++;
+    // URL terindeks memakai bentuk Unicode non-NFC; canonical, sitemap, dan
+    // hreflang tetap memakai bentuk itu, jadi path dianggap sama.
     path = canonicalPath;
+  }
+  // Nama file selalu NFC; worker.js menyajikannya di URL bentuk apa pun.
+  const nfcFile = join(dirname(file), basename(file).normalize("NFC"));
+  if (nfcFile !== file) {
+    renameSync(file, nfcFile);
+    renamed++;
   }
   if (!canonical || canonicalPath !== path) {
     skipped.canonical++;
@@ -192,7 +193,7 @@ writeFileSync(join(DIST, "image-sitemap.xml"), imageSitemap);
 
 const imageCount = imagePages.reduce((n, p) => n + p.images.length, 0);
 console.log(
-  `${renamed} file dikembalikan ke bentuk Unicode URL-nya. ` +
+  `${renamed} file dinormalkan ke NFC. ` +
     `sitemap.xml: ${pages.length} URL (dilewati: ${skipped.noindex} noindex, ${skipped.canonical} canonical lain). ` +
     `image-sitemap.xml: ${imageCount} foto di ${imagePages.length} halaman.`
 );

@@ -33,7 +33,7 @@ repo, jadi update cukup lewat commit. **Syarat utama: SEO tidak boleh turun.**
 | Q2  | Order lewat WhatsApp + keranjang di browser (localStorage) yang menyusun satu pesan WA                   |
 | Q3  | Tetap 16 bahasa, struktur URL sama (`id` tanpa prefix, lainnya `/<lang>`)                                |
 | Q4  | URL publik identik. Halaman yang dibuang diberi redirect 301                                             |
-| Q5  | Hosting di Cloudflare Pages                                                                              |
+| Q5  | Hosting di Cloudflare Workers (Static Assets)                                                            |
 | Q6  | Dibangun di repo ini, branch `feat/astro`. Sebelum kode lama dihapus dibuat tag `legacy-nextjs-laravel`  |
 | Q7  | Harga IDR di semua bahasa + catatan "konfirmasi harga & stok via WhatsApp"                               |
 | Q8  | Buang Sentry, Firebase, Disqus. Keep GA4. AdSense hanya di artikel blog                                  |
@@ -52,7 +52,7 @@ repo, jadi update cukup lewat commit. **Syarat utama: SEO tidak boleh turun.**
 | R7  | Hreflang + x-default, structured data jujur, `llms.txt`, RSS, dan sitemap dibuat dari data               |
 | R8  | Halaman tag statis + pencarian Pagefind                                                                  |
 | R9  | `/invoice` tetap React, dijalankan sebagai island lewat `@astrojs/react`                                 |
-| R10 | Preview di Cloudflare Pages + cek paritas URL sebelum cutover                                            |
+| R10 | Preview di Cloudflare Workers (Static Assets) + cek paritas URL sebelum cutover                          |
 | F1  | Canonical `souvenirlilin.id` (tanpa www). 301 dari www/http lewat Redirect Rule Cloudflare               |
 | F2  | `/posts?search=` diberi noindex lewat Transform Rule Cloudflare. Canonical `/posts`                      |
 | F3  | Isi 584 artikel dibekukan: judul, deskripsi, isi, slug, tanggal tidak berubah                            |
@@ -187,15 +187,15 @@ Selesai kalau: `check-url-parity` lulus untuk semua 757 URL GSC + sitemap lama
 (200, atau 301 ke tujuan yang benar). Lighthouse SEO 100 dan Performance ≥ 90
 di mobile untuk beranda, 1 artikel, dan 1 produk.
 Status (1 Des 2026): selesai. 1.397 URL lama (757 GSC + sitemap lama +
-semua sumber `_redirects`) lulus di `wrangler pages dev`. Lighthouse mobile:
+semua sumber `_redirects`) lulus di `wrangler dev`. Lighthouse mobile:
 SEO 100/100/100, Performance 93/95/100. Cara cek ulang:
-`pnpm build`, `pnpm exec wrangler pages dev dist --port 8788`, lalu
+`pnpm build`, `pnpm exec wrangler dev --port 8788`, lalu
 `node scripts/check-url-parity.mjs --gsc <Pages.csv> --urls <daftar.txt>`.
 `_redirects` dibuat ulang dengan `node scripts/generate-redirects.mjs`.
 
-**Fase 5 — cutover.** Deploy ke Cloudflare Pages (preview), uji manual.
+**Fase 5 — cutover.** Deploy ke Cloudflare Workers (Static Assets) (preview), uji manual.
 Pasang Redirect Rule www/http dan Transform Rule `?search=` noindex. Pindahkan
-domain dari Vercel ke Cloudflare Pages. Submit sitemap di GSC, lalu inspeksi
+domain dari Vercel ke Cloudflare Workers (Static Assets). Submit sitemap di GSC, lalu inspeksi
 URL 10 artikel teratas. Pantau setiap hari selama 2 minggu.
 Rollback: kalau klik turun lebih dari 20% secara konsisten dibanding minggu
 yang sama sebelum cutover, domain dikembalikan ke Vercel.
@@ -210,7 +210,7 @@ dibuat lebih dulu). Matikan project Vercel.
 - Merge PR #123.
 - **Revoke token GitHub yang tersimpan di remote server** (bocor di
   percakapan). Ini mendesak dan tidak bergantung pada migrasi.
-- Fase 5: akses Cloudflare untuk membuat project Pages dan rule, atau
+- Fase 5: akses Cloudflare untuk membuat Worker dan rule, atau
   jalankan langkahnya sendiri dengan panduan.
 - Fase 6: setujui dump DB dan mematikan Laravel.
 
