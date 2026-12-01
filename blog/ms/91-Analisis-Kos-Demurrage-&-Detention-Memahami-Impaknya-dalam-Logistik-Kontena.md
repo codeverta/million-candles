@@ -1,6 +1,7 @@
 ---
 title: "Analisis Kos Demurrage & Detention: Memahami Impaknya dalam Logistik Kontena"
 date: "2025-10-19"
+image: "/Million-Candles/Lilin KL20 Pink/3.webp"
 desc: "Ketahui analisis mendalam kos Demurrage & Detention dalam logistik kontena. Optimalkan rantaian bekalan anda & elakkan caj berlebihan! Souvenirlilin.id"
 tags: "Demurrage, Detention, Logistik Kontena, Rantaian Bekalan, Kos Logistik"
 ---

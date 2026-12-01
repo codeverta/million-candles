@@ -1,6 +1,7 @@
 ---
 title: "Candle Jobs Surabaya: Find Your Perfect Opportunity in the Candle Industry"
 date: "2025-09-02"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Explore candle job opportunities in Surabaya! Discover various roles, from candle makers to sales positions. Start your career in the charming candle industry today."
 tags: "candle jobs Surabaya, Surabaya jobs, candle making, manufacturing jobs, retail jobs"
 ---

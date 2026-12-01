@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Langkah-Langkah Eksport Produk ke Amazon untuk Peniaga Malaysia"
 date: "2025-10-10"
+image: "/Million-Candles/Lilin Gelas Putih/2.webp"
 desc: "Eksport produk anda ke Amazon! Pelajari langkah demi langkah, dari pendaftaran hingga penghantaran, dan kembangkan bisnes anda ke peringkat global. Jom mulakan!"
 tags: "Eksport Amazon, Peniaga Malaysia, E-dagang Global, Jualan Online, Amazon FBA"
 ---

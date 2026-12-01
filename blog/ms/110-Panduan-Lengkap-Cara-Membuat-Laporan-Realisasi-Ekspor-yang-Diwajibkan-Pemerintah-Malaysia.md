@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Membuat Laporan Realisasi Ekspor yang Diwajibkan Pemerintah Malaysia"
 date: "2025-10-23"
+image: "/Million-Candles/BCM/IMG_9653.webp"
 desc: "Pelajari cara membuat laporan realisasi ekspor yang tepat & mematuhi peraturan kerajaan Malaysia. Panduan langkah demi langkah, contoh & tips! Tingkatkan kepatuhan & elakkan denda!"
 tags: "Laporan Realisasi Ekspor, Ekspor Malaysia, Peraturan Ekspor, Borang Ekspor, Souvenirlilin.id"
 ---

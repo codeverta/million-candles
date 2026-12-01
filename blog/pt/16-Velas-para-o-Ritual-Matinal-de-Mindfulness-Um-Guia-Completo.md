@@ -1,6 +1,7 @@
 ---
 title: "Velas para o Ritual Matinal de Mindfulness: Um Guia Completo"
 date: "2025-11-22"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 desc: "Descubra como velas podem transformar seu ritual matinal de mindfulness. Aprenda a escolher, usar e integrar velas para uma manhã mais calma e focada. Visite souvenirlilin.id!"
 tags: "velas, mindfulness, ritual matinal, bem-estar, meditação"
 ---

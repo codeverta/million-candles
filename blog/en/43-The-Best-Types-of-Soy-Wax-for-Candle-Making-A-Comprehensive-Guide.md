@@ -1,6 +1,7 @@
 ---
 title: "The Best Types of Soy Wax for Candle Making: A Comprehensive Guide"
 date: "2025-08-24"
+image: "/Million-Candles/Lilin TL Putih/2.webp"
 desc: "Discover the best types of soy wax for candle making! Explore different blends, melting points, and scent throws to create perfect, eco-friendly candles."
 tags: "soy wax, candle making, best soy wax, natural wax, candle supplies"
 ---

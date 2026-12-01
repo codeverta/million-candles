@@ -1,6 +1,7 @@
 ---
 title: "Toko Lilin Jogja Terdekat: Jual Lilin Hias Jogja Murah & Berkualitas"
 date: "2025-03-1"
+image: "/Million-Candles/Lilin KL20 Pink/3.webp"
 desc: "Cari toko lilin Jogja terdekat yang jual lilin hias Jogja dengan harga murah? Temukan rekomendasi toko lilin terbaik di Yogyakarta untuk dekorasi, kebutuhan acara, atau hadiah unik!"
 tags: "Lilin Aromaterapi, Meningkatkan Kualitas Tidur, Aroma Lavender, Chamomile, Vanilla, Kesehatan Fisik dan Mental"
 ---

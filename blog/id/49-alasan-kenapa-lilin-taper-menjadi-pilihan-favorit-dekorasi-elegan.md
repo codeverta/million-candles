@@ -1,6 +1,7 @@
 ---
 title: "Lilin taper memberikan sentuhan estetik dan romantis untuk setiap ruangan. Temukan tempat *jual lilin taper terdekat* dan pesan di www.souvenirlilin.id sekarang juga!"
 date: "2025-04-19"
+image: "/Million-Candles/Lilin Gelas Ungu/2.webp"
 desc: "Temukan cara membuat Reed diffuser sendiri di rumah dengan bahan alami. Panduan lengkap, mudah, dan hemat untuk mengharumkan ruangan secara alami."
 tags: "lilin taper, jumat agung, jual lilin paskah, toko lilin terdekat, jual lilin taper terdekat"
 ---

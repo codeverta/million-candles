@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Mengurus Endorsmen Dokumen Eksport di Kedutaan Besar Negara Tujuan"
 date: "2025-10-24"
+image: "/Million-Candles/Lilin TL Hitam/3.webp"
 desc: "Eksport barang ke luar negara? Ketahui langkah-langkah lengkap mendapatkan endorsmen dokumen eksport di Kedutaan Besar negara tujuan. Panduan mudah & praktikal!"
 tags: "Eksport, Endorsmen Dokumen, Kedutaan Besar, Perdagangan Antarabangsa, Prosedur Eksport"
 ---

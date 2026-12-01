@@ -1,6 +1,7 @@
 ---
 title: "Velas para Fundo de Reuniões Online: Crie um Ambiente Profissional e Aconchegante"
 date: "2025-11-30"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Ilumine suas reuniões online! Descubra como velas criam um fundo profissional e relaxante. Dicas de estilo, segurança e onde encontrar as velas perfeitas."
 tags: "velas para reuniões online, fundo de reunião virtual, decoração com velas, ambiente de trabalho remoto, souvenirlilin.id"
 ---

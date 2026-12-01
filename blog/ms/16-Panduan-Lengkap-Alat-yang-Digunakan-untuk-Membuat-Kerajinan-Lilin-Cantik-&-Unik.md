@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Alat yang Digunakan untuk Membuat Kerajinan Lilin Cantik & Unik"
 date: "2025-09-14"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 desc: "Temukan senarai lengkap alat membuat kerajinan lilin! Dari periuk lebur hingga pewarna, panduan ini membantu hasilkan lilin cantik & unik. Kunjungi souvenirlilin.id!"
 tags: "Pembuatan Lilin, Kerajinan Lilin, Alat Lilin, Lilin Hiasan, DIY Lilin"
 ---

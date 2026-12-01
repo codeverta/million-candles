@@ -1,6 +1,7 @@
 ---
 title: "Aroma yang Mewujudkan Kedamaian di Rumah: Panduan Lengkap"
 date: "2025-10-26"
+image: "/Million-Candles/Lilin Gelas Putih/2.webp"
 desc: "Ciptakan suasana rumah yang menenangkan dengan aroma terapi. Temukan aroma terbaik untuk relaksasi & ketenangan. Kunjungi souvenirlilin.id untuk lilin aroma terapi!"
 tags: "Aroma Relaksasi, Aroma Terapi, Lilin Aroma Terapi, Kedamaian Rumah, Souvenir Lilin"
 ---

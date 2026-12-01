@@ -1,6 +1,7 @@
 ---
 title: "7 Tempat Jual Lilin Terdekat di Jogja yang Wajib Kamu Kunjungi"
 date: "2025-05-15"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Temukan rekomendasi tempat jual lilin terdekat di Jogja dengan pilihan lengkap, harga bersahabat, dan lokasi strategis!"
 tags: "lilin, jogja, toko lilin"
 toc: true

@@ -1,6 +1,7 @@
 ---
 title: "Cozy & Chic: Candle Decoration Ideas for Your Living Room"
 date: "2025-09-29"
+image: "/Million-Candles/Lilin MK/6.webp"
 desc: "Transform your living room with stunning candle decoration ideas! Discover creative arrangements & styling tips to create a warm, inviting ambiance.  Learn more!"
 tags: "Candle Decoration, Living Room Decor, Home Decor, Candle Styling, Interior Design"
 ---

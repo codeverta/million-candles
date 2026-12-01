@@ -1,6 +1,7 @@
 ---
 title: "Eastern Candle Symbols and Their Meaning in Christian Traditions (USA)"
 date: "2025-12-11"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /4.webp"
 desc: "A deep explanation of Eastern candle symbols, their meanings, origins, and significance in Christian traditions across the United States."
 tags: "eastern candle meaning, christian candle symbols, cultural candle traditions"
 ---

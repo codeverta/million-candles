@@ -1,6 +1,7 @@
 ---
 title: "DIY Eco-Friendly Candles: How to Make Candles from Used Cooking Oil"
 date: "2025-08-14"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/3.webp"
 desc: "Transform used cooking oil into beautiful, sustainable candles! Learn how to make candles from used oil, reducing waste and creating ambiance. Easy DIY guide!"
 tags: "Used Cooking Oil Candles, DIY Candles, Eco-Friendly Candles, Sustainable Crafts, Candle Making"
 ---

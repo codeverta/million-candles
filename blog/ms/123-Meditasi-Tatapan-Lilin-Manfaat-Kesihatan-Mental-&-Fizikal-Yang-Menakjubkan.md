@@ -1,6 +1,7 @@
 ---
 title: "Meditasi Tatapan Lilin: Manfaat Kesihatan Mental & Fizikal Yang Menakjubkan"
 date: "2025-10-27"
+image: "/Million-Candles/Lilin Gelas Ungu/2.webp"
 desc: "Temui manfaat menakjubkan meditasi tatapan lilin! Redakan stres, tingkatkan fokus, dan capai ketenangan dalaman. Panduan lengkap dan praktikal untuk anda."
 tags: "meditasi tatapan lilin, meditasi lilin, trāṭaka, manfaat meditasi, kesihatan mental"
 ---

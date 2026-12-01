@@ -1,6 +1,7 @@
 ---
 title: "Aromatherapy Candles for Deep Sleep: Scents, Benefits & Best Practices"
 date: "2025-09-27"
+image: "/Million-Candles/Lilin Gelas Putih/2.webp"
 desc: "Discover how aromatherapy candles can transform your sleep! Explore the best scents, benefits, and tips for a restful night. Visit souvenirlilin.id for premium candles."
 tags: "aromatherapy candles, sleep, insomnia, relaxation, natural sleep aids"
 ---

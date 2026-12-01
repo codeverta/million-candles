@@ -1,6 +1,7 @@
 ---
 title: "DIY Paraffin Candle Making: A Comprehensive Guide to Crafting Your Own Candles"
 date: "2025-08-15"
+image: "/Million-Candles/BCM/IMG_9652.webp"
 desc: "Learn how to make paraffin candles at home! This detailed guide covers everything from materials to techniques, perfect for beginners & candle enthusiasts."
 tags: "paraffin wax, candle making, DIY candles, candle craft, homemade candles"
 ---

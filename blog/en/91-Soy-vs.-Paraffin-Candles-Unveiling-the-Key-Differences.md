@@ -1,6 +1,7 @@
 ---
 title: "Soy vs. Paraffin Candles: Unveiling the Key Differences"
 date: "2025-09-28"
+image: "/Million-Candles/Lilin KL20 Pink/3.webp"
 desc: "Explore the soy vs. paraffin candle debate. Discover the differences in burn time, scent throw, environmental impact, cost, and overall candle experience. Find your perfect light!"
 tags: "Soy Candles, Paraffin Candles, Candle Comparison, Candle Types, Eco-Friendly Candles"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Idea Perniagaan Kecil Modal Rendah: Panduan Lengkap 2025"
 date: "2025-11-01"
+image: "/Million-Candles/Lilin TL Hitam/2.webp"
 desc: "Ingin memulakan perniagaan sendiri? Dapatkan idea perniagaan kecil dengan modal rendah yang menguntungkan! Panduan lengkap untuk usahawan baru."
 tags: "Perniagaan Modal Rendah, Idea Perniagaan Kecil, Usahawan Baru, Perniagaan Online, Bisnes Dari Rumah"
 ---

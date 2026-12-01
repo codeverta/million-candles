@@ -1,6 +1,7 @@
 ---
 title: "Velas de Hortelã-Pimenta para Energia Extra: O Guia Completo"
 date: "2025-11-19"
+image: "/Million-Candles/Lilin-Gelas-Biru/3.webp"
 desc: "Descubra o poder revigorante das velas de hortelã-pimenta! Aumente sua energia, melhore o foco e crie um ambiente estimulante. Acesse souvenirlilin.id!"
 tags: "velas de hortelã-pimenta, energia, aromaterapia, foco, bem-estar"
 ---

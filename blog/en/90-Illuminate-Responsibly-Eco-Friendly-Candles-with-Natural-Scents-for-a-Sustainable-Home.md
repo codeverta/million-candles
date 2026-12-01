@@ -1,6 +1,7 @@
 ---
 title: "Illuminate Responsibly: Eco-Friendly Candles with Natural Scents for a Sustainable Home"
 date: "2025-09-28"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Discover eco-friendly candles with natural scents! Create a sustainable ambiance with beeswax, soy wax, & essential oils.  Shop now at souvenirlilin.id!"
 tags: "eco-friendly candles, natural scents, sustainable living, aromatherapy, beeswax candles"
 ---

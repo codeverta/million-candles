@@ -1,6 +1,7 @@
 ---
 title: "Strategi Jitu Negosiasi Harga Ekspor Kopi Robusta ke Eropa dengan Incoterms FOB"
 date: "2025-09-29"
+image: "/Million-Candles/Lilin KL20 Pink/3.webp"
 desc: "Pelajari strategi negosiasi harga ekspor kopi robusta ke pasar Eropa dengan Incoterms FOB. Tingkatkan keuntungan ekspor kopi Anda sekarang!"
 tags: "Ekspor Kopi Robusta, Negosiasi Harga, Incoterms FOB, Pasar Eropa, Strategi Ekspor"
 ---

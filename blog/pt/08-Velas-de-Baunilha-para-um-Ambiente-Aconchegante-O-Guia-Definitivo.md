@@ -1,6 +1,7 @@
 ---
 title: "Velas de Baunilha para um Ambiente Aconchegante: O Guia Definitivo"
 date: "2025-11-20"
+image: "/Million-Candles/Lilin TL Putih/9.webp"
 desc: "Descubra como as velas de baunilha transformam sua casa em um refúgio acolhedor. Aroma suave, luz cálida e bem-estar. Crie um lar mágico com velas de baunilha!"
 tags: "velas de baunilha, ambiente aconchegante, aromaterapia, decoração de interiores, bem-estar em casa"
 ---

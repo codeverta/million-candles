@@ -1,6 +1,7 @@
 ---
 title: "Tempat Jual Lilin di Depok dan Sekitarnya yang Lengkap, Murah, dan Berkualitas"
 date: "2025-12-12"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /IMG_20240803_110444-Photoroom.webp"
 desc: "Panduan lengkap menemukan tempat jual lilin di Depok dan sekitarnya. Cocok untuk dekorasi, ibadah, aromaterapi, hingga souvenir. Lengkap dan terpercaya."
 tags: "jual lilin depok, lilin aromaterapi depok, toko lilin depok, lilin dekorasi depok, supplier lilin depok"
 ---

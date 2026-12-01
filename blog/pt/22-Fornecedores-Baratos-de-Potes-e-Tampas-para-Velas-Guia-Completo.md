@@ -1,6 +1,7 @@
 ---
 title: "Fornecedores Baratos de Potes e Tampas para Velas: Guia Completo"
 date: "2025-11-23"
+image: "/Million-Candles/Lilin-Gelas-Biru/3.webp"
 desc: "Encontre fornecedores de potes e tampas para velas a preços acessíveis! Guia com dicas, opções e como economizar na produção das suas velas artesanais."
 tags: "potes para velas baratos, tampas para potes, fornecedores de velas, materiais para velas, velas artesanais"
 ---

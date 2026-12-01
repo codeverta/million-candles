@@ -1,6 +1,7 @@
 ---
 title: "Soap Candle Making: A Unique & Easy DIY Project"
 date: "2025-08-15"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 desc: "Learn how to make soap candles! This easy DIY guide shows you how to create unique and fragrant candles using simple soap and wick materials. Perfect for gifts or decor!"
 tags: "soap candles, DIY candles, candle making, soap crafts, homemade candles"
 ---

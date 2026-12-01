@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Langkah-Langkah Membuat Commercial Invoice yang Diiktiraf Kastam Indonesia"
 date: "2025-10-02"
+image: "/Million-Candles/TL Putih Tumpul/4.webp"
 desc: "Ketahui langkah demi langkah mencipta *commercial invoice* yang sah dan diiktiraf Kastam Indonesia. Elakkan kelewatan & denda! Panduan lengkap & mudah difahami di sini."
 tags: "Commercial Invoice, Kastam Indonesia, Dokumen Eksport, Import, Prosedur Kastam"
 ---

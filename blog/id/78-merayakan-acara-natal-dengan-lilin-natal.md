@@ -1,6 +1,7 @@
 ---
 title: "Merayakan Terang Natal: Daftar Acara Lilin Natal Terdekat di Surakarta dan Yogyakarta"
 date: "2025-05-15"
+image: "/Million-Candles/Lilin TL Merah/4.webp"
 desc: "Temukan kehangatan dan makna Natal melalui acara lilin Natal yang penuh cahaya di Surakarta dan Yogyakarta. Dapatkan informasi terkini dan rekomendasi souvenir terbaik hanya di souvenirlilin.id."
 tags: "acara natal, lilin natal, yogyakarta, surakarta, souvenirlilin"
 ---

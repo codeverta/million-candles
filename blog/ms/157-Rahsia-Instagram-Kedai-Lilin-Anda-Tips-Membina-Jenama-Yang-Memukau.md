@@ -1,6 +1,7 @@
 ---
 title: "Rahsia Instagram Kedai Lilin Anda: Tips Membina Jenama Yang Memukau"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin TL Putih/8.webp"
 desc: "Panduan lengkap! Tingkatkan jualan kedai lilin anda di Instagram. Tips fotografi, kandungan menarik, hashtag berkesan, dan bina komuniti pelanggan setia!"
 tags: "Instagram Kedai Lilin, Pemasaran Lilin, Tips Instagram, Content Marketing Lilin, Bisnes Lilin Online"
 ---

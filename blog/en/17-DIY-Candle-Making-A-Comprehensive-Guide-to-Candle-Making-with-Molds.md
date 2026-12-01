@@ -1,6 +1,7 @@
 ---
 title: "DIY Candle Making: A Comprehensive Guide to Candle Making with Molds"
 date: "2025-08-15"
+image: "/Million-Candles/Lilin Gelas Ungu/2.webp"
 desc: "Master candle making with molds! Learn step-by-step techniques, wax types, scents, & troubleshooting tips for creating beautiful, unique candles at home. Visit souvenirlilin.id for supplies!"
 tags: "candle making, DIY candles, candle molds, homemade candles, candle crafts"
 ---

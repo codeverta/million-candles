@@ -1,6 +1,7 @@
 ---
 title: "Company Profile Eksportir: Tarik Perhatian Pembeli Asing Dengan Berkesan!"
 date: "2024-01-01"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/2.webp"
 desc: "Company Profile eksportir yang memukau pembeli asing? Ketahui rahsia mencipta profil syarikat yang menonjol & meningkatkan peluang eksport anda. Panduan lengkap!"
 tags: "Company Profile Eksportir, Pembeli Asing, Pemasaran Eksport, Perniagaan Antarabangsa, Souvenirlilin.id"
 ---

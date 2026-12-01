@@ -1,6 +1,7 @@
 ---
 title: "Embalagens Ecológicas para Velas: Impulsione seu Negócio Sustentável"
 date: "2025-11-23"
+image: "/Million-Candles/Lilin-Gelas-Biru/2.webp"
 desc: "Descubra as melhores opções de embalagens ecológicas para seu negócio de velas! Reduza o impacto ambiental e atraia clientes conscientes. #embalagemecologica #velasartesanais"
 tags: "embalagem ecológica, velas artesanais, sustentabilidade, eco-friendly, negócio de velas"
 ---

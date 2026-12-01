@@ -1,6 +1,7 @@
 ---
 title: "Velas para Apartamentos Estúdio Pequenos: Iluminação e Aconchego Otimizados"
 date: "2025-12-02"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Descubra as melhores velas para apartamentos estúdio! Ilumine, perfume e crie um ambiente acolhedor mesmo em espaços reduzidos. Dicas, tipos e onde comprar."
 tags: "velas, apartamentos estúdio, decoração, aroma, ambiente, souvenirlilin.id"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Incoterms 2020: DDP vs DAP - Panduan Lengkap Pengiriman Antarabangsa"
 date: "2025-10-01"
+image: "/Million-Candles/Lilin MK/8.webp"
 desc: "Ketahui perbezaan Incoterms 2020 DDP & DAP untuk pengiriman antarabangsa! Panduan lengkap tentang tanggungjawab, kos, dan risiko. Elakkan masalah pengimportan!"
 tags: "Incoterms 2020, DDP, DAP, Pengiriman Antarabangsa, Terma Perdagangan"
 ---

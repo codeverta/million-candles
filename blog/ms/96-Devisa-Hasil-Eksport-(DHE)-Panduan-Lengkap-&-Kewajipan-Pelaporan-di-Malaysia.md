@@ -1,6 +1,7 @@
 ---
 title: "Devisa Hasil Eksport (DHE): Panduan Lengkap & Kewajipan Pelaporan di Malaysia"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin MK/6.webp"
 desc: "Ketahui selok-belok Devisa Hasil Eksport (DHE) di Malaysia. Dari definisi, regulasi, hingga kewajipan pelaporan. Tingkatkan pemahaman anda sekarang!"
 tags: "Devisa Hasil Eksport, DHE, Eksport, Kewajipan Pelaporan, Regulasi Eksport"
 ---

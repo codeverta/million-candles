@@ -1,6 +1,7 @@
 ---
 title: "Perniagaan Lilin Masih Untung? Potensi & Cara Memaksimumkan Keuntungan"
 date: "2024-11-02"
+image: "/Million-Candles/Lilin TL Putih/1.webp"
 desc: "Perniagaan lilin masih relevan? Ketahui potensi keuntungan, cabaran, dan strategi untuk berjaya dalam industri lilin yang kompetitif. Analisis lengkap di sini!"
 tags: "perniagaan lilin, keuntungan lilin, pasaran lilin, jualan lilin, idea perniagaan"
 ---

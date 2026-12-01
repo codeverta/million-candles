@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Tips Menghadapi Pemeriksaan Fizikal Barangan Import oleh Kastam"
 date: "2025-10-09"
+image: "/Million-Candles/Lilin Memories Putih  /2.webp"
 desc: "Import barang? Jangan panik! Ketahui tips menghadapi pemeriksaan fizikal oleh Kastam Malaysia. Lancarkan urusan import anda dengan panduan lengkap ini."
 tags: "Import Malaysia, Kastam Malaysia, Pemeriksaan Fizikal, Barangan Import, Prosedur Kastam"
 ---

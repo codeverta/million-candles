@@ -1,6 +1,7 @@
 ---
 title: "17 Rekomendasi Toko Lilin di Jakarta Terbaik untuk Segala Kebutuhan"
 date: "2025-04-16"
+image: "/Million-Candles/Lilin TL Kuning/1.webp"
 desc: "Temukan toko lilin di Jakarta terbaik untuk lilin aromaterapi, dekorasi, ulang tahun, hingga spiritual. Lengkap dengan tips dan harga terbaru!"
 tags: "lilin aromaterapi terdekat, jual lilin semarang, toko lilin terdekat"
 ---

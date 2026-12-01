@@ -1,6 +1,7 @@
 ---
 title: "Unveiling the Profound Symbolism: The Meaning of Candles on Vesak Day"
 date: "2025-09-03"
+image: "/Million-Candles/BCS Pink/3.webp"
 desc: "Explore the rich symbolism of candles during Vesak, the most sacred day in Buddhism. Discover their deeper meaning, rituals, & significance. Illuminate your understanding!"
 tags: "Vesak, Buddha, Candles, Buddhism, Symbolism"
 ---

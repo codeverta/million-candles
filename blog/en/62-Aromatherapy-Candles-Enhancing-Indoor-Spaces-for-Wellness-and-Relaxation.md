@@ -1,6 +1,7 @@
 ---
 title: "Aromatherapy Candles: Enhancing Indoor Spaces for Wellness and Relaxation"
 date: "2025-08-30"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Discover why aromatherapy candles are widely recommended for indoor use. Explore their benefits, best practices, and how they transform your space into a haven."
 tags: "Aromatherapy Candles, Indoor Ambiance, Relaxation, Wellness, Home Fragrance"
 ---

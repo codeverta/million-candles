@@ -1,6 +1,7 @@
 ---
 title: "Aroma Lilin Terbaik untuk Belajar: Tenangkan Fikiran, Tingkatkan Fokus"
 date: "2025-10-30"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Cari aroma lilin terbaik untuk belajar? Tingkatkan fokus & cipta suasana tenang dengan panduan lengkap ini. Dapatkan aroma ideal di souvenirlilin.id!"
 tags: "Aroma Lilin Belajar, Lilin Aromaterapi Fokus, Aroma Tenang Belajar, Lilin Relaksasi, Souvenirlilin.id"
 ---

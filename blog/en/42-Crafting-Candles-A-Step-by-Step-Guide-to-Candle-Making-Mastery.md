@@ -1,6 +1,7 @@
 ---
 title: "Crafting Candles: A Step-by-Step Guide to Candle Making Mastery"
 date: "2025-08-24"
+image: "/Million-Candles/Lilin TL Kuning/1.webp"
 desc: "Unlock the art of candle making! Explore a detailed guide on crafting stunning candles, from selecting materials to mastering advanced techniques. Light up your creativity!"
 tags: "Candle Making, DIY Candles, Craft Projects, Candle Crafting, Handmade Gifts"
 ---

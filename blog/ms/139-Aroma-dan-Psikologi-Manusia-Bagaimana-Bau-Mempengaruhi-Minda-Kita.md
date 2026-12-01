@@ -1,6 +1,7 @@
 ---
 title: "Aroma dan Psikologi Manusia: Bagaimana Bau Mempengaruhi Minda Kita"
 date: "2025-10-31"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Terokai pengaruh mendalam aroma terhadap psikologi manusia. Ketahui bagaimana bau mempengaruhi emosi, ingatan, tingkah laku, dan kesejahteraan kita. Souvenirlilin.id."
 tags: "Psikologi Aroma, Deria Bau, Kesan Bau, Emosi dan Bau, Neurologi Aroma"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Soy Wax Price Per KG: A Comprehensive Guide to Market Rates"
 date: "2025-08-22"
+image: "/Million-Candles/Lilin KL20 Pink/1.webp"
 desc: "Uncover the current soy wax price per kg!  Explore factors influencing cost, market trends, & where to find the best deals.  A must-read for candle makers!"
 tags: "soy wax price, soy wax kg price, candle making supplies, natural wax, wax prices"
 ---

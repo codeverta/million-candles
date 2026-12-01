@@ -1,6 +1,7 @@
 ---
 title: "Idea Hadiah Lilin Kahwin: Sentuhan Romantik untuk Tetamu Anda"
 date: "2025-11-05"
+image: "/Million-Candles/Lilin Memories Putih  /IMG_20240803_111023-Photoroom.webp"
 desc: "Cari idea hadiah lilin kahwin yang unik & romantik? Terokai pelbagai pilihan lilin wangi, lilin hiasan, & set hadiah eksklusif untuk tetamu anda. Jadikan majlis anda dikenang!"
 tags: "hadiah kahwin, idea lilin, cenderahati kahwin, lilin wangi, souvenirlilin.id"
 ---

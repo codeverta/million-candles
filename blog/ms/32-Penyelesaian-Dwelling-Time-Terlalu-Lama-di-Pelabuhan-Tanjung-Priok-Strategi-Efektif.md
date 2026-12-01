@@ -1,6 +1,7 @@
 ---
 title: "Penyelesaian Dwelling Time Terlalu Lama di Pelabuhan Tanjung Priok: Strategi Efektif"
 date: "2025-10-04"
+image: "/Million-Candles/Lilin MT/IMG_9642.webp"
 desc: "Dwelling time lama di Tanjung Priok? Ketahui punca & penyelesaian! Artikel ini membongkar strategi efektif mempercepat proses, tingkatkan efisiensi logistik & kurangkan kos."
 tags: "Dwelling Time, Tanjung Priok, Logistik, Rantai Bekalan, Kastam"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "10 Thoughtful Mother Day Gift Ideas: Why a Candle Is the Perfect Gift"
 date: "2021-04-29"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Celebrate Mom with these 10 thoughtful Mother Day gift ideas, featuring candles as the perfect gift to show love. Shop unique candles now at souvenirlilin.id."
 tags: "pabrik lilin, lilin aromaterapi, blog, souvenir, hiasan, romantis"
 toc: true

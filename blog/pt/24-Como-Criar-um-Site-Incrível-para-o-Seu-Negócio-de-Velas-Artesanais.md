@@ -1,6 +1,7 @@
 ---
 title: "Como Criar um Site Incrível para o Seu Negócio de Velas Artesanais"
 date: "2025-11-24"
+image: "/Million-Candles/Lilin Gelas Putih/1.webp"
 desc: "Aprenda a criar um site de velas artesanais que encanta seus clientes e impulsiona suas vendas online. Guia completo para construir sua presença digital!"
 tags: "Velas Artesanais, Criação de Sites, E-commerce, Marketing Digital, Pequenos Negócios"
 ---

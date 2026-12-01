@@ -1,6 +1,7 @@
 ---
 title: "Buy Miniature Chinese Candles Online: Best Prices & Unique Designs"
 date: "2025-08-27"
+image: "/Million-Candles/Lilin Memories Putih  /1.webp"
 desc: "Discover exquisite miniature Chinese candles for sale! Perfect for gifts, rituals, or decor. Find the best deals & unique designs. Visit souvenirlilin.id!"
 tags: "miniature Chinese candles, small Chinese candles, Chinese candle sale, Chinese candle decor, souvenirlilin.id"
 ---

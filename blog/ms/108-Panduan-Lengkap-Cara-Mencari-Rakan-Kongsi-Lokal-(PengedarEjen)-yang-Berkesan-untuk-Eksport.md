@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Mencari Rakan Kongsi Lokal (Pengedar/Ejen) yang Berkesan untuk Eksport"
 date: "2024-10-27"
+image: "/Million-Candles/BCM/1.webp"
 desc: "Eksport berjaya perlukan rakan kongsi lokal! Temui tips cari pengedar/ejen efektif di negara sasaran anda. Kembangkan bisnes global anda sekarang! #eksport #pengedar #ejen"
 tags: "Eksport, Pengedar Lokal, Ejen Lokal, Pengembangan Bisnes, Pasaran Global"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Lilin Beeswax vs Lilin Parafin: Mana yang Lebih Baik untuk Kesehatan dan Lingkungan?"
 date: "2023-03-24"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Artikel ini membahas perbandingan antara lilin beeswax dan lilin parafin dari sudut pandang kesehatan dan lingkungan. Selain itu, di akhir artikel, kami juga mempromosikan toko kami yang menawarkan berbagai produk lilin beeswax berkualitas tinggi yang aman dan ramah lingkungan. Dengan membeli produk dari toko kami, Anda tidak hanya mendukung usaha kecil lokal, tetapi juga membantu menjaga lingkungan yang lebih sehat dan lestari."
 tags: "Lilin beeswax, Lilin parafin, Lingkungan, Kesehatan, Produk lilin berkualitas, Toko lilin"
 ---

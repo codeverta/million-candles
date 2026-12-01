@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Pembayaran Antarabangsa T/T (Telegraphic Transfer) Selamat & Pantas"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin MK/1.webp"
 desc: "Ketahui cara melakukan pembayaran antarabangsa T/T (Telegraphic Transfer) dengan selamat dan pantas. Elakkan penipuan, kurangkan kos, dan pastikan transaksi berjaya!"
 tags: "Telegraphic Transfer, T/T, Pembayaran Antarabangsa, Kiriman Wang, Keselamatan Transaksi"
 ---

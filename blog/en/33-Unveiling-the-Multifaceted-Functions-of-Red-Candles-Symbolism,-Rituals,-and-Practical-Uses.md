@@ -1,6 +1,7 @@
 ---
 title: "Unveiling the Multifaceted Functions of Red Candles: Symbolism, Rituals, and Practical Uses"
 date: "2025-08-21"
+image: "/Million-Candles/BCM/1.webp"
 desc: "Explore the rich symbolism & uses of red candles. From romance & passion to courage & vitality, discover how these vibrant flames ignite intentions. "
 tags: "red candles, candle magic, candle symbolism, energy, intention"
 ---

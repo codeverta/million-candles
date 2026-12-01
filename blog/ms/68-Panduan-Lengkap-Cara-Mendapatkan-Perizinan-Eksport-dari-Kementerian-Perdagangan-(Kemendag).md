@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Mendapatkan Perizinan Eksport dari Kementerian Perdagangan (Kemendag)"
 date: "2025-10-13"
+image: "/Million-Candles/Lilin TL Hitam/2.webp"
 desc: "Eksport produk anda dari Malaysia?  Dapatkan panduan langkah demi langkah cara memohon perizinan eksport dari Kemendag. Urus eksport dengan mudah!"
 tags: "Perizinan Eksport, Kemendag, Eksport Malaysia, Prosedur Eksport, Dagang Antarabangsa"
 ---

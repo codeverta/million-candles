@@ -1,6 +1,7 @@
 ---
 title: "Aromaterapi: Bagaimana Wangian Mempengaruhi Emosi Anda?"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Gelas Ungu/2.webp"
 desc: "Terokai kuasa aromaterapi! Ketahui bagaimana bauan tertentu boleh mengubah emosi, mengurangkan stres, dan meningkatkan kesejahteraan anda. Panduan lengkap!"
 tags: "aromaterapi, emosi, mood, wangian, minyak pati"
 ---

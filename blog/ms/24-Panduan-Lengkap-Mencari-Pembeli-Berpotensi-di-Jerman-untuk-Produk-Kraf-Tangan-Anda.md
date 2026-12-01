@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Mencari Pembeli Berpotensi di Jerman untuk Produk Kraf Tangan Anda"
 date: "2025-10-02"
+image: "/Million-Candles/Lilin Gelas Putih/1.webp"
 desc: "Terokai strategi terbukti untuk mencari pembeli kraf tangan di Jerman. Tingkatkan jualan anda dengan panduan lengkap tentang pasaran, platform, dan teknik pemasaran."
 tags: "Eksport Kraf Tangan, Pasaran Jerman, Pembeli Jerman, Pemasaran Kraf Tangan, Jualan Antarabangsa"
 ---

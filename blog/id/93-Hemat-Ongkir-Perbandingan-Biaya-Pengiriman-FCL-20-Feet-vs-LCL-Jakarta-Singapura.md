@@ -1,6 +1,7 @@
 ---
 title: "Hemat Ongkir: Perbandingan Biaya Pengiriman FCL 20 Feet vs LCL Jakarta-Singapura"
 date: "2025-09-30"
+image: "/Million-Candles/Lilin MK/3.webp"
 desc: "Bingung pilih FCL 20 feet atau LCL untuk kirim barang dari Jakarta ke Singapura? Temukan perbandingan biaya, kelebihan, dan kekurangan keduanya di sini! Solusi ekspor hemat."
 tags: "FCL, LCL, Pengiriman Jakarta Singapura, Biaya Ekspor, Logistik"
 ---

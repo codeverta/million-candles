@@ -1,6 +1,7 @@
 ---
 title: "Analisis Risiko & Keuntungan: Transaksi Ekspor Guna Mata Wang Tempatan (Bukan USD)"
 date: "2025-10-24"
+image: "/Million-Candles/BCM/putih.webp"
 desc: "Kaji risiko & untung guna mata wang tempatan (bukan USD) dlm eksport. Kurangkan kebergantungan USD, tingkat daya saing, & teliti implikasi kadar tukaran."
 tags: "Eksport, Mata Wang Tempatan, Risiko Mata Wang, Daya Saing, Perdagangan Antarabangsa"
 ---

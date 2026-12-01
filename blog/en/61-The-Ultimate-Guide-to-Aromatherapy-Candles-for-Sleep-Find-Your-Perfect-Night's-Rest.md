@@ -1,6 +1,7 @@
 ---
 title: "The Ultimate Guide to Aromatherapy Candles for Sleep: Find Your Perfect Night's Rest"
 date: "2025-08-30"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/3.webp"
 desc: "Discover the best aromatherapy candles for sleep! Unwind with scents designed to promote relaxation and improve your sleep quality. Find your perfect candle!"
 tags: "Aromatherapy Candles, Sleep Aid, Relaxation, Essential Oils, Sleep Hygiene"
 ---

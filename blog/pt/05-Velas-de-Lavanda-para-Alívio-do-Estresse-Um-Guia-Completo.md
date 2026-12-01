@@ -1,6 +1,7 @@
 ---
 title: "Velas de Lavanda para Alívio do Estresse: Um Guia Completo"
 date: "2025-11-19"
+image: "/Million-Candles/Lilin-Gelas-Biru/2.webp"
 desc: "Descubra como as velas de lavanda podem ser suas aliadas no combate ao estresse. Aprenda sobre seus benefícios, como escolher e onde comprar as melhores!"
 tags: "velas de lavanda, alívio do estresse, aromaterapia, bem-estar, relaxamento"
 ---

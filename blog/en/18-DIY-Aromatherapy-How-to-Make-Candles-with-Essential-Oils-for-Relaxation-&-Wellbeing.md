@@ -1,6 +1,7 @@
 ---
 title: "DIY Aromatherapy: How to Make Candles with Essential Oils for Relaxation & Wellbeing"
 date: "2025-08-16"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Learn how to make candles with essential oils! This guide covers wax types, wicks, essential oil blends, and step-by-step instructions for crafting custom aromatherapy candles."
 tags: "DIY Candles, Essential Oil Candles, Aromatherapy, Candle Making, Home Fragrance"
 ---

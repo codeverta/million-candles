@@ -1,6 +1,7 @@
 ---
 title: "Significado Espiritual das Cores das Velas: Guia Completo"
 date: "2025-11-20"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Descubra o poder oculto das cores das velas! Explore o significado espiritual de cada tonalidade e aprenda a usá-las para manifestar seus desejos e intenções. Um guia completo para iluminar sua jornada espiritual."
 tags: "Significado das cores das velas, Cores das velas, Espiritualidade, Intenção, Simbolismo"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Langkah Pendaftaran AEO & Manfaatnya untuk Perniagaan Anda"
 date: "2025-10-16"
+image: "/Million-Candles/Lilin-Gelas-Biru/3.webp"
 desc: "Ringkasan lengkap pendaftaran AEO (Authorized Economic Operator): syarat, langkah, & manfaat bagi eksportir/importir. Tingkatkan kecekapan & kepercayaan perniagaan!"
 tags: "AEO, Authorized Economic Operator, Kastam Malaysia, Export Import, Rantaian Bekalan"
 ---

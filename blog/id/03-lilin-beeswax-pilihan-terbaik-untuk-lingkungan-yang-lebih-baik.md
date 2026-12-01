@@ -1,6 +1,7 @@
 ---
 title: "Lilin Beeswax: Pilihan Terbaik untuk Lingkungan yang Lebih Baik"
 date: "2021-04-22"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Lilin beeswax adalah pilihan terbaik untuk lingkungan yang lebih baik. Dibuat dari bahan baku yang ramah lingkungan, lilin beeswax tidak mengeluarkan racun ketika dibakar dan memberikan cahaya yang lebih terang. Selain itu, lilin beeswax juga memiliki aroma yang alami dan tahan lebih lama dibandingkan dengan lilin parafin. Pilihlah lilin beeswax untuk mendukung lingkungan hidup yang lebih baik."
 tags: "Lilin Beeswax, Lilin Ramah Lingkungan, Lilin Aromaterapi, Lilin Berkualitas, Lingkungan Hidup"
 ---

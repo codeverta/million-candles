@@ -1,6 +1,7 @@
 ---
 title: "50+ Idea Dekorasi Lilin Halloween Kreatif & Menyeramkan"
 date: "2025-11-06"
+image: "/Million-Candles/Lilin Kristal Putih Sedang/IMG_20240806_075131-Photoroom.webp"
 desc: "Jadikan Halloween anda lebih menyeramkan! Temui 50+ idea dekorasi lilin Halloween yang kreatif, unik, dan pastinya memukau. Panduan lengkap langkah demi langkah!"
 tags: "dekorasi Halloween, lilin Halloween, idea Halloween, hiasan rumah Halloween, souvenirlilin.id"
 ---

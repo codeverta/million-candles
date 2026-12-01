@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Peraturan Import Kenderaan Bermotor (Kereta/Motosikal) Secara Persendirian di Malaysia"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Import kereta/motosikal sendiri ke Malaysia? Fahami peraturan import kenderaan bermotor persendirian, duti, permit & prosedur terkini. Elak masalah & penalti!"
 tags: "Import Kenderaan, Peraturan Import Malaysia, Import Kereta Persendirian, Import Motosikal Persendirian, AP Kenderaan"
 ---

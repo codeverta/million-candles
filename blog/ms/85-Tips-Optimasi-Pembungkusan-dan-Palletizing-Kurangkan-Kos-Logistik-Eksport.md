@@ -1,6 +1,7 @@
 ---
 title: "Tips Optimasi Pembungkusan dan Palletizing: Kurangkan Kos Logistik Eksport"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin-Gelas-Biru/2.webp"
 desc: "Kurangkan kos logistik eksport anda! Pelajari tips optimasi pembungkusan & palletizing. Tingkatkan kecekapan & jimat kos. Layari souvenirlilin.id!"
 tags: "Pembungkusan, Palletizing, Logistik Eksport, Kos Logistik, Pengoptimuman"
 ---

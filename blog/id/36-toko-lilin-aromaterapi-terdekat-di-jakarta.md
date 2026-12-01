@@ -1,6 +1,7 @@
 ---
 title: "Toko Lilin Aromaterapi Terdekat di Jakarta dengan Aroma Paling Unik"
 date: "2025-04-8"
+image: "/Million-Candles/Lilin-Gelas-Biru/1.webp"
 desc: "Jakarta sebagai ibu kota Indonesia tidak hanya menawarkan hiruk pikuk kehidupan kota, tetapi juga menjadi tempat berkembangnya gaya hidup modern yang lebih mindful dan menenangkan."
 tags: "lilin aromaterapi terdekat, jual lilin, toko lilin terdekat"
 ---

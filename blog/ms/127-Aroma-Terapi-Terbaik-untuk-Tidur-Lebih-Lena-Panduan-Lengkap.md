@@ -1,6 +1,7 @@
 ---
 title: "Aroma Terapi Terbaik untuk Tidur Lebih Lena: Panduan Lengkap"
 date: "2024-10-28"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Temui aroma terapi terbaik untuk tidur lena. Panduan lengkap tentang minyak pati, manfaatnya, dan cara menggunakannya. Tingkatkan kualiti tidur anda malam ini!"
 tags: "Aroma Terapi, Tidur Lena, Minyak Pati, Relaksasi, Insomnia"
 ---

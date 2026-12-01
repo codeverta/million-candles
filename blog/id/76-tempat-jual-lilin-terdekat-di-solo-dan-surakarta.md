@@ -1,6 +1,7 @@
 ---
 title: "9 Tempat Jual Lilin Terdekat di Solo/Surakarta dengan Pilihan Terlengkap"
 date: "2025-05-15"
+image: "/Million-Candles/Lilin TL Putih/2.webp"
 desc: "Cari tempat jual lilin terdekat di Solo/Surakarta? Temukan rekomendasi toko lilin terbaik dengan harga terjangkau dan kualitas unggulan!"
 tags: "lilin, solo, toko lilin solo"
 toc: true

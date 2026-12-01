@@ -1,6 +1,7 @@
 ---
 title: "Proses Pembuatan Lilin: Dari Bahan Mentah Hingga Produk Jadi"
 date: "2025-04-1"
+image: "/Million-Candles/Lilin MT/IMG_9642.webp"
 desc: "Lilin adalah salah satu produk yang telah digunakan selama berabad-abad sebagai sumber pencahayaan, dekorasi, dan aromaterapi. Proses pembuatannya melibatkan berbagai tahapan, mulai dari pemilihan bahan hingga finishing akhir. Artikel ini akan mengulas secara lengkap bagaimana lilin dibuat, baik secara tradisional maupun dengan teknik modern. "
 tags: "proses pembuatan liln, Toko Lilin Terdekat"
 ---

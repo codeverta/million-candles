@@ -1,6 +1,7 @@
 ---
 title: "The Ultimate Guide to Choosing the Right Candle Wick: Burn Brighter, Last Longer"
 date: "2025-08-18"
+image: "/Million-Candles/Lilin Gelas Putih/1.webp"
 desc: "Choosing the perfect candle wick is key to a beautifully burning candle. Learn how to select the right wick size, type & material for optimal results!"
 tags: "candle wicks, candle making, wick guide, candle supplies, DIY candles"
 ---

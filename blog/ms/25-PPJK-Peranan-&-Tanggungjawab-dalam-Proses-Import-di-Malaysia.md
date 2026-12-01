@@ -1,6 +1,7 @@
 ---
 title: "PPJK: Peranan & Tanggungjawab dalam Proses Import di Malaysia"
 date: "2025-10-02"
+image: "/Million-Candles/Lilin MT/1.webp"
 desc: "Ketahui peranan penting PPJK (Perusahaan Pengurusan Jasa Kepabeanan) dalam import Malaysia. Urus kastam lancar, elak masalah & jimat masa! Panduan lengkap."
 tags: "PPJK, Import, Kastam, Peraturan Import, Pengurusan Kepabeanan"
 ---

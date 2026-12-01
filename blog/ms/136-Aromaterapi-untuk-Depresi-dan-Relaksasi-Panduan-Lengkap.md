@@ -1,6 +1,7 @@
 ---
 title: "Aromaterapi untuk Depresi dan Relaksasi: Panduan Lengkap"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Gelas Putih/1.webp"
 desc: "Temui kuasa aromaterapi untuk depresi & relaksasi. Pelajari cara minyak pati boleh membantu menenangkan fikiran, mengurangkan stres, & meningkatkan kesejahteraan emosi."
 tags: "aromaterapi, depresi, relaksasi, minyak pati, kesejahteraan mental"
 ---

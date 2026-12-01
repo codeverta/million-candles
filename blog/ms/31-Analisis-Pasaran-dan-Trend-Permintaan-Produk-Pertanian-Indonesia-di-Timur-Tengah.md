@@ -1,6 +1,7 @@
 ---
 title: "Analisis Pasaran dan Trend Permintaan Produk Pertanian Indonesia di Timur Tengah"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin MT/IMG_9577.webp"
 desc: "Ketahui potensi besar produk pertanian Indonesia di Timur Tengah! Analisis pasaran terkini, trend permintaan, dan peluang eksport untuk petani dan pengusaha."
 tags: "Pertanian Indonesia, Timur Tengah, Eksport Pertanian, Trend Pasaran, Permintaan Produk"
 ---

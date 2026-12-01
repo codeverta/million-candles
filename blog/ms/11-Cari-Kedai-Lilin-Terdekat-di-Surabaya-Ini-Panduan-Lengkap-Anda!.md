@@ -1,6 +1,7 @@
 ---
 title: "Cari Kedai Lilin Terdekat di Surabaya? Ini Panduan Lengkap Anda!"
 date: "2025-09-11"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Temukan kedai lilin terdekat di Surabaya dengan mudah! Panduan lengkap lokasi, jenis lilin, harga, dan tips memilih lilin terbaik untuk kebutuhan Anda. Kunjungi souvenirlilin.id!"
 tags: "kedai lilin Surabaya, toko lilin terdekat, lilin aromaterapi, lilin hias, souvenirlilin.id"
 ---

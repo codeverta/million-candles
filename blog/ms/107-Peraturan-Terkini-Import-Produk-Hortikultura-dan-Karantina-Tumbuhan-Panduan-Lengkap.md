@@ -1,6 +1,7 @@
 ---
 title: "Peraturan Terkini Import Produk Hortikultura dan Karantina Tumbuhan: Panduan Lengkap"
 date: "2025-10-23"
+image: "/Million-Candles/Lilin MT/IMG_9642.webp"
 desc: "Ketahui peraturan import produk hortikultura terkini & karantina tumbuhan di Malaysia. Panduan komprehensif untuk pengimport, petani & peniaga. Elakkan penalti!"
 tags: "import hortikultura, karantina tumbuhan, peraturan import Malaysia, pertanian Malaysia, produk pertanian"
 ---

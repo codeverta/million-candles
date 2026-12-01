@@ -1,6 +1,7 @@
 ---
 title: "Idea Pembungkusan Lilin: Meningkatkan Jualan Perniagaan Anda"
 date: "2025-11-01"
+image: "/Million-Candles/Lilin TL Hitam/4.webp"
 desc: "Tingkatkan jualan lilin anda dengan idea pembungkusan kreatif! Ketahui cara membungkus lilin dengan menarik & berkesan. Dapatkan inspirasi di sini! #PembungkusanLilin #PerniagaanLilin"
 tags: "Pembungkusan Lilin, Idea Perniagaan, Lilin Aroma Terapi, Pemasaran Lilin, Souvenirlilin.id"
 ---

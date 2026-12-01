@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Buka Akaun Valuta Asing (Valas) untuk Eksport Malaysia"
 date: "2025-10-13"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Pelajari langkah demi langkah membuka akaun Valuta Asing (Valas) di Malaysia untuk memudahkan transaksi eksport. Tingkatkan kecekapan dan keuntungan perniagaan anda!"
 tags: "Akaun Valas, Eksport, Transaksi Asing, Perbankan, Kewangan Eksport"
 ---

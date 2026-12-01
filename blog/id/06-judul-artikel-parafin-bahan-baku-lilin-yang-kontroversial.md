@@ -1,6 +1,7 @@
 ---
 title: "Parafin: Bahan Baku Lilin yang Kontroversial"
 date: "2023-03-24"
+image: "/Million-Candles/Lilin-Gelas-Biru/3.webp"
 desc: "Parafin adalah bahan baku yang umum digunakan dalam produksi lilin. Namun, bahan ini kontroversial karena mengandung bahan kimia berbahaya dan pengaruh negatifnya pada lingkungan. Artikel ini menjelaskan mengenai bahaya parafin dan alternatif bahan baku lilin yang lebih aman dan ramah lingkungan."
 tags: "Parafin, Bahan Baku Lilin, Lilin Alami, Lilin Lebah, Lilin Kedelai, Kesehatan, Lingkungan."
 ---

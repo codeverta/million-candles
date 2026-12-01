@@ -1,6 +1,7 @@
 ---
 title: "10+ Tips Memilih Tempat Jual Lilin Paskah Terdekat Berkualitas & Terpercaya"
 date: "2025-04-8"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /3.webp"
 desc: "Temukan tempat jual lilin Paskah terdekat dengan kualitas terbaik. Dapatkan lilin Paskah eksklusif dari Million Candles di www.souvenirlilin.id. Baca tipsnya di sini!"
 tags: "lilin aromaterapi terdekat, jual lilin, toko lilin terdekat"
 ---

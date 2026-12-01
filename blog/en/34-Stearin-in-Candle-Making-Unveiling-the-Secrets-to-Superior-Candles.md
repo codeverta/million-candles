@@ -1,6 +1,7 @@
 ---
 title: "Stearin in Candle Making: Unveiling the Secrets to Superior Candles"
 date: "2025-08-21"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Discover the crucial role of stearin in candle making. Learn how it enhances hardness, burn time, scent throw, and appearance for exceptional candles. Explore now!"
 tags: "stearin, candle making, candle ingredients, candle wax, candle additives"
 ---

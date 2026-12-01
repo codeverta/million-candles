@@ -1,6 +1,7 @@
 ---
 title: "Idea Penceritaan Jenama Lilin: Tingkatkan Pemasaran Anda"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin TL Putih/5.webp"
 desc: "Kuasai pemasaran jenama lilin melalui penceritaan yang menarik! Idea kreatif, contoh praktikal & strategi berkesan untuk menarik pelanggan & meningkatkan jualan."
 tags: "Pemasaran Lilin, Penceritaan Jenama, Idea Kreatif, Strategi Pemasaran, Jenama Lilin"
 ---

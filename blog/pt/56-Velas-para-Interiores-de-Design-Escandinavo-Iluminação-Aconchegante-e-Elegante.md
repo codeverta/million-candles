@@ -1,6 +1,7 @@
 ---
 title: "Velas para Interiores de Design Escandinavo: Iluminação Aconchegante e Elegante"
 date: "2025-12-02"
+image: "/Million-Candles/Lilin MK/4.webp"
 desc: "Descubra como as velas perfeitas elevam o design escandinavo. Aconchego, minimalismo e luz natural em perfeita harmonia. Inspire-se!"
 tags: "design escandinavo, velas decorativas, iluminação interior, minimalismo, decoração nórdica"
 ---

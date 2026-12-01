@@ -1,6 +1,7 @@
 ---
 title: "Arti Lilin Merah di Kuburan dan Makam: Makna, Sejarah, serta Pandangan Islam"
 date: "2025-12-15"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Pembahasan lengkap tentang arti lilin merah di kuburan dan makam, alasan orang meninggal dikasih lilin, serta penjelasannya menurut budaya dan pandangan Islam."
 tags: "arti lilin merah di kuburan, lilin merah di makam artinya, kenapa orang meninggal dikasih lilin, kenapa orang meninggal dikasih lilin menurut islam, arti menyalakan lilin merah di kuburan"
 ---

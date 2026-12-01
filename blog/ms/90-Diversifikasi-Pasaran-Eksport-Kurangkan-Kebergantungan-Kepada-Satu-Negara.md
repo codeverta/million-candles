@@ -1,6 +1,7 @@
 ---
 title: "Diversifikasi Pasaran Eksport: Kurangkan Kebergantungan Kepada Satu Negara"
 date: "2025-10-18"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Strategi diversifikasi pasaran eksport penting! Kurangkan risiko, tingkatkan daya saing. Terokai peluang baharu global & jana pertumbuhan ekonomi mampan."
 tags: "Diversifikasi Eksport, Pasaran Global, Daya Saing, Risiko Perniagaan, Pertumbuhan Ekonomi"
 ---

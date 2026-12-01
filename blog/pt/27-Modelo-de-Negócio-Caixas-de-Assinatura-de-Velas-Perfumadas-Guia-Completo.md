@@ -1,6 +1,7 @@
 ---
 title: "Modelo de Negócio: Caixas de Assinatura de Velas Perfumadas - Guia Completo"
 date: "2025-11-24"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Descubra como lucrar com caixas de assinatura de velas! Explore o modelo de negócio, nichos, marketing e dicas para criar uma marca inesquecível. Acenda o sucesso!"
 tags: "Caixas de Assinatura, Velas Perfumadas, Modelo de Negócio, E-commerce, Empreendedorismo"
 ---

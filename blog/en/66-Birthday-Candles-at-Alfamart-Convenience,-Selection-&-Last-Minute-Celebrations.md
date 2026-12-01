@@ -1,6 +1,7 @@
 ---
 title: "Birthday Candles at Alfamart: Convenience, Selection & Last-Minute Celebrations"
 date: "2025-09-01"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Need birthday candles fast? Explore Alfamart's convenience, candle selections, & tips for last-minute birthday celebrations. Perfect for a quick party fix!"
 tags: "birthday candles, Alfamart, convenience store, party supplies, last minute birthday"
 ---

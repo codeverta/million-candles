@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap Menemukan Toko Lilin Terdekat & Lilin Aromaterapi di Jogja"
 date: "2025-04-7"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Temukan toko lilin terdekat, pabrik lilin terdekat, hingga lilin aromaterapi Jogja terbaik. Baca panduan lengkapnya sekarang dan dukung UMKM lokal!"
 tags: "digital marketing lilin, proses pembuatan lilin, pemasaran lilin"
 ---

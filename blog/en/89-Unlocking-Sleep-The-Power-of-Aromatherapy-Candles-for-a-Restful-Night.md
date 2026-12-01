@@ -1,6 +1,7 @@
 ---
 title: "Unlocking Sleep: The Power of Aromatherapy Candles for a Restful Night"
 date: "2025-09-27"
+image: "/Million-Candles/Lilin Gelas Putih/2.webp"
 desc: "Discover how aromatherapy candles can transform your sleep. Explore the best scents, benefits, and tips for using candles to create a relaxing bedtime routine."
 tags: "aromatherapy candles, sleep, relaxation, insomnia, natural sleep aids"
 ---

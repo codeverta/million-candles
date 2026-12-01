@@ -1,0 +1,54 @@
+# Lilin Kristal Warna Kuning Tinggi 30cm Diameter 5cm
+# URL: /products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386 (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# video: opsional; src di public/, poster di src/assets.
+# i18n.id wajib; bahasa lain opsional (kosong: en, lalu id).
+order: 55
+code: "24784492386"
+price: 49000
+stock: 999
+images:
+  - ../../assets/products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386/01.webp
+  - ../../assets/products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386/02.webp
+  - ../../assets/products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386/03.webp
+  - ../../assets/products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386/04.webp
+  - ../../assets/products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386/05.webp
+video:
+  src: /videos/products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386.mp4
+  poster: ../../assets/products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386/poster.webp
+  duration: 19
+i18n:
+  id:
+    name: Lilin Kristal Warna Kuning Tinggi 30cm Diameter 5cm
+    description: |-
+      Lilin Kristal Warna Kuning Tinggi 30cm Diameter 5cm
+
+      - Tinggi 30cm Diameter 5cm
+      - Dapat menyala hingga 10 jam
+      - Murah dan ekonomis
+      - Terbuat dari stearin
+       
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Lilin ini adalah pilihan sempurna untuk berbagai kebutuhan penerangan Anda. Lilin ini terbuat dari stearin berkualitas tinggi. Setiap batang lilin dapat menyala hingga 10 jam, memberikan pencahayaan yang stabil dan terang. Lilin ini sangat ekonomis dan cocok untuk digunakan sehari-hari atau acara khusus.
+
+      *label sticker/plastik dapat dilepas jika tidak diperlukan
+  en:
+    name: Yellow Crystal Candle Height 30cm Diameter 5cm
+    description: |-
+      Yellow Crystal Candle Height 30cm Diameter 5cm
+
+      - Height 30cm Diameter 5cm
+      - Can be on for up to 10 hours
+      - Cheap and economical
+      - Made from stearin
+
+      Material:
+      - High quality stearin
+
+      This candle is the perfect choice for your various lighting needs. This candle is made from high-quality stearin. Each candle can burn for up to 10 hours, providing stable, bright lighting. This candle is very economical and suitable for everyday use or special occasions.
+
+      *sticker/plastic label can be removed if not needed

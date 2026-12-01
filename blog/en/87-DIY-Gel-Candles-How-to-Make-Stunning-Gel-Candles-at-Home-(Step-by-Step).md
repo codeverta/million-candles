@@ -1,6 +1,7 @@
 ---
 title: "DIY Gel Candles: How to Make Stunning Gel Candles at Home (Step-by-Step)"
 date: "2025-09-27"
+image: "/Million-Candles/Lilin-Gelas-Biru/4.webp"
 desc: "Learn how to make gel candles at home with this easy, step-by-step guide! Create beautiful, unique candles and add a touch of magic to any space. Perfect for gifts or home décor!"
 tags: "Gel Candles, DIY Candles, Candle Making, Homemade Candles, Gel Wax"
 ---

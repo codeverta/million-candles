@@ -1,6 +1,7 @@
 ---
 title: "Unveiling Paraffin: Identifying Characteristics & Uses of This Versatile Wax"
 date: "2025-08-19"
+image: "/Million-Candles/Lilin KL20 Pink/3.webp"
 desc: "Explore paraffin wax! Learn its key characteristics, uses from candles to cosmetics, and properties that make it a valuable material. souvernirlilin.id"
 tags: "Paraffin Wax, Wax Characteristics, Paraffin Uses, Candle Making, Wax Properties"
 ---

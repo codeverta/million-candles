@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Memahami *Customs Valuation* & Elak *Undervaluation* di Malaysia"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Pelajari *Customs Valuation* di Malaysia! Elakkan *undervaluation* & potensi penalti. Panduan komprehensif import/eksport. Tingkatkan kepatuhan kastam anda."
 tags: "Customs Valuation, Undervaluation, Kastam Malaysia, Import Eksport, Penilaian Kastam"
 ---

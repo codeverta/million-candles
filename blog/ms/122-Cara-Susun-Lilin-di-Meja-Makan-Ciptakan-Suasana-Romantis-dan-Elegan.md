@@ -1,6 +1,7 @@
 ---
 title: "Cara Susun Lilin di Meja Makan: Ciptakan Suasana Romantis dan Elegan"
 date: "2025-10-26"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Panduan lengkap menyusun lilin di meja makan! Pelajari cara ciptakan suasana romantis, elegan & hangat. Tips memilih lilin, penempatan & dekorasi meja makan impian."
 tags: "Susun Lilin Meja Makan, Dekorasi Meja Makan, Suasana Romantis, Lilin Makan Malam, Souvenir Lilin"
 ---

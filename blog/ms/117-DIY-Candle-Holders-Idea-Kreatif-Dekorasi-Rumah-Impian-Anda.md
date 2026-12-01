@@ -1,6 +1,7 @@
 ---
 title: "DIY Candle Holders: Idea Kreatif Dekorasi Rumah Impian Anda"
 date: "2025-10-25"
+image: "/Million-Candles/Lilin TL Kuning/1.webp"
 desc: "Cipta suasana romantik & unik di rumah dengan DIY candle holders! Pelajari idea kreatif, bahan mudah & teknik langkah demi langkah. Hiasan rumah mesra poket & peribadi!"
 tags: "DIY Candle Holders, Dekorasi Rumah, Kraf Lilin, Hiasan DIY, Projek DIY"
 ---

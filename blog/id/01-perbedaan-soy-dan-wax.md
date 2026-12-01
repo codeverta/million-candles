@@ -1,6 +1,7 @@
 ---
 title: "Soy Candle vs. Wax Candle: Mana yang Lebih Baik untuk Lingkungan?"
 date: "2021-04-22"
+image: "/Million-Candles/Lilin Memories Putih  /2.webp"
 desc: "Artikel ini membahas perbandingan antara lilin kedelai (soy candle) dan lilin biasa (wax candle) dari sudut pandang lingkungan. Kami menjelaskan bagaimana kedua jenis lilin dibuat dan dampaknya terhadap lingkungan, serta keuntungan dan kerugian dari masing-masing jenis lilin. Dengan membaca artikel ini, Anda akan mendapatkan informasi yang berguna untuk membuat keputusan yang bijaksana dalam memilih jenis lilin yang lebih ramah lingkungan."
 tags: "lilin dibuat dengan cara, nama produk lilin aromaterapi, kerajinan lilin hias, lilin aromaterapi unik, souvenir kantor jogja, candles adalah, cara membuat lilin hias, jual soy wax terdekat, pabrik lilin, candle wax, souvenir lilin aromaterapi, souvenir lilin, stearin lilin, lilin sumbu, sumbu lilin aromaterapi, souvenir pernikahan lilin aromaterapi, jual lilin aromaterapi terdekat, lilin 138, soy candle, soy wax candle, pabrik lilin, lilin aromaterapi, blog, souvenir, hiasan, romantis"
 ---

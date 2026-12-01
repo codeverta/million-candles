@@ -1,6 +1,7 @@
 ---
 title: "Lindungi Perniagaan Anda: Peranan Asuransi Ekspor (Cargo Insurance) dan Jenis Polisi Terbaik"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin KL20 Pink/4.webp"
 desc: "Lindungi eksport anda! Ketahui peranan penting asuransi ekspor (cargo insurance) dan jenis polisi yang paling sesuai untuk keselamatan barangan anda. Dapatkan perlindungan terbaik sekarang!"
 tags: "Asuransi Ekspor, Cargo Insurance, Perlindungan Kargo, Risiko Ekspor, Polisi Asuransi"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "As Melhores Marcas de Velas para Prática de Meditação: Guia Completo"
 date: "2025-11-21"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Encontre as melhores velas para meditação! Explore marcas incríveis, fragrâncias relaxantes e dicas para aprimorar sua prática de mindfulness. Crie um oásis de paz!"
 tags: "velas para meditação, marcas de velas, meditação mindfulness, aromaterapia, relaxamento"
 ---

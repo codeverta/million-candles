@@ -1,6 +1,7 @@
 ---
 title: "Lilin Aroma Terapi: Rahsia Fokus dan Produktiviti Maksimum"
 date: "2025-10-29"
+image: "/Million-Candles/Lilin Gelas Ungu/4.webp"
 desc: "Tingkatkan fokus & produktiviti anda dengan lilin aroma terapi. Aroma yang menenangkan untuk suasana kerja yang lebih efektif. Dapatkan di souvenirlilin.id!"
 tags: "lilin aroma terapi, fokus, produktiviti, aromaterapi, souvenirlilin.id"
 ---

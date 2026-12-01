@@ -1,6 +1,7 @@
 ---
 title: "Rahsia Sukses: Cara Memulakan Perniagaan Dropshipping Antarabangsa dengan Skema Eksport"
 date: "2025-10-04"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Panduan lengkap cara memulakan perniagaan dropshipping antarabangsa dengan skema eksport. Raih keuntungan besar dengan tips, strategi & studi kasus! Jom!"
 tags: "Dropshipping Antarabangsa, Eksport, E-dagang, Perniagaan Online, Dropship"
 ---

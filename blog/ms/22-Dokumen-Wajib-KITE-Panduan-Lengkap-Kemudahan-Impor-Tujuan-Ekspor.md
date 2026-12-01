@@ -1,6 +1,7 @@
 ---
 title: "Dokumen Wajib KITE: Panduan Lengkap Kemudahan Impor Tujuan Ekspor"
 date: "2025-10-01"
+image: "/Million-Candles/Lilin-Gelas-Biru/3.webp"
 desc: "Ketahui dokumen penting untuk klaim KITE! Panduan lengkap importir eksportir. Percepat proses, hindari penalti & maksimalkan keuntungan. Klik di sini!"
 tags: "KITE, Kemudahan Impor Tujuan Ekspor, Dokumen KITE, Bea Cukai, Impor Ekspor"
 ---

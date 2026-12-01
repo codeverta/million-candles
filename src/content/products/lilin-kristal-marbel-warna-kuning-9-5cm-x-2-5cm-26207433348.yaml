@@ -1,0 +1,65 @@
+# Lilin Kristal Marbel Warna Kuning 9.5cm x 2.5cm
+# URL: /products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348 (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# video: opsional; src di public/, poster di src/assets.
+# i18n.id wajib; bahasa lain opsional (kosong: en, lalu id).
+order: 37
+code: "26207433348"
+price: 11000
+stock: 999
+images:
+  - ../../assets/products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348/01.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348/02.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348/03.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348/04.webp
+  - ../../assets/products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348/05.webp
+video:
+  src: /videos/products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348.mp4
+  poster: ../../assets/products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348/poster.webp
+  duration: 13
+i18n:
+  id:
+    name: Lilin Kristal Marbel Warna Kuning 9.5cm x 2.5cm
+    description: |-
+      Lilin Kristal Marbel Warna Kuning - 9.5cm x 2.5cm
+
+      Deskripsi:
+      Dengan tinggi 9.5cm dan diameter 2.5cm, lilin ini sempurna untuk menambah sentuhan elegan di setiap ruangan. Warna kuning yang menarik dan tekstur unik seperti kristal menjadikannya pilihan dekorasi yang menarik.
+
+      Fitur:
+      Ukuran: Tinggi 9.5cm dan diameter 2.5cm.
+      Warna: Kuning, ideal untuk menciptakan suasana yang menenangkan.
+      Bahan: Terbuat dari stearin berkualitas tinggi, memastikan pembakaran yang tahan lama.
+      Waktu Pembakaran: Dirancang untuk menyala lebih lama, memberikan penerangan berjam-jam.
+      Tekstur: Tekstur unik seperti kristal, menambah elemen dekoratif pada koleksi lilin Anda.
+      Paket: Terdiri dari dua lilin, menggandakan keindahan dan cahayanya.
+      Mengapa Anda Harus Membeli:
+      Desain Elegan: Tekstur seperti kristal menawarkan tampilan yang canggih dan mempercantik dekorasi.
+      Tahan Lama: Nikmati waktu pembakaran yang panjang, ideal untuk acara spesial atau penggunaan sehari-hari.
+      Bahan Berkualitas: Terbuat dari stearin premium, memastikan pembakaran yang bersih dan konsisten.
+      Buatan Tangan: Dibuat dengan bangga oleh UMKM Indonesia, mendukung pengrajin lokal.
+
+      *Sticker label dapat dilepas
+  en:
+    name: Yellow Marble Crystal Candle 9.5cm x 2.5cm
+    description: |-
+      Yellow Marble Crystal Candle - 9.5cm x 2.5cm
+
+      Description:
+      At 9.5cm high and 2.5cm in diameter, this candle is perfect for adding a touch of elegance to any room. The yellow color and unique crystal-like texture make it an attractive decoration choice.
+
+      Features:
+      Size: Height 9.5cm and diameter 2.5cm.
+      Color: Yellow, ideal for creating a calming atmosphere.
+      Material: Made of high quality stearin, ensuring long-lasting burning.
+      Burn Time: Designed to burn longer, providing hours of illumination.
+      Texture: Unique crystal-like texture, adds a decorative element to your candle collection.
+      Package: Consists of two candles, doubling the beauty and light.
+      Why You Should Buy:
+      Elegant Design: The crystal-like texture offers a sophisticated look and enhances the decoration.
+      Long Lasting: Enjoy long burn time, ideal for special occasions or everyday use.
+      Quality Materials: Made from premium stearin, ensuring burning.
+      Handmade: Proudly made by Indonesian MSMEs, supporting local craftsmen.
+
+      *Label stickers can be removed

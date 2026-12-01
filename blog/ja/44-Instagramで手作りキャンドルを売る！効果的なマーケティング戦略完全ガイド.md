@@ -1,6 +1,7 @@
 ---
 title: "Instagramで手作りキャンドルを売る！効果的なマーケティング戦略完全ガイド"
 date: "2025-11-16"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 desc: "手作りキャンドルをInstagramで効果的に売るためのマーケティング戦略を徹底解説。写真、ハッシュタグ、インフルエンサー活用まで、成功の秘訣が満載！"
 tags: "手作りキャンドル, Instagram, マーケティング, ハンドメイド, キャンドル販売"
 ---

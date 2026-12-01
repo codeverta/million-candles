@@ -3,6 +3,7 @@ title: "Lilin aromaterapi dan pengobatan holistik: Bagaimana lilin dapat membant
 tags: "lilin aromaterapi, pengobatan holistik, minyak esensial, terapi lilin, kesehatan dan kesejahteraan"
 desc: "Artikel ini membahas tentang manfaat lilin aromaterapi dalam pengobatan holistik, seperti membantu mengurangi stres dan kecemasan, meningkatkan kualitas tidur, meningkatkan konsentrasi, dan meningkatkan mood. Terapi lilin ini biasanya dilakukan dengan menyalakan lilin yang telah dicampurkan dengan minyak esensial alami. Aroma dari minyak esensial tersebut membantu menenangkan dan merilekskan tubuh dan pikiran. Jika Anda mencari cara yang alami dan menyenangkan untuk meningkatkan kesehatan dan kesejahteraan Anda, cobalah terapi lilin aromaterapi dan rasakan manfaatnya bagi tubuh dan pikiran Anda."
 date: "2023-3-26"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 ---
 
 Lilin aromaterapi telah menjadi salah satu alat yang populer dalam pengobatan holistik untuk membantu memperkuat tubuh dan pikiran. Terapi lilin ini biasanya dilakukan dengan menyalakan lilin yang telah dicampurkan dengan minyak esensial alami. Aroma dari minyak esensial tersebut membantu menenangkan dan merilekskan tubuh dan pikiran. Dalam artikel ini, kami akan membahas tentang bagaimana lilin aromaterapi dapat membantu memperkuat tubuh dan pikiran dalam pengobatan holistik.

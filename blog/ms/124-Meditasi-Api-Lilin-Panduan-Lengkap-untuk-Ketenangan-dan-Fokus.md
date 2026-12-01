@@ -1,6 +1,7 @@
 ---
 title: "Meditasi Api Lilin: Panduan Lengkap untuk Ketenangan dan Fokus"
 date: "2025-10-27"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Temukan ketenangan batin melalui meditasi api lilin. Panduan langkah demi langkah, manfaat, teknik, dan tips untuk relaksasi mendalam. Souvenirlilin.id"
 tags: "meditasi lilin, meditasi api, relaksasi, fokus, ketenangan"
 ---

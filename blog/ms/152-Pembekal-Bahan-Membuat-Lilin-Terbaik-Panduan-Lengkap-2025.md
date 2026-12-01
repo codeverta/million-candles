@@ -1,6 +1,7 @@
 ---
 title: "Pembekal Bahan Membuat Lilin Terbaik: Panduan Lengkap 2025"
 date: "2025-11-03"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 desc: "Cari pembekal bahan membuat lilin terbaik? Temukan senarai lengkap bahan berkualiti, tips pemilihan & di mana mendapatkannya. Jadikan lilin anda sempurna!"
 tags: "bahan membuat lilin, pembekal lilin, lilin DIY, wax lilin, pewangi lilin"
 ---

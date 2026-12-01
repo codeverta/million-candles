@@ -1,6 +1,7 @@
 ---
 title: "Why Choose Handmade Candles: Unveiling the Artisanal Charm & Benefits"
 date: "2025-09-28"
+image: "/Million-Candles/Lilin MK/2.webp"
 desc: "Discover the unique allure of handmade candles. Explore the benefits, from eco-friendly materials to personalized fragrances. Elevate your ambiance today!"
 tags: "handmade candles, artisanal candles, soy candles, candle benefits, natural candles"
 ---

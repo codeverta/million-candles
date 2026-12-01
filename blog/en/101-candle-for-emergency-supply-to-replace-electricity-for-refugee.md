@@ -2,6 +2,7 @@
 
 title: "Candle for Emergency Supply to Replace Electricity for Refugees Affected in Ukraine"
 date: "2025-12-15"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Candle for emergency supply to replace electricity is crucial for refugees affected by the in Ukraine, providing light, safety, and dignity during power outages."
 tags: "emergency candles, ukraine refugees, humanitarian aid, power outage survival"
 

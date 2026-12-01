@@ -1,6 +1,7 @@
 ---
 title: "Cara Menetapkan Harga Lilin Buatan Tangan untuk Keuntungan Maksimum"
 date: "2025-11-01"
+image: "/Million-Candles/Lilin TL Hitam/3.webp"
 desc: "Pelajari cara bijak menetapkan harga lilin handmade agar untung! Formula, kos, strategi & elak kerugian. Panduan lengkap untuk bisnes lilin yang berjaya! Lawati souvenirlilin.id!"
 tags: "Harga Lilin, Lilin Handmade, Keuntungan Lilin, Bisnes Lilin, Cara Kira Harga"
 ---

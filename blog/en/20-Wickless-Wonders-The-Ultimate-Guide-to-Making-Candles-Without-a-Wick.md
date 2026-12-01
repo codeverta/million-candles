@@ -1,6 +1,7 @@
 ---
 title: "Wickless Wonders: The Ultimate Guide to Making Candles Without a Wick"
 date: "2025-08-16"
+image: "/Million-Candles/Lilin-Gelas-Biru/1.webp"
 desc: "Discover the art of wickless candles! A comprehensive guide to creating beautiful, fragrant wax melts and flameless candles at home. Perfect for any occasion!"
 tags: "wickless candles, wax melts, candle making, DIY candles, flameless candles"
 ---

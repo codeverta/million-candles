@@ -1,6 +1,7 @@
 ---
 title: "Velas para Rituais de Banho Relaxantes: Crie o Seu Oásis Pessoal"
 date: "2025-12-03"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Descubra como as velas transformam o seu banho num ritual relaxante. Escolha aromas, aprenda sobre segurança e crie um santuário de bem-estar em casa."
 tags: "velas aromáticas, rituais de banho, relaxamento, bem-estar, aromaterapia"
 ---

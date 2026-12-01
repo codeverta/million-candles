@@ -1,6 +1,7 @@
 ---
 title: "FTA: Memahami Perjanjian Perdagangan Bebas dan Kesannya Terhadap Cukai Import/Eksport"
 date: "2025-10-13"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /2.webp"
 desc: "Ketahui impak Perjanjian Perdagangan Bebas (FTA) ke atas perniagaan anda! Artikel ini kupas tuntas FTA dan bagaimana ia pengaruhi kadar cukai import dan eksport. "
 tags: "FTA, Perjanjian Perdagangan Bebas, Cukai Import, Cukai Eksport, Perdagangan Antarabangsa"
 ---

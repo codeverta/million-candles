@@ -1,6 +1,7 @@
 ---
 title: "Elak Scam Eksport: Tips Selamat Transaksi E-mel"
 date: "2025-10-15"
+image: "/Million-Candles/Lilin MT/2.webp"
 desc: "Lindungi perniagaan eksport anda! Ketahui tips elak penipuan *scam* melalui e-mel. Panduan lengkap keselamatan transaksi eksport. Jangan jadi mangsa!"
 tags: "Scam Eksport, Penipuan E-mel, Keselamatan Transaksi, Eksport Malaysia, Perdagangan Antarabangsa"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Pitch Deck Eksport Memukau: Tips dan Contoh Menarik Perhatian Pembeli Global"
 date: "2025-10-19"
+image: "/Million-Candles/Lilin MK/3.webp"
 desc: "Tingkatkan peluang eksport anda! Pelajari tips & contoh pitch deck yang memukau pembeli global. Dapatkan perhatian & raih keuntungan! Layari souvenirlilin.id"
 tags: "Pitch Deck Eksport, Eksport Malaysia, Pembeli Global, Pemasaran Global, souvenirlilin.id"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Velas para Cantos de Meditação: Crie um Espaço Sereno e Acolhedor"
 date: "2025-12-03"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/2.webp"
 desc: "Descubra como velas transformam cantos de meditação. Acalme a mente, eleve o espírito e encontre a paz interior com a luz suave e o aroma relaxante."
 tags: "velas, meditação, canto de meditação, relaxamento, decoração zen"
 ---

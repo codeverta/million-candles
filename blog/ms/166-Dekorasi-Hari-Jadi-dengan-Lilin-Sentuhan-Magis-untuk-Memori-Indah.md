@@ -1,6 +1,7 @@
 ---
 title: "Dekorasi Hari Jadi dengan Lilin: Sentuhan Magis untuk Memori Indah"
 date: "2025-11-06"
+image: "/Million-Candles/Lilin MK/1.webp"
 desc: "Jadikan parti hari jadi lebih istimewa! Temui idea dekorasi kreatif dengan lilin: dari lilin angka, lilin aroma, hingga DIY. Raikan dengan elegan & bermakna!"
 tags: "Dekorasi Hari Jadi, Lilin Hari Jadi, Hiasan Parti, Idea Parti, Souvenir Lilin"
 ---

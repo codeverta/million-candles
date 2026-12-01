@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Memahami Shipping Mark dan Cara Penulisan yang Betul pada Bungkusan"
 date: "2025-10-14"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Ketahui apa itu Shipping Mark, mengapa ia penting, dan cara menulisnya dengan tepat pada bungkusan. Elakkan kesilapan penghantaran dan pastikan barangan anda selamat sampai!"
 tags: "Shipping Mark, Tanda Penghantaran, Bungkusan, Panduan Eksport, Souvenirlilin.id"
 ---

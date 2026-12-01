@@ -1,6 +1,7 @@
 ---
 title: "Potensi dan Cabaran: Analisis Eksport Produk Olahan Kelapa ke Korea Selatan"
 date: "2024-10-27"
+image: "/Million-Candles/KL20 Merah/IMG_9596.webp"
 desc: "Kaji potensi cerah eksport produk kelapa Malaysia ke Korea Selatan! Analisis mendalam peluang pasaran, cabaran perdagangan, dan strategi penembusan efektif. Tingkatkan daya saing!"
 tags: "Eksport Kelapa, Korea Selatan, Produk Olahan, Perdagangan Antarabangsa, Analisis Pasaran"
 ---

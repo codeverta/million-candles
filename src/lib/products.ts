@@ -11,6 +11,7 @@ export type Product = {
   stock: number;
   images: ProductEntry["data"]["images"];
   entry: ProductEntry;
+  video?: ProductEntry["data"]["video"];
 };
 
 let cache: Product[] | undefined;
@@ -23,6 +24,7 @@ export async function getProducts(): Promise<Product[]> {
       price: entry.data.price,
       stock: entry.data.stock,
       images: entry.data.images,
+      video: entry.data.video,
       entry,
     }))
     // Field `order` di YAML (awalnya urutan API lama), lalu slug.
@@ -33,7 +35,7 @@ export async function getProducts(): Promise<Product[]> {
   return cache;
 }
 
-/** Nama & deskripsi di `locale`, fallback ke `id` per field. */
+/** Nama & deskripsi di `locale`, fallback per field ke `en`, lalu `id`. */
 export function productText(product: Product, locale: Locale) {
   const i18n = product.entry.data.i18n as Record<
     string,
@@ -41,9 +43,11 @@ export function productText(product: Product, locale: Locale) {
   >;
   const base = i18n[DEFAULT_LOCALE] as { name: string; description: string };
   const own = i18n[locale] ?? {};
+  // `id` tetap bahasa dasar; bahasa lain tanpa terjemahan memakai `en` bila ada.
+  const en = locale === DEFAULT_LOCALE ? {} : i18n.en ?? {};
   return {
-    name: own.name || base.name,
-    description: own.description || base.description,
+    name: own.name || en.name || base.name,
+    description: own.description || en.description || base.description,
   };
 }
 

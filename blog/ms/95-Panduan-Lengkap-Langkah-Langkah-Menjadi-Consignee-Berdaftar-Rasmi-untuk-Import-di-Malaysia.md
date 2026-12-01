@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Langkah-Langkah Menjadi *Consignee* Berdaftar Rasmi untuk Import di Malaysia"
 date: "2024-10-27"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Ingin import barang ke Malaysia secara sah? Pelajari langkah lengkap menjadi *Consignee* berdaftar. Panduan ini memudahkan proses import anda dan mengelakkan masalah undang-undang!"
 tags: "Import, Consignee, Kastam Malaysia, Pendaftaran Import, Peraturan Import"
 ---

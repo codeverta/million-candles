@@ -1,6 +1,7 @@
 ---
 title: "DIY Aromatherapy Candles: A Beginner's Guide to Candle Making Bliss"
 date: "2025-08-29"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Craft soothing aromatherapy candles at home! This beginner-friendly guide covers essential oils, waxes, and step-by-step instructions. Find your inner chandler!"
 tags: "DIY Candles, Aromatherapy, Candle Making, Beginner's Guide, Essential Oils"
 ---

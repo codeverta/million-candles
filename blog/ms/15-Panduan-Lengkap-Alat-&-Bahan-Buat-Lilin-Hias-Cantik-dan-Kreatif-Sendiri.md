@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Alat & Bahan Buat Lilin Hias Cantik dan Kreatif Sendiri"
 date: "2025-09-13"
+image: "/Million-Candles/BCM/IMG_9652.webp"
 desc: "Nak buat lilin hiasan unik? Kenali alat & bahan penting, jenis wax, pewarna, minyak wangi serta tips hasilkan lilin cantik dan tahan lama. Jom cuba!"
 tags: "Lilin Hias, DIY Lilin, Bahan Lilin, Cara Buat Lilin, Lilin Aromaterapi"
 ---

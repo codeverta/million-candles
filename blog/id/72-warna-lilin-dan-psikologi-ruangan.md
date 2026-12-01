@@ -1,6 +1,7 @@
 ---
 title: "Warna Lilin dan Psikologi Ruangan: Pilihan Warna yang Tepat untuk Meningkatkan Mood"
 date: "2025-05-15"
+image: "/Million-Candles/KL20 Merah/IMG_9596.webp"
 desc: "Pelajari bagaimana warna lilin bisa memengaruhi psikologi dan suasana hati di rumah Anda. Temukan warna lilin terbaik untuk setiap ruangan agar energi rumah semakin positif dan nyaman."
 tags: "warna lilin, psikologi warna, lilin estetik"
 toc: true

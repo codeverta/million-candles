@@ -1,6 +1,7 @@
 ---
 title: "KYC dalam Ekspor Impor: Panduan Lengkap untuk Pematuhan dan Keamanan"
 date: "2025-10-11"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/3.webp"
 desc: "Ketahui cara penerapan prinsip KYC dalam transaksi ekspor impor untuk cegah penipuan, tingkatkan keamanan, dan patuhi regulasi. Panduan lengkap untuk bisnis Anda!"
 tags: "KYC, Ekspor Impor, Pematuhan Regulasi, Anti Pencucian Uang, Perdagangan Internasional"
 ---

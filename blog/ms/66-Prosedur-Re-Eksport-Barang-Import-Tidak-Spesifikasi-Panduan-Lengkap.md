@@ -1,6 +1,7 @@
 ---
 title: "Prosedur Re-Eksport Barang Import Tidak Spesifikasi: Panduan Lengkap"
 date: "2025-10-12"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Ketahui prosedur re-eksport barang import yang tidak memenuhi spesifikasi di Malaysia. Panduan langkah demi langkah, dokumen penting, dan solusi praktikal untuk perniagaan."
 tags: "Re-eksport, Import, Barang Tidak Spesifikasi, Kastam, Perdagangan Antarabangsa"
 ---

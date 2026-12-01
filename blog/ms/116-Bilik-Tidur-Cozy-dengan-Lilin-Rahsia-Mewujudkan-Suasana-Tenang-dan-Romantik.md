@@ -1,6 +1,7 @@
 ---
 title: "Bilik Tidur Cozy dengan Lilin: Rahsia Mewujudkan Suasana Tenang dan Romantik"
 date: "2025-10-25"
+image: "/Million-Candles/Lilin KL20 Pink/4.webp"
 desc: "Cipta bilik tidur cozy dengan lilin! Temui tips pemilihan lilin, penataan cahaya, aroma terapi & dekorasi untuk suasana tenang & romantis. Lawati souvenirlilin.id!"
 tags: "Bilik Tidur Cozy, Lilin Aromaterapi, Dekorasi Bilik, Suasana Romantis, Pencahayaan Bilik"
 ---

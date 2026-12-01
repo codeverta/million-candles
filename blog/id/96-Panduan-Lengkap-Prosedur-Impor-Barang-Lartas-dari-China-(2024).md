@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Prosedur Impor Barang Lartas dari China (2024)"
 date: "2025-09-30"
+image: "/Million-Candles/Lilin MK/6.webp"
 desc: "Bingung impor barang Lartas dari China? Pelajari prosedur lengkap, persyaratan, dan tips sukses impor. Hindari denda & penahanan barang! Souvenirlilin.id siap membantu!"
 tags: "Impor Lartas, Impor China, Perizinan Impor, Bea Cukai, Larangan Pembatasan"
 ---

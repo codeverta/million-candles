@@ -1,6 +1,7 @@
 ---
 title: "Rekomendasi Tempat Jual Lilin di Lhokseumawe Terlengkap dan Terpercaya untuk Berbagai Kebutuhan"
 date: "2025-12-15"
+image: "/Million-Candles/Lilin MT/4.webp"
 desc: "Rekomendasi tempat jual lilin di Lhokseumawe untuk kebutuhan ibadah, acara, dekorasi, dan darurat. Panduan lengkap, terpercaya, dan SEO friendly."
 tags: "jual lilin lhokseumawe, toko lilin aceh, lilin ibadah, lilin dekorasi"
 ---

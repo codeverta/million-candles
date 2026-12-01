@@ -1,6 +1,7 @@
 ---
 title: "Peraturan Impor Terkini Barang Bekas: Panduan Lengkap & Cara Pengurusan"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin MK/4.webp"
 desc: "Ketahui peraturan import barang bekas terkini di Malaysia! Panduan lengkap ini merangkumi prosedur, dokumen diperlukan, dan tips pengurusan import yang efisien."
 tags: "import barang bekas, peraturan import, kastam Malaysia, pengurusan import, lesen import"
 ---

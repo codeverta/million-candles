@@ -1,0 +1,49 @@
+# Lilin Kristal Ibadah Warna Putih Ukuran 30cm
+# URL: /products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948 (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# video: opsional; src di public/, poster di src/assets.
+# i18n.id wajib; bahasa lain opsional (kosong: en, lalu id).
+order: 49
+code: "28357108948"
+price: 49000
+stock: 999
+images:
+  - ../../assets/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948/01.webp
+  - ../../assets/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948/02.webp
+  - ../../assets/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948/03.webp
+  - ../../assets/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948/04.webp
+  - ../../assets/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948/05.webp
+video:
+  src: /videos/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948.mp4
+  poster: ../../assets/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948/poster.webp
+  duration: 12
+i18n:
+  id:
+    name: Lilin Kristal Ibadah Warna Putih Ukuran 30cm
+    description: |-
+      Lilin Kristal Ibadah ini adalah pilihan sempurna untuk menciptakan suasana khusyuk dalam ibadah gereja Anda. Dibuat dari stearin berkualitas tinggi. Dengan ukuran 30cm, lilin ini mampu menyala selama 12 jam, memastikan ibadah berlangsung dengan lancar tanpa gangguan. 
+
+      Tersedia dalam berbagai macam warna, Lilin Kristal Ibadah memberikan keindahan visual yang dapat disesuaikan dengan tema atau acara gereja Anda. Dengan harga yang terjangkau, Anda bisa mendapatkan lilin yang tidak hanya indah dan tahan lama, tetapi juga ramah di kantong. 
+
+      Tentang Produk:
+      - Bahan: Stearin berkualitas tinggi, 
+      - Ukuran: 30cm, cocok untuk berbagai jenis ibadah
+      - Daya Tahan: Menyala hingga 12 jam
+      - Variasi Warna: Tersedia dalam berbagai macam warna
+      - Penggunaan: Ideal untuk ibadah gereja
+      - Harga: Terjangkau dan ekonomis
+  en:
+    name: White Ceremonial Crystal Candle Size 30cm
+    description: |-
+      These Crystal Worship Candles are the perfect choice to create a solemn atmosphere in your church services. Made from high quality stearin. With a size of 30cm, this candle can burn for 12 hours, ensuring worship runs smoothly without interruption. 
+
+      Available in a variety of colors, Crystal Worship Candles provide visual beauty that can be matched to your church theme or event. At an affordable price, you can get candles that are not only beautiful and long-lasting, but also pocket-friendly. 
+
+      About Products:
+      - Material: High quality Stearin, 
+      - Size: 30cm, suitable for various types of worship
+      - Longevity: Lights up to 12 hours
+      - Color Variations: Available in various colors
+      - Usage: Ideal for church services
+      - Price: Affordable and economical

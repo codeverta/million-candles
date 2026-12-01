@@ -1,6 +1,7 @@
 ---
 title: "Velas com Jóias Surpresa Dentro: O Guia Definitivo para Encontrar a Jóia Perfeita"
 date: "2025-12-05"
+image: "/Million-Candles/TL Putih Tumpul/3.webp"
 desc: "Descubra o mundo encantador das velas com jóias surpresa! Um presente único e memorável. Encontre a vela perfeita e a jóia dos seus sonhos. Compre agora!"
 tags: "velas com jóias, jóias surpresa, presentes originais, ideias de presentes, souvenirlilin.id"
 ---

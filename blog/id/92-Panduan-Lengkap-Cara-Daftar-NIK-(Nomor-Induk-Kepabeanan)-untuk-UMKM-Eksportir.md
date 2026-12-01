@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Daftar NIK (Nomor Induk Kepabeanan) untuk UMKM Eksportir"
 date: "2025-09-29"
+image: "/Million-Candles/Lilin MK/2.webp"
 desc: "Pelajari langkah demi langkah pendaftaran NIK (Nomor Induk Kepabeanan) untuk UMKM. Mudahkan ekspor produk Anda! Panduan lengkap, persyaratan, dan tips sukses."
 tags: "NIK, Nomor Induk Kepabeanan, Eksportir UMKM, Pendaftaran NIK, Ekspor"
 ---

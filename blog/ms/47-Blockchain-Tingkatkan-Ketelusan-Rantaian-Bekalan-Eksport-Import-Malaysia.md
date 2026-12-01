@@ -1,6 +1,7 @@
 ---
 title: "Blockchain: Tingkatkan Ketelusan Rantaian Bekalan Eksport Import Malaysia"
 date: "2025-10-07"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Blockchain merevolusikan eksport import Malaysia. Jejak produk dari asal hingga destinasi. Telus, selamat, cekap. Souvenirlilin.id menyokong inovasi ini!"
 tags: "Blockchain, Rantaian Bekalan, Eksport Import, Ketelusan, Teknologi"
 ---

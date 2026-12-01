@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Memahami *Customs Bond* atau Jaminan Kepabeanan untuk Import Sementara di Malaysia"
 date: "2024-10-27"
+image: "/Million-Candles/BCM/IMG_9654.webp"
 desc: "Ketahui selok-belok *Customs Bond* atau jaminan kepabeanan untuk import sementara di Malaysia. Panduan lengkap, contoh, & FAQ untuk memudahkan urusan import anda."
 tags: "Customs Bond, Jaminan Kepabeanan, Import Sementara, Kastam Malaysia, Prosedur Import"
 ---

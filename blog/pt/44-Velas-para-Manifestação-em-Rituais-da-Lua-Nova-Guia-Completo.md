@@ -1,6 +1,7 @@
 ---
 title: "Velas para Manifestação em Rituais da Lua Nova: Guia Completo"
 date: "2025-11-29"
+image: "/Million-Candles/Lilin TL Putih/3.webp"
 desc: "Descubra o poder das velas para manifestar seus desejos nos rituais da Lua Nova! Aprenda a escolher, consagrar e usar velas para atrair abundância e sucesso."
 tags: "Velas, Lua Nova, Manifestação, Rituais, Abundância"
 ---

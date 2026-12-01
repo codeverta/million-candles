@@ -1,6 +1,7 @@
 ---
 title: "Buy Affordable & Quality Aromatherapy Candles: Scents for Every Mood"
 date: "2025-08-26"
+image: "/Million-Candles/Lilin Gelas Ungu/2.webp"
 desc: "Discover affordable & quality aromatherapy candles that transform your space. Find budget-friendly options without compromising on delightful fragrances & relaxation. Shop now!"
 tags: "aromatherapy candles, cheap candles, quality candles, scented candles, home fragrance"
 ---

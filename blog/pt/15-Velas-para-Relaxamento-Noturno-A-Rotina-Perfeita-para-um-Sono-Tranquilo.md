@@ -1,6 +1,7 @@
 ---
 title: "Velas para Relaxamento Noturno: A Rotina Perfeita para um Sono Tranquilo"
 date: "2025-11-21"
+image: "/Million-Candles/BCM/IMG_9652.webp"
 desc: "Descubra como as velas transformam sua rotina noturna em um ritual relaxante. Aromaterapia, luz suave e dicas para um sono profundo. Crie seu oásis de paz!"
 tags: "velas aromáticas, rotina de sono, relaxamento noturno, aromaterapia, higiene do sono"
 ---

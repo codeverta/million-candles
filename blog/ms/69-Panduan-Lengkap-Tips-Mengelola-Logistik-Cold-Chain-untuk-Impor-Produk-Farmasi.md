@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Tips Mengelola Logistik Cold Chain untuk Impor Produk Farmasi"
 date: "2025-10-13"
+image: "/Million-Candles/Lilin TL Hitam/3.webp"
 desc: "Pastikan keselamatan & kualiti produk farmasi import anda! Pelajari tips mengurus logistik cold chain: suhu, peraturan, & dokumentasi. Impor lancar & selamat!"
 tags: "Logistik Cold Chain, Produk Farmasi, Impor, Suhu Terkawal, Rantai Dingin"
 ---

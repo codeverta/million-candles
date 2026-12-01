@@ -1,6 +1,7 @@
 ---
 title: "Velas como Parte de uma Rotina Noturna Relaxante: O Guia Definitivo"
 date: "2025-11-28"
+image: "/images/blog/lilin-pilar-ibadah.webp"
 desc: "Descubra como as velas podem transformar sua rotina noturna, promovendo relaxamento e preparando você para uma noite de sono tranquila. Dicas e inspiração!"
 tags: "velas, rotina noturna, relaxamento, bem-estar, sono"
 ---

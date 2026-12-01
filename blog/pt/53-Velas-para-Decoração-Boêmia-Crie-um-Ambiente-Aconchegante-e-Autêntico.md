@@ -1,6 +1,7 @@
 ---
 title: "Velas para Decoração Boêmia: Crie um Ambiente Aconchegante e Autêntico"
 date: "2025-12-01"
+image: "/Million-Candles/Lilin MK/1.webp"
 desc: "Descubra como usar velas para transformar seu espaço em um refúgio boêmio! Iluminação suave, aromas relaxantes e um toque artesanal para uma atmosfera única."
 tags: "decoração boêmia, velas, decoração com velas, estilo boêmio, iluminação boêmia"
 ---

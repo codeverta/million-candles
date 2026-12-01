@@ -1,6 +1,7 @@
 ---
 title: "Buy White Candles Online: Best Prices & High Quality | souvenirlilin.id"
 date: "2025-08-27"
+image: "/Million-Candles/Lilin MK/1.webp"
 desc: "Looking to buy white candles? Find a wide selection of high-quality white candles at the best prices. Perfect for any occasion. Shop now at souvenirlilin.id!"
 tags: "white candles, buy white candles, candles online, white candle bulk, souvenirlilin.id"
 ---

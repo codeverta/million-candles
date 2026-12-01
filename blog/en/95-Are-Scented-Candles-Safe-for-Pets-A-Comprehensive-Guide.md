@@ -1,6 +1,7 @@
 ---
 title: "Are Scented Candles Safe for Pets? A Comprehensive Guide"
 date: "2025-09-28"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Discover the truth about scented candles and pet safety. Learn about toxic ingredients, safer alternatives, and tips to keep your furry friends healthy!"
 tags: "Scented Candles, Pet Safety, Dog Health, Cat Health, Aromatherapy"
 ---

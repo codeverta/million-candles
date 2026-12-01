@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Persiapan Hadapi Pameran Perdagangan Antarabangsa & Tarik Pembeli Eksport"
 date: "2025-10-11"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Ketahui persiapan rapi untuk pameran perdagangan antarabangsa! Tarik pembeli eksport, tingkatkan jualan, & perluas pasaran global. Strategi penting di sini!"
 tags: "Pameran Perdagangan, Eksport, Pembeli Antarabangsa, Strategi Pemasaran, Persiapan Pameran"
 ---

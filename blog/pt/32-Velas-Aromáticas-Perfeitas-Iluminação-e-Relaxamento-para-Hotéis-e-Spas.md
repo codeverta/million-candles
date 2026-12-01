@@ -1,6 +1,7 @@
 ---
 title: "Velas Aromáticas Perfeitas: Iluminação e Relaxamento para Hotéis e Spas"
 date: "2025-11-26"
+image: "/Million-Candles/Lilin MT/IMG_9642.webp"
 desc: "Descubra a magia das velas aromáticas para hotéis e spas! Crie ambientes relaxantes e memoráveis com a fragrância perfeita. Aumente a satisfação dos seus clientes!"
 tags: "velas aromáticas, hotéis, spas, aromatização de ambientes, relaxamento"
 ---

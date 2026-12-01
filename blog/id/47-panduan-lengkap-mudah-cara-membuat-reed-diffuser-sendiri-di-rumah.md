@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap & Mudah: Cara Membuat Reed Diffuser Sendiri di Rumah"
 date: "2025-04-17"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Temukan cara membuat Reed diffuser sendiri di rumah dengan bahan alami. Panduan lengkap, mudah, dan hemat untuk mengharumkan ruangan secara alami."
 tags: "lilin aromaterapi terdekat, jual lilin ntt, reed diffuser, toko lilin terdekat"
 ---

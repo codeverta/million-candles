@@ -1,6 +1,7 @@
 ---
 title: "Kiat Negosiasi L/C Impor: Dapatkan Terma Terbaik dari Bank!"
 date: "2025-10-06"
+image: "/Million-Candles/Lilin Gelas Putih/1.webp"
 desc: "Panduan lengkap negosiasi Letter of Credit (L/C) impor.  Raih keuntungan maksimal dengan tips rundingan terbukti. Jimat kos, lancar urusan import!"
 tags: "L/C Impor, Negosiasi Bank, Surat Kredit, Perdagangan Antarabangsa, Kewangan Import"
 ---

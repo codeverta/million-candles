@@ -1,6 +1,7 @@
 ---
 title: "Idea Lilin Romantik untuk Hari Valentine: Cipta Malam Memukau"
 date: "2025-11-05"
+image: "/Million-Candles/Lilin Kristal Putih Sedang/4.webp"
 desc: "Raikan cinta dengan idea lilin romantik untuk Hari Valentine! Cipta suasana memukau dengan panduan lengkap, dekorasi DIY & inspirasi lilin eksklusif. ✨souvenirlilin.id✨"
 tags: "Lilin Valentine, Idea Romantik, Dekorasi Lilin, Hadiah Valentine, Souvenir Lilin"
 ---

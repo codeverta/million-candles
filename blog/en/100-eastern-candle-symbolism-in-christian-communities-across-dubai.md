@@ -2,6 +2,7 @@
 
 title: "Eastern Candle Symbolism in Christian Communities Across Dubai"
 date: "2025-12-11"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /IMG_20240803_110506-Photoroom.webp"
 desc: "A detailed explanation of Eastern candle symbolism and its meaning within Christian communities across Dubai, UAE."
 tags: "eastern candle symbolism, christian candles dubai, orthodox traditions uae"
 

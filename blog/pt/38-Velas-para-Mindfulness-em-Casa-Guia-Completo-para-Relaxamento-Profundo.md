@@ -1,6 +1,7 @@
 ---
 title: "Velas para Mindfulness em Casa: Guia Completo para Relaxamento Profundo"
 date: "2025-11-27"
+image: "/Million-Candles/Lilin KL20 Pink/1.webp"
 desc: "Descubra como velas para mindfulness transformam sua casa em um santuário de paz. Aprofunde sua prática com aromas, cores e rituais simples e eficazes."
 tags: "mindfulness, velas, relaxamento, meditação, bem-estar"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Kits de Velas e Produtos de Bem-Estar: O Guia Completo para Relaxamento e Presentes Perfeitos"
 date: "2025-11-25"
+image: "/Million-Candles/Lilin KL20 Pink/4.webp"
 desc: "Descubra os kits de velas e produtos de bem-estar ideais para relaxar, presentear e criar ambientes acolhedores. Encontre o kit perfeito para você!"
 tags: "velas aromáticas, produtos de bem-estar, kits presente, relaxamento, aromaterapia"
 ---

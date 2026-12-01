@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Langkah-langkah Mendapatkan SNI untuk Produk Import Wajib"
 date: "2025-10-06"
+image: "/images/blog/lilin-pilar-ibadah.webp"
 desc: "Import produk ke Indonesia? Pastikan produk anda mematuhi SNI! Panduan ini membongkar langkah demi langkah mendapatkan SNI, jamin kelancaran import dan elak masalah!"
 tags: "SNI, Standard Nasional Indonesia, Produk Import, Pensijilan, Prosedur Import"
 ---

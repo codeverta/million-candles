@@ -1,6 +1,7 @@
 ---
 title: "Eksport Sementara Malaysia: Prosedur & Ketentuan Re-import Lengkap"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin MK/1.webp"
 desc: "Panduan lengkap eksport sementara di Malaysia! Pelajari prosedur, dokumen, dan ketentuan re-import. Elakkan denda & pastikan kelancaran proses.  Kunjungi souvenirlilin.id untuk cenderahati unik!"
 tags: "Eksport Sementara, Temporary Export Malaysia, Re-import, Kastam Malaysia, Prosedur Eksport"
 ---

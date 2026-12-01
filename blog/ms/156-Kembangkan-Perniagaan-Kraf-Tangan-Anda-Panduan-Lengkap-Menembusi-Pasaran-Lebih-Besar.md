@@ -1,6 +1,7 @@
 ---
 title: "Kembangkan Perniagaan Kraf Tangan Anda: Panduan Lengkap Menembusi Pasaran Lebih Besar"
 date: "2024-11-04"
+image: "/Million-Candles/Lilin TL Merah/5.webp"
 desc: "Nak kembangkan bisnes kraf tangan anda? Ketahui strategi & tips berkesan untuk menembusi pasaran yang lebih besar. Tingkatkan jualan & capai lebih ramai pelanggan!"
 tags: "Perniagaan Kraf Tangan, Pemasaran Kraf Tangan, Pengembangan Perniagaan, E-dagang, Jualan Kraf Tangan"
 ---

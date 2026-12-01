@@ -1,6 +1,7 @@
 ---
 title: "Velas no Movimento Minimalista: Uma Luz para uma Vida Mais Simples"
 date: "2025-11-27"
+image: "/Million-Candles/Lilin-Gelas-Biru/1.webp"
 desc: "Descubra como as velas se encaixam no minimalismo, trazendo aconchego e propósito a uma vida mais simples e focada. Aprenda a escolher e usar velas de forma minimalista."
 tags: "velas, minimalismo, estilo de vida minimalista, decoração minimalista, bem-estar"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Strategi Pemasaran Lilin Daur Ulang untuk Meningkatkan Daya Saing UMKM"
 date: "2025-04-1"
+image: "/Million-Candles/BCM/1.webp"
 desc: "Dalam era kesadaran lingkungan yang semakin tinggi, bisnis berbasis daur ulang menjadi peluang besar bagi pelaku Usaha Mikro, Kecil, dan Menengah (UMKM). Salah satu produk yang memiliki potensi besar adalah lilin daur ulang. Dengan strategi pemasaran yang tepat, UMKM dapat meningkatkan daya saing mereka di pasar yang semakin kompetitif. Artikel ini akan membahas strategi pemasaran lilin daur ulang yang efektif."
 tags: "digital marketing lilin, proses pembuatan lilin, pemasaran lilin"
 ---

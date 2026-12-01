@@ -1,6 +1,7 @@
 ---
 title: "Strategi Memilih Pelabuhan Bongkar (Port of Discharge) Paling Optimal: Panduan Lengkap"
 date: "2025-10-09"
+image: "/Million-Candles/Lilin MK/3.webp"
 desc: "Pelabuhan bongkar optimal penentu keuntungan! Ketahui strategi memilih *Port of Discharge* terbaik: kos, logistik, akses, dan risiko. Panduan lengkap!"
 tags: "Pelabuhan Bongkar, Port of Discharge, Logistik, Rantai Bekalan, Pengangkutan Maritim"
 ---

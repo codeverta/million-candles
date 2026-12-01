@@ -1,6 +1,7 @@
 ---
 title: "Letter of Credit (L/C): Panduan Risiko & Mitigasi Bagi Eksportir Pemula"
 date: "2025-09-30"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Eksportir pemula wajib tahu! Pelajari seluk-beluk Letter of Credit (L/C), identifikasi risiko tersembunyi, dan kuasai strategi mitigasi. Ekspor aman, cuan pun nyaman!"
 tags: "Letter of Credit, L/C, Ekspor, Risiko Ekspor, Mitigasi Risiko"
 ---

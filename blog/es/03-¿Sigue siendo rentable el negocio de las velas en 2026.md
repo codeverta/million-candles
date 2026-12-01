@@ -1,6 +1,7 @@
 ---
 title: "¿Sigue siendo rentable el negocio de las velas en 2026? Guía completa de rentabilidad"
 date: "2025-12-20"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Descubre si el negocio de las velas sigue siendo rentable hoy. Análisis de mercado, costos, márgenes de beneficio y estrategias para triunfar en esta industria."
 tags: "negocio de velas, emprendimiento rentable, velas artesanales, mercado de velas 2026, souvenirlilin.id"
 ---

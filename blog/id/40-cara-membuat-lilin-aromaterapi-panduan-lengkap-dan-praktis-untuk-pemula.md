@@ -1,6 +1,7 @@
 ---
 title: "Cara Pembuatan Lilin Aromaterapi: Panduan Lengkap dan Praktis untuk Pemula"
 date: "2025-04-8"
+image: "/Million-Candles/Lilin Gelas Putih/1.webp"
 desc: "Cara Pembuatan Lilin Aromaterapi – Panduan praktis dan lengkap untuk membuat lilin aromaterapi sendiri di rumah. Cocok untuk pemula dan penggemar DIY!"
 tags: "lilin aromaterapi terdekat, jual lilin semarang, toko lilin terdekat"
 ---

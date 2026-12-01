@@ -1,6 +1,7 @@
 ---
 title: "Aromaterapi: Cara Semulajadi Hilangkan Kebimbangan & Tekanan"
 date: "2025-10-27"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/3.webp"
 desc: "Temui kuasa aromaterapi untuk melegakan kebimbangan dan tekanan. Panduan lengkap minyak pati, teknik penggunaan, dan manfaat kesihatan emosi. #aromaterapi #tekanan #kebimbangan"
 tags: "aromaterapi, tekanan, kebimbangan, minyak pati, relaksasi"
 ---

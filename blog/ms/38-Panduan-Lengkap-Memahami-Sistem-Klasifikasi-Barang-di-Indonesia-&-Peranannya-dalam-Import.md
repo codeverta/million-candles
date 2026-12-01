@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Memahami Sistem Klasifikasi Barang di Indonesia & Peranannya dalam Import"
 date: "2025-10-05"
+image: "/Million-Candles/Lilin KL20 Pink/1.webp"
 desc: "Pelajari tuntas sistem klasifikasi barang (HS Code) di Indonesia & fungsinya dalam proses import. Elakkan denda & pastikan kelancaran import anda! Temukan di sini!"
 tags: "HS Code, Klasifikasi Barang, Import Indonesia, Tarif Import, Bea Masuk"
 ---

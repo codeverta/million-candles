@@ -1,6 +1,7 @@
 ---
 title: "Analisis Perbandingan Kos & Masa Penghantaran: Kapal Kontena vs. Pesawat Kargo"
 date: "2024-10-27"
+image: "/Million-Candles/TL Putih Tumpul/3.webp"
 desc: "Kaji perbandingan kos & masa penghantaran antara kapal kontena & pesawat kargo. Pilihan terbaik untuk perniagaan anda? Temui jawapannya di sini!"
 tags: "Penghantaran, Kapal Kontena, Pesawat Kargo, Logistik, Kos Penghantaran"
 ---

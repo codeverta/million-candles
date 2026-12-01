@@ -1,6 +1,7 @@
 ---
 title: "Rotina de Autocuidado com Velas e Journaling: Um Guia Completo"
 date: "2025-11-28"
+image: "/Million-Candles/Lilin Gelas Putih/1.webp"
 desc: "Descubra como velas e journaling podem transformar sua rotina de autocuidado. Relaxe, reflita e reconecte-se consigo mesmo. Aprenda a criar um ritual personalizado!"
 tags: "autocuidado, velas, journaling, bem-estar, relaxamento"
 ---

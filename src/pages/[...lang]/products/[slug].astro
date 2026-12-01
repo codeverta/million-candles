@@ -47,6 +47,18 @@ const productLd = {
     description: summarize(description, 500),
     sku: product.code,
     image: imageUrls.length ? imageUrls : [fallbackImage],
+    ...(product.video
+      ? {
+          subjectOf: {
+            "@type": "VideoObject",
+            name,
+            description: summarize(description, 200),
+            thumbnailUrl: new URL(product.video.poster.src, SITE_URL).href,
+            contentUrl: new URL(product.video.src, SITE_URL).href,
+            uploadDate: "2026-12-01",
+          },
+        }
+      : {}),
     brand: { "@type": "Brand", name: "UD Million Candles" },
     offers: {
       "@type": "Offer",
@@ -120,6 +132,18 @@ const title = `${name} | UD Million Candles`;
                   />
                 ))}
               </div>
+              {product.video && (
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  poster={product.video.poster.src}
+                  class="mt-4 aspect-video w-full rounded-2xl bg-black object-contain"
+                  aria-label={`Video ${name}`}
+                >
+                  <source src={product.video.src} type="video/mp4" />
+                </video>
+              )}
               {product.images.length > 1 && (
                 <ul class="mt-4 grid grid-cols-5 gap-2">
                   {product.images.map((img, i) => (

@@ -1,6 +1,7 @@
 ---
 title: "Elakkan Kesilapan Ini: Panduan Lengkap Perniagaan Lilin yang Menguntungkan"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin TL Putih/2.webp"
 desc: "Hindari kerugian dalam perniagaan lilin! Ketahui kesilapan lazim dan strategi berkesan untuk mencapai kejayaan. Tips penting & contoh praktikal!"
 tags: "Perniagaan Lilin, Kesilapan Perniagaan, Lilin Aromaterapi, Souvenir Lilin, Panduan Perniagaan"
 ---

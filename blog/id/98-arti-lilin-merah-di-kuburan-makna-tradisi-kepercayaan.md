@@ -1,6 +1,7 @@
 ---
 title: "Arti Lilin Merah di Kuburan: Makna, Tradisi, Kepercayaan, dan Penjelasan Lengkap"
 date: "2025-12-03"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /4.webp"
 desc: "Lilin merah digunakan sebagai simbol doa, penghormatan, perlindungan, penolak energi negatif, dan bentuk cinta kepada yang sudah tiada."
 tags: "arti lilin merah di kuburan, arti lilin merah di makam, lilin merah artinya, lilin merah untuk apa, tradisi makam"
 ---

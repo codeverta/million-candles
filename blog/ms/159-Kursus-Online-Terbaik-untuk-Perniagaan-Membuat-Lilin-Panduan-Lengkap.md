@@ -1,6 +1,7 @@
 ---
 title: "Kursus Online Terbaik untuk Perniagaan Membuat Lilin: Panduan Lengkap"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Kristal Putih Sedang/1.webp"
 desc: "Mulakan perniagaan lilin anda dengan kursus online terbaik! Pelajari teknik, resepi, pemasaran & banyak lagi. Jana pendapatan lumayan dari rumah!"
 tags: "Kursus Lilin Online, Perniagaan Lilin, Membuat Lilin, E-Pembelajaran Lilin, Souvenirlilin.id"
 ---

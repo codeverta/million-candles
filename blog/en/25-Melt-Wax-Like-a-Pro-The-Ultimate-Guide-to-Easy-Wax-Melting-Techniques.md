@@ -1,6 +1,7 @@
 ---
 title: "Melt Wax Like a Pro: The Ultimate Guide to Easy Wax Melting Techniques"
 date: "2025-08-18"
+image: "/Million-Candles/Lilin MT/1.webp"
 desc: "Discover the easiest and safest ways to melt wax! This comprehensive guide covers everything from double boilers to microwaves. Plus, expert tips and tricks!"
 tags: "Wax Melting, Candle Making, DIY Candles, Easy Candle Making, Wax Melts"
 ---

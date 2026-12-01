@@ -1,6 +1,7 @@
 ---
 title: "How to Make Candles at Home Step by Step: A Complete Guide"
 date: "2024-09-28"
+image: "/Million-Candles/Lilin MK/3.webp"
 desc: "Learn how to make candles at home step by step with this comprehensive guide! From wax selection to fragrance mixing, craft beautiful candles easily."
 tags: "candle making, DIY candles, homemade candles, candle making supplies, candle tutorial"
 ---

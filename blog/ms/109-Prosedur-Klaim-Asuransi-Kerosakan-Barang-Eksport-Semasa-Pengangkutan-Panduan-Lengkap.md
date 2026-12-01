@@ -1,6 +1,7 @@
 ---
 title: "Prosedur Klaim Asuransi Kerosakan Barang Eksport Semasa Pengangkutan: Panduan Lengkap"
 date: "2025-10-23"
+image: "/Million-Candles/BCM/IMG_9652.webp"
 desc: "Fahami prosedur klaim asuransi jika barang eksport anda rosak semasa pengangkutan. Lindungi perniagaan anda dengan langkah-langkah tepat & dapatkan ganti rugi sewajarnya!"
 tags: "Asuransi Eksport, Klaim Asuransi, Kerosakan Barang, Pengangkutan, Perdagangan Antarabangsa"
 ---

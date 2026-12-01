@@ -1,6 +1,7 @@
 ---
 title: "Buy Large White Candles for Events: Illuminate Your Occasion"
 date: "2025-08-26"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Looking for large white candles to enhance your event? Explore our wide selection for weddings, parties, & more. Premium quality & bulk discounts available!"
 tags: "large white candles, event candles, wedding candles, pillar candles, decorative candles"
 ---

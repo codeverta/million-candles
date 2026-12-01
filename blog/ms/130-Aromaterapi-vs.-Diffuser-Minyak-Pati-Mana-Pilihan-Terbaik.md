@@ -1,6 +1,7 @@
 ---
 title: "Aromaterapi vs. Diffuser Minyak Pati: Mana Pilihan Terbaik?"
 date: "2024-10-28"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Aromaterapi vs. Diffuser Minyak Pati: Ketahui perbezaan, manfaat, dan cara memilih diffuser yang tepat untuk keperluan anda. Panduan lengkap untuk kesihatan dan ketenangan."
 tags: "aromaterapi, minyak pati, diffuser, kesihatan mental, relaksasi"
 ---

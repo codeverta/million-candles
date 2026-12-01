@@ -1,6 +1,7 @@
 ---
 title: "Toko Lilin Wedding Terdekat: Mencari Cahaya Cinta di Sekitar Anda"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/3.webp"
 desc: "Cari toko lilin wedding terdekat dengan mudah! Dapatkan lilin hiasan, aromaterapi, & custom untuk majlis perkahwinan impian anda. ✨Souvenirlilin.id✨"
 tags: "lilin wedding, toko lilin terdekat, lilin perkahwinan, hiasan wedding, souvenirlilin.id"
 ---

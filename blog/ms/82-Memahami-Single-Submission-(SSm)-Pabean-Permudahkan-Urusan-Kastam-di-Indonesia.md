@@ -1,6 +1,7 @@
 ---
 title: "Memahami Single Submission (SSm) Pabean: Permudahkan Urusan Kastam di Indonesia"
 date: "2025-10-16"
+image: "/Million-Candles/Lilin MT/IMG_9577.webp"
 desc: "Ketahui selok-belok Single Submission (SSm) Pabean di Indonesia. Permudahkan urusan kastam, tingkatkan kecekapan, dan elak kelewatan. Panduan lengkap di sini!"
 tags: "SSm Pabean, Kastam Indonesia, Single Submission, Perdagangan Antarabangsa, Import Eksport"
 ---

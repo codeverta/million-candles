@@ -1,6 +1,7 @@
 ---
 title: "Cari Toko Lilin Ulang Tahun Terdekat? Panduan Lengkap & Pilihan Terbaik"
 date: "2024-10-26"
+image: "/Million-Candles/Memories 2 Biji/IMG_5233.webp"
 desc: "Rayakan ulang tahun dengan meriah! Temukan toko lilin ulang tahun terdekat dengan mudah. Dapatkan lilin unik, berkualiti & harga menarik. Klik di sini!"
 tags: lilin ulang tahun, toko lilin, perlengkapan pesta, ulang tahun, souvenirlilin.id
 ---

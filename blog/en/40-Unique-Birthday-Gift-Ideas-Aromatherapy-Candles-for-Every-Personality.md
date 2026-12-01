@@ -1,6 +1,7 @@
 ---
 title: "Unique Birthday Gift Ideas: Aromatherapy Candles for Every Personality"
 date: "2025-08-23"
+image: "/Million-Candles/Lilin Gelas Putih/1.webp"
 desc: "Struggling for the perfect birthday gift? Discover unique aromatherapy candle ideas! Find the perfect scent to match their personality. Shop now at souvenirlilin.id!"
 tags: "birthday gift ideas, aromatherapy candles, unique gifts, candle gifts, personalized gifts"
 ---

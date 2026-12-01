@@ -1,6 +1,7 @@
 ---
 title: "Analisis Risiko Politik dan Ekonomi: Lindungi Eksport Anda Sebelum Tandatangan Kontrak"
 date: "2025-10-16"
+image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
 desc: "Lindungi pelaburan eksport anda! Analisis risiko politik & ekonomi negara sasaran sebelum kontrak ditandatangani. Elakkan kerugian, maksimakan keuntungan. Panduan lengkap!"
 tags: "Risiko Politik, Risiko Ekonomi, Eksport, Kontrak Perdagangan, Analisis Negara"
 ---

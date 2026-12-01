@@ -1,6 +1,7 @@
 ---
 title: "Upcycle & Reuse: The Ultimate Guide to Recycling Used Candles"
 date: "2025-08-18"
+image: "/Million-Candles/TL Putih Tumpul/4.webp"
 desc: "Don't toss old candles! Learn how to recycle used candles at home. Eco-friendly tips, creative DIY projects, and reclaiming wax for new creations!"
 tags: "candle recycling, wax recycling, DIY candles, candle making, sustainable living"
 ---

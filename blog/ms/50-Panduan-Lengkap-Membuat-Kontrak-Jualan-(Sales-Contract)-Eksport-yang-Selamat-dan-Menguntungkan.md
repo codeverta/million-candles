@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap Membuat Kontrak Jualan (Sales Contract) Eksport yang Selamat dan Menguntungkan"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Lindungi perniagaan eksport anda! Ketahui panduan lengkap membuat kontrak jualan (Sales Contract) yang selamat, menguntungkan, dan mematuhi undang-undang. Elakkan kerugian!"
 tags: "Kontrak Jualan Eksport, Sales Contract, Eksport Malaysia, Perdagangan Antarabangsa, Perjanjian Jualan"
 ---

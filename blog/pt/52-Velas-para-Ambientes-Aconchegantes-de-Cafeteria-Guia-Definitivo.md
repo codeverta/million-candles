@@ -1,6 +1,7 @@
 ---
 title: "Velas para Ambientes Aconchegantes de Cafeteria: Guia Definitivo"
 date: "2025-12-01"
+image: "/Million-Candles/Lilin Memories Putih  /2.webp"
 desc: "Crie ambientes de cafeteria incrivelmente aconchegantes com velas! Descubra os aromas, tipos e dicas para uma atmosfera relaxante e convidativa. Explore souvenirlilin.id!"
 tags: "velas aromáticas, ambiente aconchegante, decoração cafeteria, ambiance de café, atmosfera relaxante"
 ---

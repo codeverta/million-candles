@@ -1,6 +1,7 @@
 ---
 title: "Descubra os Benefícios Surpreendentes das Velas em Sessões de Terapia"
 date: "2025-11-22"
+image: "/Million-Candles/Lilin Gelas Ungu/2.webp"
 desc: "Explore como as velas transformam terapias! Relaxamento, foco, atmosfera acolhedora e bem-estar emocional. Descubra os benefícios terapêuticos das velas. Souvenirlilin.id"
 tags: "Terapia com Velas, Bem-Estar Emocional, Relaxamento, Aromaterapia, Mindfulness"
 ---

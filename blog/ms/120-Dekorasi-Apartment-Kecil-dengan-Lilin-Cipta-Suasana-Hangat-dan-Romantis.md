@@ -1,6 +1,7 @@
 ---
 title: "Dekorasi Apartment Kecil dengan Lilin: Cipta Suasana Hangat dan Romantis"
 date: "2025-10-26"
+image: "/Million-Candles/Lilin TL Kuning/4.webp"
 desc: "Ubah apartment kecil anda menjadi syurga nyaman dengan dekorasi lilin! Dapatkan inspirasi, tips, dan idea kreatif untuk mencipta suasana hangat dan romantis."
 tags: "dekorasi apartment kecil, dekorasi lilin, lilin aromaterapi, ruang kecil, hiasan rumah"
 ---

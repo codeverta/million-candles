@@ -1,6 +1,7 @@
 ---
 title: "Como Atrair Clientes Recorrentes para Sua Loja de Velas: Estratégias Comprovadas"
 date: "2025-11-25"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/2.webp"
 desc: "Descubra estratégias eficazes para fidelizar clientes em sua loja de velas! Aumente as vendas, construa lealdade e transforme compradores em fãs leais."
 tags: "fidelização de clientes, marketing de velas, loja de velas, retenção de clientes, experiência do cliente"
 ---

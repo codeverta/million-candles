@@ -1,6 +1,7 @@
 ---
 title: "Velas para Aniversário de Casamento: Celebrando o Amor com Luz e Romance"
 date: "2025-11-20"
+image: "/Million-Candles/Lilin Gelas Putih/3.webp"
 desc: "Celebre o amor eterno com velas! Descubra como as velas criam um ambiente romântico e inesquecível para o seu aniversário de casamento. Ideias e inspirações aqui!"
 tags: "velas aniversário, aniversário casamento, decoração romântica, velas decorativas, souvenirlilin.id"
 ---

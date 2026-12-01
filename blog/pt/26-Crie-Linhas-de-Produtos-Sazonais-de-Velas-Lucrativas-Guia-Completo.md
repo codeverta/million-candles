@@ -1,6 +1,7 @@
 ---
 title: "Crie Linhas de Produtos Sazonais de Velas Lucrativas: Guia Completo"
 date: "2025-11-24"
+image: "/Million-Candles/TL Putih Tumpul/4.webp"
 desc: "Descubra como criar linhas de velas sazonais que encantam clientes e impulsionam vendas. Dicas, tendências e estratégias para o sucesso do seu negócio de velas."
 tags: "velas sazonais, linhas de produtos, ideias de velas, tendências de velas, souvenirlilin.id"
 ---

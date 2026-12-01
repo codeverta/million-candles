@@ -1,6 +1,7 @@
 ---
 title: "Ritual Penjagaan Diri Sempurna: Aromaterapi Lilin & Irama Muzik"
 date: "2025-10-27"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Temukan ritual penjagaan diri terbaik dengan aromaterapi lilin & irama muzik. Redakan stres, tingkatkan mood & cipta suasana tenang. Souvenirlilin.id hadir untuk anda!"
 tags: "penjagaan diri, aromaterapi lilin, muzik relaksasi, kesihatan mental, self-care"
 ---

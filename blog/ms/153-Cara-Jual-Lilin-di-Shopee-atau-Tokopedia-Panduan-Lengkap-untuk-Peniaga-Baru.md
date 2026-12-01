@@ -1,6 +1,7 @@
 ---
 title: "Cara Jual Lilin di Shopee atau Tokopedia: Panduan Lengkap untuk Peniaga Baru"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Ingin jana pendapatan dengan jual lilin online? Ketahui cara jual lilin di Shopee & Tokopedia, tips pemasaran efektif, strategi harga, & raih untung!"
 tags: "jual lilin online, Shopee, Tokopedia, bisnes lilin, pemasaran online"
 ---

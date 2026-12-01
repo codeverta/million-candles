@@ -1,6 +1,7 @@
 ---
 title: "Find Candle Molds Near Me: Your Ultimate Guide to Local Suppliers"
 date: "2025-08-25"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Looking for candle molds nearby? Discover local suppliers, materials, DIY tips, and how to find the perfect molds for your candle making projects. Start crafting!"
 tags: "candle molds, candle making, local suppliers, DIY candles, candle crafting"
 ---

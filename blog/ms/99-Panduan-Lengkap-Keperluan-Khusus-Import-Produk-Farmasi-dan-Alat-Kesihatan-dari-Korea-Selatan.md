@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Keperluan Khusus Import Produk Farmasi dan Alat Kesihatan dari Korea Selatan"
 date: "2025-10-21"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /IMG_20240803_110444-Photoroom.webp"
 desc: "Ketahui keperluan khusus import produk farmasi & alat kesihatan dari Korea Selatan ke Malaysia. Panduan komprehensif untuk perniagaan anda! #import #farmasi #alatkesehatan"
 tags: "Import Farmasi, Alat Kesihatan Korea, Peraturan Import Malaysia, Pendaftaran Produk Farmasi, Souvenir Lilin"
 ---

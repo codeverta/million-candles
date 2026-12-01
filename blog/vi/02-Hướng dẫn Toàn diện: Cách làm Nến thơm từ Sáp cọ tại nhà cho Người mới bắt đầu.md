@@ -1,6 +1,7 @@
 ---
 title: "Hướng dẫn Toàn diện: Cách làm Nến thơm từ Sáp cọ tại nhà cho Người mới bắt đầu"
 date: "2025-06-23"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Học cách làm nến thơm thân thiện với môi trường từ sáp cọ qua từng bước. Hướng dẫn toàn diện cho người mới bắt đầu, từ chuẩn bị dụng cụ đến các mẹo để tránh sai sót."
 tags: "cách làm nến, sáp cọ, nến thơm, nến DIY, quà tặng nến, Million Candles"
 ---

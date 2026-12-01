@@ -1,6 +1,7 @@
 ---
 title: "Velas para Cantinho de Leitura: Decoração Aconchegante e Inspiradora"
 date: "2025-12-03"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Ilumine seu cantinho de leitura! Descubra como velas decorativas criam um ambiente relaxante e inspirador. Dicas, estilos e onde encontrar velas perfeitas!"
 tags: "velas decorativas, cantinho de leitura, decoração, ambiente aconchegante, ideias de decoração"
 ---

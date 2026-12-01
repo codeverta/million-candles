@@ -1,6 +1,7 @@
 ---
 title: "DIY Aromatherapy Candles: A Step-by-Step Guide to Candle Making at Home"
 date: "2025-08-13"
+image: "/Million-Candles/Lilin Gelas Putih/2.webp"
 desc: "Learn how to create your own soothing aromatherapy candles at home! This guide covers everything from wax selection to scent blending. Get started now!"
 tags: "DIY candles, aromatherapy, candle making, home fragrance, essential oils"
 ---

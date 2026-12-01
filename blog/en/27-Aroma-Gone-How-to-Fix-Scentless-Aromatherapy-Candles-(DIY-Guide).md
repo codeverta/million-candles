@@ -1,6 +1,7 @@
 ---
 title: "Aroma Gone? How to Fix Scentless Aromatherapy Candles (DIY Guide)"
 date: "2025-08-19"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Is your aromatherapy candle scentless? Discover easy fixes to revive its fragrance & create a soothing atmosphere! Tips & tricks inside. #aromatherapy #candles"
 tags: "Aromatherapy Candles, Candle Making, Fragrance Fix, Scent Throw, Candle Problems"
 ---

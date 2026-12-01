@@ -1,6 +1,7 @@
 ---
 title: "Lilin Abadi: Trik di Industri Kerajinan Lilin Hias dan Aromaterapi"
 date: "2025-02-23"
+image: "/Million-Candles/Lilin Kristal Kecil Biru/2.webp"
 desc: "Lilin abadi adalah lilin yang bisa digunakan berulang kali tanpa habis terbakar seperti lilin biasa. Biasanya terbuat dari bahan khusus seperti lilin gel atau lilin cair yang dapat diisi ulang. Lilin ini populer karena lebih ekonomis dan ramah lingkungan. Cara membuat lilin abadi cukup mudah, hanya membutuhkan gel lilin, sumbu khusus, dan wadah kaca transparan. Tambahkan dekorasi seperti kerang atau bunga kering untuk mempercantik tampilannya."
 tags: "Lilin Aromaterapi, Meningkatkan Kualitas Tidur, Aroma Lavender, Chamomile, Vanilla, Kesehatan Fisik dan Mental"
 ---

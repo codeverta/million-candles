@@ -1,6 +1,7 @@
 ---
 title: "Guía Completa: Cómo Hacer Velas de Aromaterapia con Cera de Palma en Casa para Principiantes"
 date: "2025-06-23"
+image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Aprende paso a paso cómo hacer velas aromáticas ecológicas usando cera de palma. Una guía completa para principiantes, desde la preparación de herramientas hasta consejos para evitar errores."
 tags: "cómo hacer velas, cera de palma, vela de aromaterapia, velas DIY, regalo de velas, Million Candles"
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Velas e a Tendência Slow Living: Ilumine Sua Vida com Intenção"
 date: "2025-11-27"
+image: "/Million-Candles/Lilin Kristal Merah Sedang /3.webp"
 desc: "Descubra como as velas se encaixam perfeitamente no slow living. Crie ambientes relaxantes e intencionais com a luz suave e aromas calmantes.  Visite souvenirlilin.id!"
 tags: "velas, slow living, bem-estar, decoração, aromaterapia"
 ---

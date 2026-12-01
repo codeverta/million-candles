@@ -1,6 +1,7 @@
 ---
 title: "Tutorial Lengkap: Cara Mengira Bea Masuk & Cukai Import Barang Konsumer Dari Amerika Syarikat"
 date: "2025-10-01"
+image: "/Million-Candles/Lilin-Gelas-Biru/2.webp"
 desc: "Panduan lengkap mengira bea masuk & cukai import (PDRI) barang konsumer dari Amerika Syarikat.  Jimat kos, elak masalah!  Layari souvenirlilin.id untuk cenderahati unik!"
 tags: "Bea Masuk, Cukai Import, Import Amerika, PDRI, Barang Konsumer"
 ---

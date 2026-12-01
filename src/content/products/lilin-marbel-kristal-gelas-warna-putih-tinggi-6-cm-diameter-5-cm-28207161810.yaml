@@ -1,0 +1,66 @@
+# Lilin Marbel Kristal Gelas Warna Putih Tinggi 6 cm Diameter 5 cm
+# URL: /products/lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810 (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# video: opsional; src di public/, poster di src/assets.
+# i18n.id wajib; bahasa lain opsional (kosong: en, lalu id).
+order: 39
+code: "28207161810"
+price: 14000
+stock: 999
+images:
+  - ../../assets/products/lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810/01.webp
+  - ../../assets/products/lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810/02.webp
+  - ../../assets/products/lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810/03.webp
+  - ../../assets/products/lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810/04.webp
+video:
+  src: /videos/products/lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810.mp4
+  poster: ../../assets/products/lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810/poster.webp
+  duration: 11
+i18n:
+  id:
+    name: Lilin Marbel Kristal Gelas Warna Putih Tinggi 6 cm Diameter 5 cm
+    description: |-
+      Lilin Kristal Gelas Warna Putih Tinggi 6 cm Diameter 5 cm
+
+      - Tahan lama hingga 1.5 jam
+      - Desain elegan dengan tekstur marble
+      - Terbuat dari stearin
+      - Tersedia dalam berbagai macam warna
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Ukuran:
+      - Tinggi: 6 cm
+      - Diameter: 5 cm
+      - Berat: 180 gram
+
+      Lilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 1.5 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari stearin, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!
+
+      *Sticker label dapat dilepas
+
+      **Pilihan Aroma:** Lavender, Stroberi
+  en:
+    name: White Crystal Glass Marble Candle Height 6 cm Diameter 5 cm
+    description: |-
+      White Glass Crystal Candle Height 6 cm Diameter 5 cm
+
+      - Long lasting up to 1.5 hours
+      - Elegant design with marble texture
+      - Made from stearin
+      - Available in various colors
+
+      Material:
+      - High quality stearin
+
+      Size:
+      - Height: 6 cm
+      - Diameter: 5 cm
+      - Weight: 180 grams
+
+      Crystal candles from Million Candles come with an elegant design and last up to 1.5 hours. Suitable for beautifying room decoration or providing a calm and comfortable atmosphere. Made from stearin, this candle is available in various colors to suit your needs. Add to cart now and feel the difference!
+
+      *Label stickers can be removed
+
+      **Options: Aroma:** Lavender, Stroberi

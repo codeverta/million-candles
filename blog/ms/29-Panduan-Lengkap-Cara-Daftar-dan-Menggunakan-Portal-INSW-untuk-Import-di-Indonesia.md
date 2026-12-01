@@ -1,6 +1,7 @@
 ---
 title: "Panduan Lengkap: Cara Daftar dan Menggunakan Portal INSW untuk Import di Indonesia"
 date: "2024-10-27"
+image: "/Million-Candles/Lilin KL20 Pink/3.webp"
 desc: "Pelajari cara daftar & menggunakan Portal Indonesia National Single Window (INSW) untuk import barang. Panduan lengkap, mudah, & efisien!"
 tags: "INSW, Import Indonesia, Daftar INSW, National Single Window, Prosedur Import"
 ---
