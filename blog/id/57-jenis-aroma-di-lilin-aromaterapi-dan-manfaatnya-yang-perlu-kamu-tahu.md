@@ -1,7 +1,7 @@
 ---
 title: "15 Jenis Aroma di Lilin Aromaterapi dan Manfaatnya yang Perlu Kamu Tahu"
 date: "2025-04-21"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FLILXxlETubzhZ9kdR27S0KwYgxVPRPFXdCfvk85s.png?alt=media"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Temukan jenis2 aroma di lilin aromaterapi dan manfaatnya untuk kesehatan fisik dan mental. Panduan lengkap & rekomendasi toko terbaik di www.souvenirlilin.id."
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
 ---

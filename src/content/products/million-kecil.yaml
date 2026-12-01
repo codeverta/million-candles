@@ -1,0 +1,714 @@
+# Million Kecil
+# URL: /products/million-kecil (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 1
+code: MK
+price: 6000
+stock: 999
+images:
+  - ../../assets/products/million-kecil/01.webp
+  - ../../assets/products/million-kecil/02.webp
+  - ../../assets/products/million-kecil/03.webp
+  - ../../assets/products/million-kecil/04.webp
+  - ../../assets/products/million-kecil/05.webp
+  - ../../assets/products/million-kecil/06.webp
+i18n:
+  id:
+    name: Million Kecil
+    description: |-
+      Lilin Putih Mati Lampu Stearin
+
+      - Isi 10 batang dalam setiap kemasan
+      - Terbuat dari stearin berkualitas
+      - Ramah lingkungan dan bebas polusi
+      - Tahan lama, menyala hingga 15 menit per batang
+      - Harga terjangkau
+      - Cocok digunakan ketika mati lampu/mati listrik
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Ukuran:
+      - Tinggi: 15 cm
+      - Diameter: 1 cm
+
+      Lilin putih dari Souvenirlilin.id ini adalah pilihan sempurna untuk berbagai keperluan, baik itu dekorasi, acara khusus, atau penggunaan sehari-hari. Dibuat dari stearin berkualitas yang ramah lingkungan dan bebas polusi, lilin ini tidak hanya tahan lama namun juga aman untuk digunakan. Setiap kemasan berisi 10 batang lilin dengan tinggi 15 cm dan diameter 1 cm, yang dapat menyala hingga 45 menit per batang. Dengan harga yang terjangkau, lilin ini adalah pilihan hemat dan berkualitas untuk Anda. Segera tambahkan ke keranjang belanja Anda dan nikmati manfaatnya
+  ar:
+    name: شمعة الطوارئ من شمع الستيارين الأبيض
+    description: |-
+      شمعة الطوارئ من شمع الستيارين الأبيض
+
+      تحتوي العبوة على 10 عيدان
+
+      مصنوعة من شمع ستيارين عالي الجودة
+
+      صديقة للبيئة، قابلة للتحلل، وخالية من الدخان
+
+      آمنة للاستخدام الداخلي، قليلة التنقيط وتنتج دخانًا ضئيلًا جدًا
+
+      تدوم طويلاً، تحترق حتى 45 دقيقة لكل عود
+
+      اقتصادية وموثوقة
+
+      مثالية لانقطاع التيار الكهربائي، والطقوس الدينية، والتأمل، وحقائب الطوارئ، والاستخدام المنزلي اليومي
+
+      المادة:
+
+      100% شمع ستيارين عالي الجودة
+
+      الحجم:
+
+      الارتفاع: 15 سم
+
+      القطر: 1 سم
+
+      التعبئة:
+
+      مغلفة بإحكام بغطاء بلاستيكي صديق للبيئة (قابل للإزالة عند الطلب)
+
+      سهلة التخزين والحمل
+
+      الشهادات والعلامات البيئية:
+
+      مادة قابلة للتحلل وإعادة التدوير
+
+      معتمدة حلال
+
+      إنتاج مسؤول بيئيًا
+
+      لماذا تختار شمعنا؟
+      على عكس الشموع العادية المتوفرة في المتاجر، فإن شموع Souvenirlilin.id مصنوعة من شمع ستيارين نقي، مما يمنحها احتراقًا أنظف، وأطول، وأكثر ثباتًا. لا تقطر بشكل مفرط، آمنة للاستخدام الداخلي، وتوفر ضوءًا موثوقًا في كل الأوقات.
+
+      عن Million Candles
+      منذ عام 2007، تقوم شركة Million Candles بصناعة الشموع بعناية وإتقان في يوجياكارتا – إندونيسيا. ولأكثر من عقد من الزمن، حازت ثقة الأسر بفضل تقديم شموع عالية الجودة تجمع بين الأداء، والسلامة، والسعر المناسب.
+
+      ✨ أضفها إلى سلة مشترياتك اليوم واختبر الدفء والموثوقية والجودة مع شموع Souvenirlilin.id.
+  bn:
+    name: সাদা স্টিয়ারিন ইমার্জেন্সি ক্যান্ডেল
+    description: |-
+      সাদা স্টিয়ারিন ইমার্জেন্সি ক্যান্ডেল
+
+      প্রতিটি প্যাকে থাকে ১০টি স্টিক
+
+      প্রিমিয়াম মানের স্টিয়ারিন দিয়ে তৈরি
+
+      পরিবেশবান্ধব, বায়োডিগ্রেডেবল এবং ধোঁয়াহীন
+
+      ঘরের ভিতরে ব্যবহার নিরাপদ, খুব সামান্য গলে ও অল্প ধোঁয়া উৎপন্ন করে
+
+      দীর্ঘস্থায়ী, প্রতিটি স্টিক জ্বলে প্রায় ৪৫ মিনিট
+
+      সাশ্রয়ী ও নির্ভরযোগ্য
+
+      বিদ্যুৎ বিভ্রাট, ধর্মীয় অনুষ্ঠান, মেডিটেশন, ইমার্জেন্সি কিট এবং দৈনন্দিন গৃহস্থালী ব্যবহারের জন্য আদর্শ
+
+      উপাদান:
+
+      ১০০% উচ্চমানের স্টিয়ারিন
+
+      আকার:
+
+      উচ্চতা: ১৫ সেমি
+
+      ব্যাস: ১ সেমি
+
+      প্যাকেজিং:
+
+      পরিবেশবান্ধব প্লাস্টিক র‍্যাপে সুরক্ষিতভাবে মোড়ানো (চাহিদা অনুযায়ী খোলা যাবে)
+
+      সংরক্ষণ ও বহনে সহজ
+
+      সার্টিফিকেশন ও ইকো-লেবেল:
+
+      বায়োডিগ্রেডেবল এবং পুনর্ব্যবহারযোগ্য উপাদান
+
+      হালাল সার্টিফায়েড
+
+      পরিবেশবান্ধব উৎপাদন
+
+      কেন আমাদের মোমবাতি বেছে নেবেন?
+      সাধারণ সুপারমার্কেট মোমবাতির বিপরীতে, Souvenirlilin.id মোমবাতি তৈরি হয় খাঁটি স্টিয়ারিন দিয়ে, যা দেয় আরও পরিষ্কার, দীর্ঘস্থায়ী এবং সমান জ্বলা। এগুলো অতিরিক্ত গলে না, ঘরে ব্যবহারে নিরাপদ এবং প্রয়োজনে নির্ভরযোগ্য আলো প্রদান করে।
+
+      Million Candles সম্পর্কে
+      ২০০৭ সাল থেকে, Million Candles ইন্দোনেশিয়ার যোগ্যাকার্তায় যত্ন ও নিষ্ঠার সাথে মোমবাতি তৈরি করে আসছে। এক দশকেরও বেশি সময় ধরে গৃহস্থালীর আস্থাভাজন হিসেবে, আমরা আপনাদের কাছে নিয়ে আসছি উচ্চমানের মোমবাতি, যা একত্রিত করে ব্যবহারিকতা, নিরাপত্তা এবং সাশ্রয়ীতা।
+
+      ✨ আজই কার্টে যোগ করুন এবং অনুভব করুন Souvenirlilin.id মোমবাতির উষ্ণতা, নির্ভরযোগ্যতা এবং গুণমান।
+  de:
+    name: Weiße Stearin-Notkerze
+    description: |-
+      Weiße Stearin-Notkerze
+      - Enthält 10 Stäbchen pro Packung
+      - Hergestellt aus hochwertigem Stearin
+      - Umweltfreundlich, biologisch abbaubar und rauchfrei
+      - Sicher für den Innenbereich, tropft nur minimal und erzeugt sehr wenig Rauch
+      - Langanhaltend, brennt bis zu 45 Minuten pro Stäbchen
+      - Preiswert und zuverlässig
+      - Ideal bei Stromausfällen, religiösen Zeremonien, Meditation, Notfallsets und für den täglichen Gebrauch im Haushalt
+
+      Material:
+      - 100 % hochwertiges Stearin
+
+      Größe:
+      - Höhe: 15 cm
+      - Durchmesser: 1 cm
+
+      Verpackung:
+      - Sicher verpackt in umweltfreundlicher Kunststofffolie (auf Wunsch entfernbar)
+
+      Einfach zu lagern und zu transportieren
+
+      Zertifizierungen & Umweltlabels:
+      - Biologisch abbaubares und recycelbares Material
+      - Halal-zertifiziert
+      - Umweltbewusste Produktion
+
+      Warum unsere Kerzen wählen?
+      Im Gegensatz zu gewöhnlichen Supermarkt-Kerzen bestehen die Kerzen von Souvenirlilin.id aus reinem Stearin. Dadurch brennen sie sauberer, länger und gleichmäßiger. Sie tropfen nicht übermäßig, sind sicher für den Innenbereich und sorgen jederzeit für zuverlässiges Licht.
+
+      Über Million Candles
+      Seit 2007 stellt Million Candles mit Sorgfalt und Hingabe Kerzen in Yogyakarta, Indonesien, her. Seit über einem Jahrzehnt vertrauen Haushalte auf unsere hochwertigen Kerzen, die Funktionalität, Sicherheit und Erschwinglichkeit vereinen.
+
+      ✨ Legen Sie sie noch heute in Ihren Warenkorb und erleben Sie die Wärme, Zuverlässigkeit und Qualität der Souvenirlilin.id-Kerzen.
+  en:
+    description: |-
+      White Stearin Emergency Candle
+      - Contains 10 sticks per pack
+      - Made from premium-quality stearin
+      - Eco-friendly, biodegradable, and smoke-free
+      - Safe for indoor use, minimal dripping, produces very little smoke
+      - Long-lasting, burns up to 45 minutes per stick
+      - Affordable and reliable
+      - Ideal for power outages, religious ceremonies, meditation, emergency kits, and daily household use
+
+      Material:
+      - 100% high-quality stearin
+
+      Size:
+      - Height: 15 cm
+      - Diameter: 1 cm
+
+      Packaging:
+      - Securely packed in eco-friendly plastic wrap (removable upon request)
+      - Easy to store and carry
+
+      Certifications & Eco-Labels:
+      - Biodegradable and recyclable material
+      - Halal certified
+      - Environmentally responsible production
+
+      Why Choose Our Candles?
+      Unlike generic supermarket candles, Souvenirlilin.id candles are made from pure stearin, giving them a cleaner, longer, and more consistent burn. They do not drip excessively, are safe for indoor use, and provide reliable light whenever you need it most.
+
+      About Million Candles
+      Since 2007, Million Candles has been crafting candles with care and dedication in Yogyakarta, Indonesia. Trusted by households for over a decade, we continue to bring you high-quality candles that combine functionality, safety, and affordability.
+
+      ✨ Add them to your cart today and experience the warmth, reliability, and quality of Souvenirlilin.id candles.
+  es:
+    name: Vela de Emergencia de Estearina Blanca
+    description: |-
+      Vela de Emergencia de Estearina Blanca
+
+      Contiene 10 varillas por paquete
+
+      Elaborada con estearina de alta calidad
+
+      Ecológica, biodegradable y sin humo
+
+      Segura para uso en interiores, goteo mínimo y muy poca emisión de humo
+
+      De larga duración, cada varilla arde hasta 45 minutos
+
+      Económica y confiable
+
+      Ideal para cortes de electricidad, ceremonias religiosas, meditación, kits de emergencia y uso doméstico diario
+
+      Material:
+
+      100 % estearina de alta calidad
+
+      Tamaño:
+
+      Altura: 15 cm
+
+      Diámetro: 1 cm
+
+      Empaque:
+
+      Empaquetada de forma segura en envoltura plástica ecológica (removible a solicitud)
+
+      Fácil de almacenar y transportar
+
+      Certificaciones y etiquetas ecológicas:
+
+      Material biodegradable y reciclable
+
+      Certificación Halal
+
+      Producción responsable con el medio ambiente
+
+      ¿Por qué elegir nuestras velas?
+      A diferencia de las velas genéricas de supermercado, las velas de Souvenirlilin.id están hechas de estearina pura, lo que les da una combustión más limpia, duradera y constante. No gotean en exceso, son seguras para uso en interiores y proporcionan luz confiable cuando más la necesitas.
+
+      Acerca de Million Candles
+      Desde 2007, Million Candles fabrica velas con dedicación y cuidado en Yogyakarta, Indonesia. Con la confianza de los hogares por más de una década, seguimos ofreciendo velas de alta calidad que combinan funcionalidad, seguridad y precio accesible.
+
+      ✨ Agrégalas a tu carrito hoy mismo y experimenta la calidez, confiabilidad y calidad de las velas de Souvenirlilin.id.
+  fr:
+    name: Bougie d’Urgence en Stéarine Blanche
+    description: |-
+      Bougie d’Urgence en Stéarine Blanche
+      - Contient 10 bâtonnets par paquet
+      - Fabriquée à partir de stéarine de qualité supérieure
+      - Écologique, biodégradable et sans fumée
+      - Sûre pour une utilisation en intérieur, coule très peu et dégage très peu de fumée
+      - Longue durée, brûle jusqu’à 45 minutes par bâtonnet
+      - Abordable et fiable
+      - Idéale pour les pannes de courant, les cérémonies religieuses, la méditation, les kits d’urgence et l’usage domestique quotidien
+
+      Matériau :
+      - 100 % stéarine de haute qualité
+
+      Dimensions :
+      - Hauteur : 15 cm
+      - Diamètre : 1 cm
+
+      Emballage :
+      - Emballée soigneusement dans un film plastique écologique (amovible sur demande)
+      - Facile à ranger et à transporter
+
+      Certifications & Labels Écologiques :
+      - Matériau biodégradable et recyclable
+      - Certifiée Halal
+
+      Production respectueuse de l’environnement
+
+      Pourquoi choisir nos bougies ?
+      Contrairement aux bougies génériques de supermarché, les bougies Souvenirlilin.id sont fabriquées en stéarine pure, offrant une combustion plus propre, plus longue et plus régulière. Elles ne coulent pas excessivement, sont sûres à l’intérieur et fournissent une lumière fiable à tout moment.
+
+      À propos de Million Candles
+      Depuis 2007, Million Candles fabrique des bougies avec soin et dévouement à Yogyakarta, en Indonésie. Appréciées par les foyers depuis plus d’une décennie, nous continuons à vous offrir des bougies de haute qualité alliant fonctionnalité, sécurité et prix abordable.
+
+      ✨ Ajoutez-les à votre panier dès aujourd’hui et découvrez la chaleur, la fiabilité et la qualité des bougies Souvenirlilin.id.
+  hi:
+    name: हमारे बारे में - Million Candles
+    description: |-
+      हमारे बारे में - Million Candles
+
+      विवरण (Description):
+
+      Million Candles, योग्यता और रचनात्मकता से भरपूर इंडोनेशिया के योग्‍यकार्ता से आने वाली एक मोमबत्ती कंपनी। 2007 से, हम उच्च गुणवत्ता वाली सजावटी और विशेष अवसरों की मोमबत्तियाँ प्रदान कर रहे हैं।
+
+      टैग्स (Tags):
+
+      मोमबत्ती कंपनी, सजावटी मोमबत्तियाँ, इंडोनेशियाई मोमबत्तियाँ, Souvenir मोमबत्तियाँ, Million Candles, योग्‍यकार्ता मोमबत्तियाँ, हस्तनिर्मित मोमबत्ती, मोमबत्ती सप्लायर, मोमबत्ती थोक
+
+      पेज कंटेंट:
+      Million Candles के बारे में
+
+      Million Candles एक मोमबत्ती कंपनी है जिसकी स्थापना 2007 में योग्‍यकार्ता, इंडोनेशिया में हुई। हम सुंदर डिज़ाइन और उच्च गुणवत्ता वाली मोमबत्तियों के निर्माण पर ध्यान केंद्रित करते हैं, जो न केवल रोशनी का स्रोत हैं बल्कि कला और सजावट का भी प्रतीक हैं।
+
+      हमारा मिशन
+
+      हमारा उद्देश्य है ग्राहकों को ऐसी मोमबत्तियाँ प्रदान करना जो विशेष क्षणों को और भी यादगार बना दें। चाहे शादी हो, धार्मिक अवसर, ध्यान, या घर की सजावट – Million Candles हमेशा आपके साथ है।
+
+      हमारी खासियतें
+
+      अनोखे और रचनात्मक डिज़ाइन
+
+      उच्च गुणवत्ता वाली सामग्री
+
+      सजावटी और Souvenir मोमबत्तियों में विशेषज्ञता
+
+      थोक और रिटेल दोनों विकल्प उपलब्ध
+
+      क्यों चुनें Million Candles?
+
+      क्योंकि हम केवल मोमबत्तियाँ नहीं बनाते, हम अनुभव बनाते हैं। हमारी हर मोमबत्ती में परंपरा, गुणवत्ता और आधुनिक स्पर्श का मेल है।
+  ja:
+    name: ホワイトステアリン緊急用キャンドル
+    description: |-
+      ホワイトステアリン緊急用キャンドル
+
+      1パックに10本入り
+
+      高品質ステアリンを使用
+
+      エコフレンドリー、⽣分解性、無煙
+
+      室内使用に安全、ほとんど垂れず、煙もごくわずか
+
+      長持ちで、1本あたり最長45分燃焼
+
+      手頃な価格で信頼性抜群
+
+      停電時、宗教儀式、瞑想、非常用キット、日常家庭用に最適
+
+      素材：
+
+      100％高品質ステアリン
+
+      サイズ：
+
+      高さ：15 cm
+
+      直径：1 cm
+
+      パッケージ：
+
+      環境に優しいプラスチックラップで安全に包装（要望により取り外し可能）
+
+      保管や持ち運びが簡単
+
+      認証・エコラベル：
+
+      生分解性かつリサイクル可能な素材
+
+      ハラール認証取得
+
+      環境に配慮した生産
+
+      なぜ当社のキャンドルを選ぶべきか？
+      一般的なスーパーのキャンドルとは異なり、Souvenirlilin.id のキャンドルは純粋なステアリンで作られているため、よりクリーンで長時間、そして均一に燃焼します。過度に垂れることがなく、室内でも安全に使え、必要なときに確実な光を提供します。
+
+      Million Candles について
+      2007年から、Million Candles はインドネシア・ジョグジャカルタで心を込めてキャンドルを製造しています。10年以上にわたり家庭から信頼され続け、機能性・安全性・手頃な価格を兼ね備えた高品質キャンドルをお届けしています。
+
+      ✨ 今すぐカートに追加して、Souvenirlilin.id キャンドルの暖かさ、信頼性、そして品質をぜひ体験してください。
+  kr:
+    name: 화이트 스테아린 비상용 양초
+    description: |-
+      화이트 스테아린 비상용 양초
+
+      1팩에 10개입
+
+      프리미엄급 스테아린으로 제작
+
+      친환경적, 생분해 가능, 무연(無煙)
+
+      실내 사용 안전, 최소한의 촉(초왁스) 흘림, 매우 적은 연기 발생
+
+      장시간 지속, 양초 1개당 최대 45분 연소
+
+      합리적인 가격과 높은 신뢰성
+
+      정전 시, 종교 의식, 명상, 비상 키트, 일상 가정용으로 이상적
+
+      재료:
+
+      100% 고품질 스테아린
+
+      크기:
+
+      높이: 15cm
+
+      지름: 1cm
+
+      포장:
+
+      친환경 비닐 포장으로 안전하게 밀봉 (요청 시 제거 가능)
+
+      보관 및 휴대 간편
+
+      인증 & 친환경 라벨:
+
+      생분해 및 재활용 가능한 소재
+
+      할랄 인증
+
+      환경 친화적 생산
+
+      왜 저희 양초를 선택해야 할까요?
+      일반 슈퍼마켓 양초와 달리, Souvenirlilin.id 양초는 순수 스테아린으로 제작되어 더 깨끗하고 오래 지속되며 일정하게 연소합니다. 과도하게 흘러내리지 않으며, 실내에서도 안전하고 필요할 때마다 안정적인 빛을 제공합니다.
+
+      Million Candles 소개
+      2007년부터 Million Candles는 인도네시아 욕야카르타에서 정성껏 양초를 제작해 왔습니다. 10년 넘게 가정에서 신뢰받으며, 기능성·안전성·합리적인 가격을 모두 갖춘 고품질 양초를 제공하고 있습니다.
+
+      ✨ 지금 바로 장바구니에 담고, Souvenirlilin.id 양초의 따뜻함, 신뢰성, 품질을 경험해 보세요.
+  ms:
+    name: Lilin Kecemasan Stearin Putih
+    description: |-
+      Lilin Kecemasan Stearin Putih
+
+      Mengandungi 10 batang setiap pek
+
+      Diperbuat daripada stearin berkualiti premium
+
+      Mesra alam, boleh terbiodegradasi, dan bebas asap
+
+      Selamat digunakan di dalam rumah, tidak banyak menitis, menghasilkan asap yang sangat sedikit
+
+      Tahan lama, setiap batang boleh menyala sehingga 45 minit
+
+      Mampu milik dan boleh dipercayai
+
+      Sesuai untuk gangguan elektrik, upacara keagamaan, meditasi, kit kecemasan, dan kegunaan harian di rumah
+
+      Bahan:
+
+      100% stearin berkualiti tinggi
+
+      Saiz:
+
+      Tinggi: 15 cm
+
+      Diameter: 1 cm
+
+      Pembungkusan:
+
+      Dibungkus dengan kemas menggunakan plastik mesra alam (boleh ditanggalkan atas permintaan)
+
+      Mudah disimpan dan dibawa
+
+      Pensijilan & Label Eko:
+
+      Bahan boleh terbiodegradasi dan dikitar semula
+
+      Disahkan Halal
+
+      Pengeluaran yang bertanggungjawab terhadap alam sekitar
+
+      Mengapa pilih lilin kami?
+      Berbeza dengan lilin pasar raya biasa, lilin Souvenirlilin.id diperbuat daripada stearin tulen, menjadikannya lebih bersih, tahan lama, dan menyala secara konsisten. Ia tidak mudah menitis, selamat digunakan di dalam rumah, dan memberikan cahaya yang boleh dipercayai pada bila-bila masa diperlukan.
+
+      Tentang Million Candles
+      Sejak tahun 2007, Million Candles telah menghasilkan lilin dengan penuh teliti dan dedikasi di Yogyakarta, Indonesia. Dipercayai oleh isi rumah lebih daripada sedekad, kami terus membawakan lilin berkualiti tinggi yang menggabungkan fungsi, keselamatan, dan harga yang berpatutan.
+
+      ✨ Tambahkan ke troli anda hari ini dan alami kehangatan, kebolehpercayaan, dan kualiti lilin Souvenirlilin.id.
+  pt:
+    name: Vela de Emergência de Estearina Branca
+    description: |-
+      Vela de Emergência de Estearina Branca
+
+      Contém 10 unidades por embalagem
+
+      Produzida com estearina de alta qualidade
+
+      Ecológica, biodegradável e sem fumaça
+
+      Segura para uso em ambientes internos, com mínimo gotejamento e quase nenhuma fumaça
+
+      Longa duração, cada unidade queima por até 45 minutos
+
+      Acessível e confiável
+
+      Ideal para quedas de energia, cerimônias religiosas, meditação, kits de emergência e uso doméstico diário
+
+      Material:
+
+      100% estearina de alta qualidade
+
+      Tamanho:
+
+      Altura: 15 cm
+
+      Diâmetro: 1 cm
+
+      Embalagem:
+
+      Embalada de forma segura em plástico ecológico (removível sob pedido)
+
+      Fácil de armazenar e transportar
+
+      Certificações & Selos Ecológicos:
+
+      Material biodegradável e reciclável
+
+      Certificada Halal
+
+      Produção ambientalmente responsável
+
+      Por que escolher nossas velas?
+      Ao contrário das velas comuns de supermercado, as velas da Souvenirlilin.id são feitas de estearina pura, proporcionando uma queima mais limpa, duradoura e uniforme. Elas não pingam em excesso, são seguras para uso em ambientes internos e fornecem luz confiável sempre que você precisar.
+
+      Sobre a Million Candles
+      Desde 2007, a Million Candles fabrica velas com cuidado e dedicação em Yogyakarta, Indonésia. Confiável por lares há mais de uma década, continuamos a oferecer velas de alta qualidade que combinam funcionalidade, segurança e preço acessível.
+
+      ✨ Adicione ao seu carrinho hoje mesmo e experimente o calor, a confiabilidade e a qualidade das velas Souvenirlilin.id.
+  ru:
+    name: Белая стеариновая аварийная свеча
+    description: |-
+      Белая стеариновая аварийная свеча
+
+      В упаковке 10 свечей
+
+      Изготовлена из высококачественного стеарина
+
+      Экологичная, биоразлагаемая и бездымная
+
+      Безопасна для использования в помещении, почти не капает, выделяет минимальное количество дыма
+
+      Долгого горения — до 45 минут на одну свечу
+
+      Доступная и надежная
+
+      Идеально подходит для отключений электричества, религиозных церемоний, медитации, аварийных наборов и повседневного использования в быту
+
+      Материал:
+
+      100% стеарин высокого качества
+
+      Размер:
+
+      Высота: 15 см
+
+      Диаметр: 1 см
+
+      Упаковка:
+
+      Надежно упакована в экологичную пластиковую пленку (по желанию может быть удалена)
+
+      Удобна для хранения и переноски
+
+      Сертификаты и эко-маркировка:
+
+      Биоразлагаемый и перерабатываемый материал
+
+      Халяль-сертификат
+
+      Экологически ответственное производство
+
+      Почему выбирают наши свечи?
+      В отличие от обычных магазинных свечей, свечи Souvenirlilin.id изготовлены из чистого стеарина, благодаря чему они горят чище, дольше и равномернее. Они не излишне капают, безопасны для использования в помещении и обеспечивают надежный свет в любой ситуации.
+
+      О компании Million Candles
+      С 2007 года компания Million Candles с заботой и вниманием производит свечи в Джокьякарте (Индонезия). Уже более десяти лет нам доверяют семьи, потому что мы предлагаем качественные свечи, сочетающие функциональность, безопасность и доступность.
+
+      ✨ Добавьте их в корзину уже сегодня и ощутите тепло, надежность и качество свечей Souvenirlilin.id.
+  th:
+    name: เทียนฉุกเฉินสเตียรินสีขาว
+    description: |-
+      เทียนฉุกเฉินสเตียรินสีขาว
+
+      1 แพ็กบรรจุ 10 แท่ง
+
+      ผลิตจากสเตียรินคุณภาพพรีเมียม
+
+      เป็นมิตรต่อสิ่งแวดล้อม ย่อยสลายได้ และไร้ควัน
+
+      ปลอดภัยสำหรับการใช้งานในร่ม ไม่หยดมาก และมีควันน้อยมาก
+
+      ติดทนนาน แต่ละแท่งสามารถจุดได้นานสูงสุด 45 นาที
+
+      ราคาประหยัดและเชื่อถือได้
+
+      เหมาะสำหรับเวลาที่ไฟดับ พิธีทางศาสนา การทำสมาธิ ชุดฉุกเฉิน และการใช้งานในครัวเรือนประจำวัน
+
+      วัสดุ:
+
+      สเตียรินคุณภาพสูง 100%
+
+      ขนาด:
+
+      ความสูง: 15 ซม.
+
+      เส้นผ่านศูนย์กลาง: 1 ซม.
+
+      บรรจุภัณฑ์:
+
+      บรรจุอย่างปลอดภัยด้วยพลาสติกที่เป็นมิตรต่อสิ่งแวดล้อม (สามารถถอดออกได้ตามความต้องการ)
+
+      จัดเก็บและพกพาสะดวก
+
+      การรับรองและฉลากสิ่งแวดล้อม:
+
+      วัสดุย่อยสลายได้และรีไซเคิลได้
+
+      ได้รับการรับรองฮาลาล
+
+      การผลิตที่ใส่ใจสิ่งแวดล้อม
+
+      ทำไมต้องเลือกเทียนของเรา?
+      แตกต่างจากเทียนทั่วไปตามซูเปอร์มาร์เก็ต เทียนของ Souvenirlilin.id ผลิตจากสเตียรินบริสุทธิ์ ทำให้เผาไหม้ได้สะอาดกว่า ติดทนนานกว่า และสม่ำเสมอกว่า ไม่หยดมากเกินไป ปลอดภัยต่อการใช้งานในร่ม และให้แสงสว่างที่เชื่อถือได้ทุกครั้งที่คุณต้องการ
+
+      เกี่ยวกับ Million Candles
+      ตั้งแต่ปี 2007 Million Candles ได้ผลิตเทียนด้วยความใส่ใจและทุ่มเทที่เมืองยอกยาการ์ตา ประเทศอินโดนีเซีย ได้รับความไว้วางใจจากครอบครัวเรือนมานานกว่าทศวรรษ เรานำเสนอเทียนคุณภาพสูงที่ผสมผสานการใช้งาน ความปลอดภัย และความคุ้มค่าเข้าด้วยกัน
+
+      ✨ เพิ่มลงในตะกร้าของคุณวันนี้ แล้วสัมผัสถึงความอบอุ่น ความเชื่อถือได้ และคุณภาพของเทียน Souvenirlilin.id
+  vi:
+    name: Về Chúng Tôi - Million Candles
+    description: |-
+      Tiêu đề:
+
+      Về Chúng Tôi - Million Candles
+
+      Mô tả (Description):
+
+      Million Candles là một công ty nến đến từ Yogyakarta, Indonesia, được biết đến với sự sáng tạo và chất lượng cao. Từ năm 2007, chúng tôi đã cung cấp các loại nến trang trí và nến cho những dịp đặc biệt.
+
+      Thẻ (Tags):
+
+      công ty nến, nến trang trí, nến Indonesia, nến quà tặng, Million Candles, nến Yogyakarta, nến thủ công, nhà cung cấp nến, nến bán sỉ
+
+      Nội dung Trang:
+      Giới thiệu về Million Candles
+
+      Million Candles được thành lập năm 2007 tại Yogyakarta, Indonesia. Chúng tôi tập trung vào việc sản xuất những cây nến có thiết kế đẹp mắt và chất lượng cao, không chỉ mang lại ánh sáng mà còn là một tác phẩm nghệ thuật và trang trí.
+
+      Sứ mệnh của chúng tôi
+
+      Sứ mệnh của chúng tôi là mang đến cho khách hàng những sản phẩm nến giúp làm cho các khoảnh khắc đặc biệt trở nên đáng nhớ hơn. Dù là đám cưới, lễ tôn giáo, thiền định hay trang trí nhà cửa – Million Candles luôn đồng hành cùng bạn.
+
+      Điểm mạnh của chúng tôi
+
+      Thiết kế độc đáo và sáng tạo
+
+      Nguyên liệu chất lượng cao
+
+      Chuyên về nến trang trí và nến quà tặng
+
+      Cung cấp cả bán buôn và bán lẻ
+
+      Tại sao chọn Million Candles?
+
+      Bởi vì chúng tôi không chỉ làm nến, chúng tôi tạo nên trải nghiệm. Mỗi sản phẩm nến đều chứa đựng sự kết hợp giữa truyền thống, chất lượng và nét hiện đại.
+  zh:
+    name: 白色硬脂酸应急蜡烛
+    description: |-
+      白色硬脂酸应急蜡烛
+      每包含 10 根
+
+      采用优质硬脂酸制作
+
+      环保、可降解、无烟
+
+      室内使用安全，几乎不滴蜡，烟雾极少
+
+      持久耐烧，每根可燃烧长达 45 分钟
+
+      经济实惠，可靠耐用
+
+      非常适合停电、宗教仪式、冥想、应急套装及日常家用
+
+      材质：
+
+      100% 高品质硬脂酸
+
+      尺寸：
+
+      高度：15 厘米
+
+      直径：1 厘米
+
+      包装：
+
+      使用环保塑料膜安全封装（可根据需求拆除）
+
+      易于存放和携带
+
+      认证与环保标签：
+
+      可降解且可回收材料
+
+      清真认证
+
+      环保责任生产
+
+      为什么选择我们的蜡烛？
+      与超市里常见的普通蜡烛不同，Souvenirlilin.id 的蜡烛采用纯硬脂酸制成，燃烧更清洁、更持久、更稳定。几乎不滴蜡，室内使用安全，并在您最需要时提供可靠的光源。
+
+      关于 Million Candles
+      自 2007 年以来，Million Candles 一直在印度尼西亚日惹用心制作蜡烛。十多年来深受家庭信赖，我们持续为您带来兼具实用性、安全性和高性价比的优质蜡烛。
+
+      ✨ 立即加入购物车，体验 Souvenirlilin.id 蜡烛的温暖、可靠与品质。

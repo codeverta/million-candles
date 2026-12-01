@@ -1,0 +1,50 @@
+---
+// FAQ: tiap h2 di faq.md = satu pertanyaan (accordion <details>, jawaban
+// tetap ada di HTML). Port dari pages/faq.tsx.
+import Site from "../../layouts/Site.astro";
+import { loadDocument } from "../../lib/documents";
+import { allLocalePaths, type Locale } from "../../i18n";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+const { meta, faqs } = await loadDocument(locale, "faq");
+---
+
+<Site
+  locale={locale}
+  path="/faq"
+  title={meta.title || "FAQ"}
+  description={meta.description || "Frequently Asked Questions"}
+>
+  <div class="bg-white">
+    <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+      <div class="lg:grid lg:grid-cols-3 lg:gap-8">
+        <div>
+          <h2 class="text-3xl font-extrabold text-gray-900">Frequently asked questions</h2>
+          <p class="mt-4 text-lg text-gray-500">
+            Can't find the answer you're looking for? Contact our{" "}
+            <a href="mailto:support@example.com" class="font-medium text-blue-600 hover:text-blue-500">customer support</a>{" "}
+            team.
+          </p>
+        </div>
+        <div class="mt-12 lg:col-span-2 lg:mt-0">
+          {
+            faqs.map((faq) => (
+              <details class="group border-b border-gray-200 py-4">
+                <summary class="flex w-full cursor-pointer list-none items-center justify-between text-start">
+                  <h3 class="text-lg font-medium text-gray-900" set:html={faq.question} />
+                  <span class="ms-6 shrink-0 text-gray-500 transition group-open:rotate-180" aria-hidden="true">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </span>
+                </summary>
+                <div class="prose prose-blue mt-2" set:html={faq.answer} />
+              </details>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</Site>

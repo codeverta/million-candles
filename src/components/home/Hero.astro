@@ -1,0 +1,149 @@
+---
+// Port dari components/Hero.tsx. framer-motion diganti animasi CSS, carousel
+// pakai skrip kecil. Slide pertama = gambar LCP.
+import { Picture } from "astro:assets";
+import { localizedPath, useTranslations, type Locale } from "../../i18n";
+import tlPutih7 from "../../../public/Million-Candles/Lilin TL Putih/7.webp";
+import tlPutih8 from "../../../public/Million-Candles/Lilin TL Putih/8.webp";
+import tlPutih9 from "../../../public/Million-Candles/Lilin TL Putih/9.webp";
+import image from "../../../public/Million-Candles/image.webp";
+import imageCopy from "../../../public/Million-Candles/image copy.webp";
+import imageCopy2 from "../../../public/Million-Candles/image copy 2.webp";
+import imageCopy3 from "../../../public/Million-Candles/image copy 3.webp";
+import { ADDRESS_LINE, whatsappLink } from "../../site";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale);
+
+// Foto dioptimasi astro:assets (srcset AVIF/WebP), ukuran ikut file asli.
+const slides = [tlPutih7, imageCopy3, tlPutih8, imageCopy, image, imageCopy2, imageCopy3, tlPutih9];
+const arrow = "absolute top-1/2 -translate-y-1/2 rounded-full bg-white/80 p-2 text-gray-800 shadow-lg transition hover:scale-110 hover:bg-white";
+---
+
+<section class="overflow-hidden bg-white">
+  <div class="mx-auto max-w-screen-xl px-4 py-8 lg:px-12 lg:py-16">
+    <div class="mb-8 text-center">
+      <a
+        href={localizedPath("/address", locale)}
+        aria-label="Alamat Kami"
+        class="inline-flex items-center rounded-full bg-gray-100 py-1 pe-4 ps-1 text-sm text-gray-700 hover:bg-gray-200"
+      >
+        <span class="me-3 rounded-full bg-blue-600 px-4 py-1.5 text-xs text-white">{t("menu.address")}</span>
+        <span class="text-sm font-medium">{ADDRESS_LINE}</span>
+        <svg class="ms-2 h-5 w-5 rtl:rotate-180" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+          <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+        </svg>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-12">
+      <div class="order-2 text-center lg:order-1 lg:text-start">
+        <h1 class="mb-4 text-4xl font-extrabold leading-none tracking-tight text-gray-900 md:text-5xl lg:text-6xl">
+          {t("tagline.local_producer")}{" "}<br />{t("tagline.national_scale")}
+        </h1>
+        <p class="mb-8 text-lg font-normal text-gray-600 lg:text-xl">{t("description")}</p>
+        <div class="flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
+          <a
+            href={localizedPath("/cara-order", locale)}
+            class="inline-flex w-full items-center justify-center rounded-lg bg-green-700 px-5 py-3 text-center text-base font-medium text-white hover:bg-green-800 focus:ring-4 focus:ring-green-300 md:w-auto"
+          >
+            {t("how_to_order_candles")}
+            <svg class="-me-1 ms-2 h-5 w-5 rtl:rotate-180" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+              <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+            </svg>
+          </a>
+          <a
+            href={whatsappLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-wa-placement="hero"
+            class="inline-flex w-full items-center justify-center rounded-lg border border-gray-300 px-5 py-3 text-center text-base font-medium text-gray-900 hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 md:w-auto"
+          >
+            <svg class="-ms-1 me-2 h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Whatsapp
+          </a>
+        </div>
+      </div>
+
+      <div class="relative order-1 lg:order-2" data-carousel>
+        <div class="relative h-80 w-full overflow-hidden rounded-2xl shadow-2xl md:h-96 lg:h-[500px]" dir="ltr">
+          {
+            slides.map((s, i) => (
+              <div
+                data-slide
+                class:list={["absolute inset-0 transition-opacity duration-500", i === 0 ? "opacity-100" : "opacity-0"]}
+                aria-hidden={i === 0 ? undefined : "true"}
+              >
+                <Picture
+                  src={s}
+                  formats={["avif", "webp"]}
+                  fallbackFormat="webp"
+                  widths={[480, 800, 1200]}
+                  sizes="(min-width: 1024px) 50vw, 100vw"
+                  alt="Premium Pillar Candle"
+                  class="h-full w-full object-cover"
+                  loading={i === 0 ? "eager" : "lazy"}
+                  fetchpriority={i === 0 ? "high" : undefined}
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
+              </div>
+            ))
+          }
+          <button type="button" data-prev class:list={[arrow, "left-4"]} aria-label="Previous slide">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+          </button>
+          <button type="button" data-next class:list={[arrow, "right-4"]} aria-label="Next slide">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+          </button>
+          <div class="absolute bottom-4 left-1/2 flex -translate-x-1/2 gap-2">
+            {
+              slides.map((_, i) => (
+                <button
+                  type="button"
+                  data-dot={i}
+                  class:list={["h-3 w-3 rounded-full transition", i === 0 ? "scale-110 bg-white" : "bg-white/50 hover:bg-white/80"]}
+                  aria-label={`Go to slide ${i + 1}`}
+                />
+              ))
+            }
+          </div>
+        </div>
+        <div class="absolute -end-4 -top-4 h-24 w-24 rounded-full bg-green-500/10 blur-xl" aria-hidden="true"></div>
+        <div class="absolute -bottom-4 -start-4 h-32 w-32 rounded-full bg-blue-500/10 blur-xl" aria-hidden="true"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const root = document.querySelector<HTMLElement>("[data-carousel]");
+  if (root) {
+    const slides = [...root.querySelectorAll<HTMLElement>("[data-slide]")];
+    const dots = [...root.querySelectorAll<HTMLElement>("[data-dot]")];
+    let current = 0;
+    const show = (n: number) => {
+      current = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => {
+        s.classList.toggle("opacity-100", i === current);
+        s.classList.toggle("opacity-0", i !== current);
+        s.setAttribute("aria-hidden", String(i !== current));
+      });
+      dots.forEach((d, i) => {
+        d.classList.toggle("scale-110", i === current);
+        d.classList.toggle("bg-white", i === current);
+        d.classList.toggle("bg-white/50", i !== current);
+      });
+    };
+    root.querySelector("[data-prev]")?.addEventListener("click", () => show(current - 1));
+    root.querySelector("[data-next]")?.addEventListener("click", () => show(current + 1));
+    dots.forEach((d, i) => d.addEventListener("click", () => show(i)));
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setInterval(() => show(current + 1), 4000);
+    }
+  }
+</script>

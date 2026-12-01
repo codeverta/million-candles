@@ -1,7 +1,6 @@
 ---
 title: "Tempat Jual Lilin Aromaterapi di Jogja: Dari Wewangian Menenangkan hingga Dekorasi Unik"
 date: "2025-04-20"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FV3kq1X85NIuiH4lhlsGrPpuaQjbG932lKdjWjHFe.png?alt=media"
 desc: "Temukan tempat jual lilin aromaterapi Jogja terbaik! Dari toko terdekat hingga pilihan online, nikmati wewangian menenangkan dan desain dekoratif yang memikat."
 tags: "lilin aromaterapi jogja, jual lilin aromaterapi terdekat, lilin aromaterapi terdekat"
 ---

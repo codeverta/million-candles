@@ -1,0 +1,32 @@
+# Big Small Candle
+# URL: /products/big-small-candle (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 3
+code: BCS
+price: 15000
+stock: 999
+images: []
+i18n:
+  id:
+    name: Big Small Candle
+    description: |-
+      Lilin Kristal Warna Warni Tinggi 11cm Diameter 6cm
+
+      - Tahan lama hingga 12 jam
+      - Desain elegan dengan tekstur marble
+      - Ramah lingkungan, terbuat dari stearin
+      - Tersedia dalam berbagai macam warna
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Ukuran:
+      - Tinggi: 11 cm
+      - Diameter: 6 cm
+      - Berat: 256 gram
+
+      Lilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 12 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!
+
+      *Sticker label dapat dilepas

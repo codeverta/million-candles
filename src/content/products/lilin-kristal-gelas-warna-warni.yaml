@@ -1,0 +1,668 @@
+# Lilin Kristal Gelas Warna-Warni
+# URL: /products/lilin-kristal-gelas-warna-warni (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 7
+code: GLS
+price: 7000
+stock: 100
+images:
+  - ../../assets/products/lilin-kristal-gelas-warna-warni/01.webp
+i18n:
+  id:
+    name: Lilin Kristal Gelas Warna-Warni
+    description: |-
+      Lilin Kristal Gelas Warna-Warni
+
+      Ukuran: Tinggi 6 cm | Diameter 5 cm
+
+      ✨ Fitur
+
+      Tahan lama hingga 1,5 jam
+
+      Desain elegan dengan tekstur marble
+
+      Ramah lingkungan, terbuat dari stearin
+
+      Tersedia dalam berbagai macam warna
+
+      🧾 Bahan
+
+      Stearin berkualitas tinggi
+
+      📏 Ukuran
+
+      Tinggi: 6 cm
+
+      Diameter: 5 cm
+
+      Berat: 180 gram
+
+      📌 Deskripsi
+
+      Lilin kristal dari Million Candles hadir dengan desain elegan dan daya tahan hingga 1,5 jam.
+      Cocok untuk mempercantik dekorasi ruangan atau menciptakan suasana yang tenang dan nyaman.
+      Terbuat dari stearin ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang dapat disesuaikan dengan kebutuhan Anda.
+
+      ✨ Tambahkan ke keranjang sekarang dan rasakan perbedaannya!
+
+      Sticker label dapat dilepas
+
+      Keywords:
+      lilin aromaterapi jogja, pabrik lilin, aromaterapi, jual stearin terdekat, million candles, jual lilin besar terdekat, toko stearin terdekat, logo lilin, aromaterapi toko lilin terdekat, soy wax, pabrik lilin terdekat
+  ar:
+    name: شمعة كريستال زجاجية ملونة
+    description: |-
+      شمعة كريستال زجاجية ملونة
+
+      الحجم: الارتفاع 6 سم | القطر 5 سم
+
+      ✨ المميزات
+
+      مدة احتراق طويلة تصل إلى 1.5 ساعة
+
+      تصميم أنيق بملمس رخامي
+
+      صديقة للبيئة، مصنوعة من شمع الستيارين عالي الجودة
+
+      متوفرة بمجموعة متنوعة من الألوان
+
+      🧾 المادة
+
+      ستارين ممتاز
+
+      📏 الأبعاد
+
+      الارتفاع: 6 سم
+
+      القطر: 5 سم
+
+      الوزن: 180 غ
+
+      📌 الوصف
+
+      تأتي شمعة الكريستال من Million Candles بتصميم أنيق ومدة احتراق تصل إلى 1.5 ساعة.
+      مثالية لإضفاء لمسة جمالية على ديكور منزلك أو لخلق جو هادئ ومريح.
+      مصنوعة من ستيارين صديق للبيئة، ومتوفرة بمجموعة واسعة من الألوان لتلبية احتياجاتك.
+
+      ✨ أضفها إلى سلة التسوق الآن واشعر بالفرق!
+
+      ملصق الاستيكر قابل للإزالة
+
+      الكلمات المفتاحية:
+      شمعة عطرية الرياض، شمعة عطرية جدة، شمعة عطرية مكة، شمعة عطرية الدمام، شمعة عطرية دبي، شمعة عطرية أبوظبي، شمعة عطرية الشارقة، شمعة عطرية الدوحة، شمعة عطرية الكويت، شمعة عطرية المنامة، شمعة عطرية مسقط، شمعة عطرية القاهرة، شمعة عطرية الإسكندرية، شمعة عطرية عمان (الأردن)، شمعة عطرية بيروت، شمعة عطرية طرابلس، شمعة عطرية تونس، شمعة عطرية الجزائر، شمعة عطرية الدار البيضاء، شمعة عطرية الرباط، شمعة عطرية صنعاء، شمعة عطرية الخرطوم
+  bn:
+    name: রঙিন ক্রিস্টাল গ্লাস মোমবাতি
+    description: |-
+      রঙিন ক্রিস্টাল গ্লাস মোমবাতি
+
+      আকার: উচ্চতা 6 সেমি | ব্যাস 5 সেমি
+
+      ✨ বৈশিষ্ট্য
+
+      দীর্ঘস্থায়ী জ্বলার সময় 1.5 ঘণ্টা পর্যন্ত
+
+      মার্বেল টেক্সচারের সাথে অভিজাত ডিজাইন
+
+      পরিবেশবান্ধব, উচ্চমানের স্টিয়ারিন দিয়ে তৈরি
+
+      বিভিন্ন রঙে পাওয়া যায়
+
+      🧾 উপাদান
+
+      প্রিমিয়াম মানের স্টিয়ারিন
+
+      📏 আকার
+
+      উচ্চতা: 6 সেমি
+
+      ব্যাস: 5 সেমি
+
+      ওজন: 180 গ্রাম
+
+      📌 পণ্যের বিবরণ
+
+      Million Candles এর ক্রিস্টাল গ্লাস মোমবাতি আভিজাত্যপূর্ণ ডিজাইন এবং 1.5 ঘণ্টা পর্যন্ত জ্বলার সময় সহ আসে।
+      এটি বাড়ির সাজসজ্জা সুন্দর করতে বা শান্ত ও আরামদায়ক পরিবেশ তৈরি করতে উপযুক্ত।
+      পরিবেশবান্ধব স্টিয়ারিন দিয়ে তৈরি এই মোমবাতিটি আপনার প্রয়োজন অনুযায়ী বিভিন্ন রঙে উপলব্ধ।
+
+      ✨ এখনই কার্টে যোগ করুন এবং পার্থক্য অনুভব করুন!
+
+      স্টিকার লেবেল খুলে ফেলা যাবে
+
+      কীওয়ার্ডস:
+      অ্যারোমাথেরাপি মোমবাতি ঢাকা, অ্যারোমাথেরাপি মোমবাতি চট্টগ্রাম, অ্যারোমাথেরাপি মোমবাতি সিলেট, অ্যারোমাথেরাপি মোমবাতি খুলনা, অ্যারোমাথেরাপি মোমবাতি রাজশাহী, অ্যারোমাথেরাপি মোমবাতি বরিশাল, অ্যারোমাথেরাপি মোমবাতি কুমিল্লা, অ্যারোমাথেরাপি মোমবাতি ময়মনসিংহ, অ্যারোমাথেরাপি মোমবাতি যশোর, অ্যারোমাথেরাপি মোমবাতি বগুড়া
+  de:
+    name: Bunte Kristall-Glas-Kerze
+    description: |-
+      Bunte Kristall-Glas-Kerze
+
+      Größe: Höhe 6 cm | Durchmesser 5 cm
+
+      ✨ Merkmale
+
+      Brenndauer bis zu 1,5 Stunden
+
+      Elegantes Design mit Marmor-Textur
+
+      Umweltfreundlich, hergestellt aus hochwertigem Stearin
+
+      Erhältlich in verschiedenen Farben
+
+      🧾 Material
+
+      Premium Stearin
+
+      📏 Maße
+
+      Höhe: 6 cm
+
+      Durchmesser: 5 cm
+
+      Gewicht: 180 g
+
+      📌 Produktbeschreibung
+
+      Die Kristall-Glas-Kerze von Million Candles überzeugt durch ein elegantes Design und eine Brenndauer von bis zu 1,5 Stunden.
+      Ideal, um Ihre Wohnräume zu verschönern oder eine ruhige und gemütliche Atmosphäre zu schaffen.
+      Hergestellt aus umweltfreundlichem Stearin, ist diese Kerze in verschiedenen Farben erhältlich, die zu Ihren Bedürfnissen passen.
+
+      ✨ Legen Sie sie jetzt in den Warenkorb und erleben Sie den Unterschied!
+
+      Sticker-Etikett ist abnehmbar
+
+      Keywords:
+      Aromatherapiekerze Berlin, Aromatherapiekerze Hamburg, Aromatherapiekerze München, Aromatherapiekerze Köln, Aromatherapiekerze Frankfurt, Aromatherapiekerze Stuttgart, Aromatherapiekerze Düsseldorf, Aromatherapiekerze Dortmund, Aromatherapiekerze Bremen, Aromatherapiekerze Leipzig
+  en:
+    name: Colorful Crystal Glass Candle
+    description: |-
+      Colorful Crystal Glass Candle
+
+      Size: Height 6 cm | Diameter 5 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 1.5 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from high-quality stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      Premium stearin
+
+      📏 Dimensions
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Weight: 180 g
+
+      📌 Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 1.5 hours.
+      Perfect for enhancing your room décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a wide range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Removable sticker label
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle London, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Toronto, aromatherapy candle Vancouver, aromatherapy candle Sydney, aromatherapy candle Melbourne, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Dubai, aromatherapy candle Abu Dhabi, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Hong Kong, aromatherapy candle Shanghai, aromatherapy candle Beijing, aromatherapy candle Mumbai, aromatherapy candle Delhi, aromatherapy candle Cape Town, aromatherapy candle Johannesburg, aromatherapy candle São Paulo, aromatherapy candle Mexico City
+  es:
+    name: Vela de Cristal de Vidrio de Colores
+    description: |-
+      Vela de Cristal de Vidrio de Colores
+
+      Tamaño: Altura 6 cm | Diámetro 5 cm
+
+      ✨ Características
+
+      Tiempo de combustión prolongado hasta 1,5 horas
+
+      Diseño elegante con textura de mármol
+
+      Ecológica, hecha de estearina de alta calidad
+
+      Disponible en una variedad de colores
+
+      🧾 Material
+
+      Estearina premium
+
+      📏 Dimensiones
+
+      Altura: 6 cm
+
+      Diámetro: 5 cm
+
+      Peso: 180 g
+
+      📌 Descripción
+
+      La vela de cristal de Million Candles combina un diseño elegante con un tiempo de combustión de hasta 1,5 horas.
+      Perfecta para embellecer la decoración de tu hogar o crear un ambiente tranquilo y acogedor.
+      Hecha de estearina ecológica, está disponible en una amplia gama de colores para adaptarse a tus necesidades.
+
+      ✨ ¡Agrégala a tu carrito ahora y siente la diferencia!
+
+      Etiqueta adhesiva removible
+
+      Palabras clave:
+      vela aromaterapia Madrid, vela aromaterapia Barcelona, vela aromaterapia Valencia, vela aromaterapia Sevilla, vela aromaterapia Zaragoza, vela aromaterapia Bilbao, vela aromaterapia Málaga, vela aromaterapia Murcia, vela aromaterapia Palma, vela aromaterapia Las Palmas, vela aromaterapia Bogotá, vela aromaterapia Medellín, vela aromaterapia Buenos Aires, vela aromaterapia Córdoba, vela aromaterapia Santiago, vela aromaterapia Lima, vela aromaterapia Quito, vela aromaterapia Ciudad de México, vela aromaterapia Guadalajara, vela aromaterapia Monterrey
+  fr:
+    name: Bougie Cristal en Verre Coloré
+    description: |-
+      Bougie Cristal en Verre Coloré
+
+      Taille : Hauteur 6 cm | Diamètre 5 cm
+
+      ✨ Caractéristiques
+
+      Temps de combustion long jusqu’à 1,5 heure
+
+      Design élégant avec une texture marbrée
+
+      Écologique, fabriquée en stéarine de haute qualité
+
+      Disponible en plusieurs couleurs
+
+      🧾 Matière
+
+      Stéarine premium
+
+      📏 Dimensions
+
+      Hauteur : 6 cm
+
+      Diamètre : 5 cm
+
+      Poids : 180 g
+
+      📌 Description
+
+      La bougie cristal de Million Candles offre un design élégant et une durée de combustion allant jusqu’à 1,5 heure.
+      Parfaite pour embellir votre décoration intérieure ou créer une atmosphère calme et apaisante.
+      Fabriquée en stéarine écologique, cette bougie est disponible dans une grande variété de couleurs pour s’adapter à vos besoins.
+
+      ✨ Ajoutez-la à votre panier dès maintenant et ressentez la différence !
+
+      Étiquette autocollante amovible
+
+      Mots-clés :
+      bougie aromathérapie Paris, bougie aromathérapie Lyon, bougie aromathérapie Marseille, bougie aromathérapie Bordeaux, bougie aromathérapie Toulouse, bougie aromathérapie Nice, bougie aromathérapie Nantes, bougie aromathérapie Lille, bougie aromathérapie Strasbourg, bougie aromathérapie Bruxelles, bougie aromathérapie Genève, bougie aromathérapie Montréal, bougie aromathérapie Québec, bougie aromathérapie Dakar, bougie aromathérapie Abidjan, bougie aromathérapie Casablanca, bougie aromathérapie Rabat, bougie aromathérapie Tunis, bougie aromathérapie Alger
+  hi:
+    name: रंगीन क्रिस्टल ग्लास कैंडल
+    description: |-
+      रंगीन क्रिस्टल ग्लास कैंडल
+
+      आकार: ऊँचाई 6 सेमी | व्यास 5 सेमी
+
+      ✨ विशेषताएँ
+
+      1.5 घंटे तक लंबा जलने का समय
+
+      मार्बल टेक्सचर के साथ आकर्षक डिज़ाइन
+
+      पर्यावरण के अनुकूल, उच्च गुणवत्ता वाले स्टीयरिन से बनी
+
+      कई रंगों में उपलब्ध
+
+      🧾 सामग्री
+
+      प्रीमियम स्टीयरिन
+
+      📏 माप
+
+      ऊँचाई: 6 सेमी
+
+      व्यास: 5 सेमी
+
+      वज़न: 180 ग्राम
+
+      📌 विवरण
+
+      Million Candles की क्रिस्टल कैंडल एक आकर्षक डिज़ाइन और अधिकतम 1.5 घंटे के जलने के समय के साथ आती है।
+      यह आपके घर की सजावट को सुंदर बनाने या शांत और आरामदायक माहौल बनाने के लिए एकदम सही है।
+      पर्यावरण के अनुकूल स्टीयरिन से बनी, यह मोमबत्ती कई रंगों में उपलब्ध है ताकि आपकी ज़रूरतों के अनुसार चुनी जा सके।
+
+      ✨ अभी इसे अपनी टोकरी में जोड़ें और अंतर महसूस करें!
+
+      स्टिकर लेबल हटाया जा सकता है
+
+      कीवर्ड्स:
+      अरोमाथेरेपी कैंडल दिल्ली, अरोमाथेरेपी कैंडल मुंबई, अरोमाथेरेपी कैंडल बेंगलुरु, अरोमाथेरेपी कैंडल कोलकाता, अरोमाथेरेपी कैंडल चेन्नई, अरोमाथेरेपी कैंडल हैदराबाद, अरोमाथेरेपी कैंडल पुणे, अरोमाथेरेपी कैंडल अहमदाबाद, अरोमाथेरेपी कैंडल जयपुर, अरोमाथेरेपी कैंडल लखनऊ, अरोमाथेरेपी कैंडल चंडीगढ़, अरोमाथेरेपी कैंडल नोएडा
+  ja:
+    name: カラフルクリスタルグラスキャンドル
+    description: |-
+      カラフルクリスタルグラスキャンドル
+
+      サイズ: 高さ 6cm | 直径 5cm
+
+      ✨ 特徴
+
+      最大 1.5時間 燃焼可能
+
+      大理石模様 のエレガントなデザイン
+
+      環境に優しい 高品質ステアリン製
+
+      豊富なカラーバリエーション
+
+      🧾 素材
+
+      プレミアムステアリン
+
+      📏 サイズ
+
+      高さ: 6cm
+
+      直径: 5cm
+
+      重さ: 180g
+
+      📌 説明
+
+      Million Candles のクリスタルキャンドルは、エレガントなデザインと最大 1.5時間 の燃焼時間を兼ね備えています。
+      お部屋の装飾を華やかにしたり、落ち着いた心地よい雰囲気を演出するのに最適です。
+      環境に優しいステアリン を使用し、多彩なカラー展開でニーズに合わせて選べます。
+
+      ✨ 今すぐカートに追加して、その違いを体感してください！
+
+      ステッカーラベルは取り外し可能
+
+      キーワード:
+      アロマキャンドル 東京, アロマキャンドル 大阪, アロマキャンドル 京都, アロマキャンドル 横浜, アロマキャンドル 名古屋, アロマキャンドル 福岡, アロマキャンドル 札幌, アロマキャンドル 広島, アロマキャンドル 仙台
+  kr:
+    name: 컬러풀 크리스탈 유리 양초
+    description: |-
+      컬러풀 크리스탈 유리 양초
+
+      사이즈: 높이 6cm | 지름 5cm
+
+      ✨ 특징
+
+      최대 1.5시간 동안 지속되는 긴 연소 시간
+
+      대리석 질감의 우아한 디자인
+
+      친환경적, 고급 스테아린으로 제작
+
+      다양한 색상으로 제공
+
+      🧾 소재
+
+      프리미엄 스테아린
+
+      📏 크기
+
+      높이: 6cm
+
+      지름: 5cm
+
+      무게: 180g
+
+      📌 설명
+
+      Million Candles의 크리스탈 양초는 우아한 디자인과 최대 1.5시간의 연소 시간을 자랑합니다.
+      인테리어 장식을 아름답게 하거나 차분하고 아늑한 분위기를 연출하기에 완벽합니다.
+      친환경 스테아린으로 제작되었으며, 다양한 색상 중에서 선택할 수 있습니다.
+
+      ✨ 지금 장바구니에 추가하고 차이를 경험해 보세요!
+
+      스티커 라벨은 제거 가능합니다
+
+      키워드:
+      아로마 캔들 서울, 아로마 캔들 부산, 아로마 캔들 인천, 아로마 캔들 대구, 아로마 캔들 대전, 아로마 캔들 광주, 아로마 캔들 울산, 아로마 캔들 제주
+  ms:
+    name: Lilin Kristal Gelas Berwarna-warni
+    description: |-
+      Lilin Kristal Gelas Berwarna-warni
+
+      Saiz: Tinggi 6 cm | Diameter 5 cm
+
+      ✨ Ciri-ciri
+
+      Tahan lama sehingga 1.5 jam
+
+      Rekaan elegan dengan tekstur marmar
+
+      Mesra alam, diperbuat daripada stearin berkualiti tinggi
+
+      Tersedia dalam pelbagai warna
+
+      🧾 Bahan
+
+      Stearin premium
+
+      📏 Saiz
+
+      Tinggi: 6 cm
+
+      Diameter: 5 cm
+
+      Berat: 180 g
+
+      📌 Penerangan
+
+      Lilin kristal daripada Million Candles hadir dengan rekaan elegan dan ketahanan sehingga 1.5 jam.
+      Sesuai untuk mencantikkan dekorasi rumah anda atau mewujudkan suasana yang tenang dan selesa.
+      Dihasilkan daripada stearin mesra alam, lilin ini tersedia dalam pelbagai warna untuk memenuhi keperluan anda.
+
+      ✨ Tambahkan ke dalam troli sekarang dan rasai perbezaannya!
+
+      Label pelekat boleh ditanggalkan
+
+      Kata kunci:
+      lilin aromaterapi Kuala Lumpur, lilin aromaterapi Putrajaya, lilin aromaterapi Johor Bahru, lilin aromaterapi Melaka, lilin aromaterapi Penang, lilin aromaterapi Ipoh, lilin aromaterapi Kota Kinabalu, lilin aromaterapi Kuching, lilin aromaterapi Seremban, lilin aromaterapi Alor Setar, lilin aromaterapi Miri, lilin aromaterapi Singapore, lilin aromaterapi Bandar Seri Begawan
+  pt:
+    name: Colorful Crystal Glass Candle
+    description: |-
+      Colorful Crystal Glass Candle
+
+      Size: Height 6 cm | Diameter 5 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 1.5 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from high-quality stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      Premium stearin
+
+      📏 Dimensions
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Weight: 180 g
+
+      📌 Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 1.5 hours.
+      Perfect for enhancing your room décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a wide range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Removable sticker label
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle London, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Toronto, aromatherapy candle Vancouver, aromatherapy candle Sydney, aromatherapy candle Melbourne, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Dubai, aromatherapy candle Abu Dhabi, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Hong Kong, aromatherapy candle Shanghai, aromatherapy candle Beijing, aromatherapy candle Mumbai, aromatherapy candle Delhi, aromatherapy candle Cape Town, aromatherapy candle Johannesburg, aromatherapy candle São Paulo, aromatherapy candle Mexico City
+  ru:
+    name: Colorful Crystal Glass Candle
+    description: |-
+      Colorful Crystal Glass Candle
+
+      Size: Height 6 cm | Diameter 5 cm
+
+      ✨ Features
+
+      Long-lasting burn time up to 1.5 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from high-quality stearin
+
+      Available in a variety of colors
+
+      🧾 Material
+
+      Premium stearin
+
+      📏 Dimensions
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Weight: 180 g
+
+      📌 Description
+
+      The crystal candle from Million Candles comes with an elegant design and a burn time of up to 1.5 hours.
+      Perfect for enhancing your room décor or creating a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in a wide range of colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Removable sticker label
+
+      Keywords:
+      aromatherapy candle New York, aromatherapy candle Los Angeles, aromatherapy candle Chicago, aromatherapy candle London, aromatherapy candle Paris, aromatherapy candle Berlin, aromatherapy candle Rome, aromatherapy candle Madrid, aromatherapy candle Toronto, aromatherapy candle Vancouver, aromatherapy candle Sydney, aromatherapy candle Melbourne, aromatherapy candle Singapore, aromatherapy candle Kuala Lumpur, aromatherapy candle Bangkok, aromatherapy candle Dubai, aromatherapy candle Abu Dhabi, aromatherapy candle Tokyo, aromatherapy candle Osaka, aromatherapy candle Seoul, aromatherapy candle Hong Kong, aromatherapy candle Shanghai, aromatherapy candle Beijing, aromatherapy candle Mumbai, aromatherapy candle Delhi, aromatherapy candle Cape Town, aromatherapy candle Johannesburg, aromatherapy candle São Paulo, aromatherapy candle Mexico City
+  th:
+    name: เทียนแก้วคริสตัลหลากสี
+    description: |-
+      เทียนแก้วคริสตัลหลากสี
+
+      ขนาด: สูง 6 ซม. | เส้นผ่านศูนย์กลาง 5 ซม.
+
+      ✨ คุณสมบัติ
+
+      เวลาเผาไหม้นานสูงสุด 1.5 ชั่วโมง
+
+      ดีไซน์หรูหราพร้อมลวดลาย หินอ่อน
+
+      เป็นมิตรกับสิ่งแวดล้อม ผลิตจากสเตียรินคุณภาพสูง
+
+      มีหลายสีให้เลือก
+
+      🧾 วัสดุ
+
+      สเตียรินเกรดพรีเมียม
+
+      📏 ขนาด
+
+      ความสูง: 6 ซม.
+
+      เส้นผ่านศูนย์กลาง: 5 ซม.
+
+      น้ำหนัก: 180 กรัม
+
+      📌 รายละเอียดสินค้า
+
+      เทียนแก้วคริสตัลจาก Million Candles มาพร้อมดีไซน์หรูหราและเวลาเผาไหม้นานถึง 1.5 ชั่วโมง
+      เหมาะสำหรับการตกแต่งบ้าน หรือสร้างบรรยากาศที่เงียบสงบและผ่อนคลาย
+      ผลิตจาก สเตียรินที่เป็นมิตรต่อสิ่งแวดล้อม และมีให้เลือกหลายสีตามความต้องการ
+
+      ✨ เพิ่มลงในตะกร้าของคุณตอนนี้ แล้วสัมผัสความแตกต่าง!
+
+      สติกเกอร์สามารถลอกออกได้
+
+      คำค้นหา:
+      เทียนหอม กรุงเทพ, เทียนหอม เชียงใหม่, เทียนหอม ภูเก็ต, เทียนหอม ขอนแก่น, เทียนหอม นครราชสีมา, เทียนหอม ชลบุรี, เทียนหอม หาดใหญ่, เทียนหอม อุดรธานี, เทียนหอม สุราษฎร์ธานี, เทียนหอม พัทยา
+  vi:
+    name: Nến Thủy Tinh Pha Lê Nhiều Màu
+    description: |-
+      Nến Thủy Tinh Pha Lê Nhiều Màu
+
+      Kích thước: Chiều cao 6 cm | Đường kính 5 cm
+
+      ✨ Đặc điểm
+
+      Thời gian cháy lâu đến 1,5 giờ
+
+      Thiết kế sang trọng với vân đá cẩm thạch
+
+      Thân thiện với môi trường, làm từ stearin chất lượng cao
+
+      Có sẵn nhiều màu sắc khác nhau
+
+      🧾 Chất liệu
+
+      Stearin cao cấp
+
+      📏 Kích thước
+
+      Chiều cao: 6 cm
+
+      Đường kính: 5 cm
+
+      Trọng lượng: 180 g
+
+      📌 Mô tả
+
+      Nến pha lê từ Million Candles có thiết kế sang trọng và thời gian cháy lên đến 1,5 giờ.
+      Hoàn hảo để tô điểm cho không gian sống hoặc tạo ra bầu không khí yên bình và thoải mái.
+      Được làm từ stearin thân thiện với môi trường, nến có nhiều màu sắc phù hợp với nhu cầu của bạn.
+
+      ✨ Thêm ngay vào giỏ hàng và cảm nhận sự khác biệt!
+
+      Nhãn dán có thể tháo rời
+
+      Từ khóa:
+      nến thơm Hà Nội, nến thơm TP.HCM, nến thơm Đà Nẵng, nến thơm Hải Phòng, nến thơm Cần Thơ, nến thơm Nha Trang, nến thơm Huế, nến thơm Vinh, nến thơm Biên Hòa, nến thơm Buôn Ma Thuột
+  zh:
+    name: 彩色水晶玻璃蜡烛
+    description: |-
+      彩色水晶玻璃蜡烛
+
+      尺寸： 高度 6 厘米 | 直径 5 厘米
+
+      ✨ 特点
+
+      最长燃烧时间可达 1.5 小时
+
+      优雅的 大理石纹理 设计
+
+      环保，采用高品质硬脂酸制成
+
+      提供多种颜色可选
+
+      🧾 材料
+
+      高级硬脂酸
+
+      📏 尺寸
+
+      高度：6 厘米
+
+      直径：5 厘米
+
+      重量：180 克
+
+      📌 描述
+
+      来自 Million Candles 的水晶蜡烛，拥有优雅的设计，最长燃烧时间可达 1.5 小时。
+      非常适合提升居家装饰，或营造安静舒适的氛围。
+      采用 环保硬脂酸 制作，多种颜色可满足您的不同需求。
+
+      ✨ 立即加入购物车，感受不一样的体验！
+
+      贴纸标签可拆卸
+
+      关键词：
+      香薰蜡烛 北京, 香薰蜡烛 上海, 香薰蜡烛 广州, 香薰蜡烛 深圳, 香薰蜡烛 成都, 香薰蜡烛 杭州, 香薰蜡烛 南京, 香薰蜡烛 武汉, 香薰蜡烛 重庆, 香薰蜡烛 天津, 香薰蜡烛 西安, 香薰蜡烛 苏州, 香薰蜡烛 青岛, 香薰蜡烛 郑州

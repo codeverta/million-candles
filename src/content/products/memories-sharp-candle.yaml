@@ -1,0 +1,684 @@
+# Lilin Marbel Kristal Memories
+# URL: /products/memories-sharp-candle (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 8
+code: MMC
+price: 30000
+stock: 999
+images:
+  - ../../assets/products/memories-sharp-candle/01.webp
+i18n:
+  id:
+    name: Lilin Marbel Kristal Memories
+    description: |-
+      Lilin Marbel Kristal Memories
+
+      Ukuran: Tinggi 8.5 cm | Diameter 3.5 cm
+
+      ✨ Keunggulan
+
+      Tahan lama hingga 3 jam
+
+      Desain elegan dengan tekstur marble
+
+      Ramah lingkungan, terbuat dari stearin
+
+      Tersedia dalam berbagai macam warna
+
+      Cocok untuk berbagai acara spesial seperti pernikahan, ibadah, dll
+
+      🧾 Bahan
+
+      Stearin berkualitas tinggi
+
+      📏 Ukuran
+
+      Tinggi: 8.5 cm
+
+      Diameter: 3.5 cm
+
+      Berat: 354 gram
+
+      📌 Deskripsi
+
+      Lilin marble kristal dari Million Candles hadir dengan desain elegan dan daya tahan hingga 4 jam.
+      Cocok untuk mempercantik dekorasi ruangan atau menciptakan suasana tenang dan nyaman.
+      Terbuat dari bahan stearin ramah lingkungan, tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda.
+
+      ✨ Tambahkan ke keranjang sekarang dan rasakan perbedaannya!
+
+      *Sticker label dapat dilepas
+
+      lilin aromaterapi jogja · pabrik lilin aromaterapi · jual stearin terdekat · million candles · jual lilin besar terdekat · toko stearin terdekat · logo lilin aromaterapi · toko lilin terdekat · soy wax · pabrik lilin terdekat
+  ar:
+    name: Crystal Marble Candle Memories
+    description: |-
+      Crystal Marble Candle Memories
+
+      Size: Height 8.5 cm | Diameter 3.5 cm
+
+      ✨ Features
+
+      Lasts up to 3 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from stearin
+
+      Available in various colors
+
+      Perfect for special occasions such as weddings, worship, and more
+
+      🧾 Material
+
+      Premium-quality stearin
+
+      📏 Dimensions
+
+      Height: 8.5 cm
+
+      Diameter: 3.5 cm
+
+      Weight: 354 grams
+
+      📌 Description
+
+      The crystal marble candle from Million Candles comes with an elegant design and a burn time of up to 4 hours.
+      Perfect to beautify your home décor or create a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in various colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Removable sticker label
+
+      lilin aromaterapi jogja · pabrik lilin aromaterapi · jual stearin terdekat · million candles · jual lilin besar terdekat · toko stearin terdekat · logo lilin aromaterapi · toko lilin terdekat · soy wax · pabrik lilin terdekat
+  bn:
+    name: ক্রিস্টাল মার্বেল ক্যান্ডেল মেমোরিস
+    description: |-
+      ক্রিস্টাল মার্বেল ক্যান্ডেল মেমোরিস
+
+      আকার: উচ্চতা 8.5 সেমি | ব্যাস 3.5 সেমি
+
+      ✨ বৈশিষ্ট্য
+
+      জ্বলে ৩ ঘণ্টা পর্যন্ত
+
+      মার্বেল টেক্সচার সহ আড়ম্বরপূর্ণ ডিজাইন
+
+      পরিবেশবান্ধব, স্টিয়ারিন দিয়ে তৈরি
+
+      বিভিন্ন রঙে পাওয়া যায়
+
+      বিশেষ অনুষ্ঠান যেমন বিয়ে, উপাসনা ইত্যাদির জন্য উপযুক্ত
+
+      🧾 উপাদান
+
+      উচ্চমানের স্টিয়ারিন
+
+      📏 মাত্রা
+
+      উচ্চতা: 8.5 সেমি
+
+      ব্যাস: 3.5 সেমি
+
+      ওজন: 354 গ্রাম
+
+      📌 বর্ণনা
+
+      মিলিয়ন ক্যান্ডেলস এর ক্রিস্টাল মার্বেল ক্যান্ডেল আড়ম্বরপূর্ণ ডিজাইন সহ আসে এবং এর জ্বলার সময় ৪ ঘণ্টা পর্যন্ত।
+      এটি আপনার ঘরের সাজসজ্জা আরও সুন্দর করে তুলতে বা একটি শান্ত ও আরামদায়ক পরিবেশ তৈরি করতে আদর্শ।
+      পরিবেশবান্ধব স্টিয়ারিন দিয়ে তৈরি, এটি বিভিন্ন রঙে পাওয়া যায় যা আপনার প্রয়োজন অনুযায়ী মানিয়ে নেওয়া যায়।
+
+      ✨ এখনই কার্টে যোগ করুন এবং পার্থক্য অনুভব করুন!
+
+      স্টিকার লেবেল অপসারণযোগ্য
+
+      অ্যারোমাথেরাপি মোমবাতি জগজা · অ্যারোমাথেরাপি মোমবাতি কারখানা · নিকটস্থ স্টিয়ারিন বিক্রয় · মিলিয়ন ক্যান্ডেলস · নিকটস্থ বড় মোমবাতি বিক্রয় · নিকটস্থ স্টিয়ারিন দোকান · অ্যারোমাথেরাপি মোমবাতি লোগো · নিকটস্থ মোমবাতি দোকান · সয় ওয়াক্স · নিকটস্থ মোমবাতি কারখানা
+  de:
+    name: Kristall-Marmor-Kerze Memories
+    description: |-
+      Kristall-Marmor-Kerze Memories
+
+      Größe: Höhe 8,5 cm | Durchmesser 3,5 cm
+
+      ✨ Merkmale
+
+      Brenndauer bis zu 3 Stunden
+
+      Elegantes Design mit Marmorstruktur
+
+      Umweltfreundlich, hergestellt aus Stearin
+
+      Erhältlich in verschiedenen Farben
+
+      Perfekt für besondere Anlässe wie Hochzeiten, Gottesdienste und mehr
+
+      🧾 Material
+
+      Hochwertiges Stearin
+
+      📏 Abmessungen
+
+      Höhe: 8,5 cm
+
+      Durchmesser: 3,5 cm
+
+      Gewicht: 354 Gramm
+
+      📌 Beschreibung
+
+      Die Kristall-Marmor-Kerze von Million Candles überzeugt mit einem eleganten Design und einer Brenndauer von bis zu 4 Stunden.
+      Ideal, um Ihre Raumdekoration zu verschönern oder eine ruhige und gemütliche Atmosphäre zu schaffen.
+      Hergestellt aus umweltfreundlichem Stearin, erhältlich in verschiedenen Farben, die zu Ihren Bedürfnissen passen.
+
+      ✨ Legen Sie sie jetzt in den Warenkorb und spüren Sie den Unterschied!
+
+      Abziehbares Etikett
+
+      lilin aromaterapi jogja · pabrik lilin aromaterapi · jual stearin terdekat · million candles · jual lilin besar terdekat · toko stearin terdekat · logo lilin aromaterapi · toko lilin terdekat · soy wax · pabrik lilin terdekat
+  en:
+    name: Crystal Marble Candle Memories
+    description: |-
+      Crystal Marble Candle Memories
+
+      Size: Height 8.5 cm | Diameter 3.5 cm
+
+      ✨ Features
+
+      Lasts up to 3 hours
+
+      Elegant design with marble texture
+
+      Eco-friendly, made from stearin
+
+      Available in various colors
+
+      Perfect for special occasions such as weddings, worship, and more
+
+      🧾 Material
+
+      Premium-quality stearin
+
+      📏 Dimensions
+
+      Height: 8.5 cm
+
+      Diameter: 3.5 cm
+
+      Weight: 354 grams
+
+      📌 Description
+
+      The crystal marble candle from Million Candles comes with an elegant design and a burn time of up to 4 hours.
+      Perfect to beautify your home décor or create a calm and cozy atmosphere.
+      Made from eco-friendly stearin, this candle is available in various colors to suit your needs.
+
+      ✨ Add it to your cart now and feel the difference!
+
+      Removable sticker label
+
+      lilin aromaterapi jogja · pabrik lilin aromaterapi · jual stearin terdekat · million candles · jual lilin besar terdekat · toko stearin terdekat · logo lilin aromaterapi · toko lilin terdekat · soy wax · pabrik lilin terdekat
+  es:
+    name: Vela de Mármol Cristal Memories
+    description: |-
+      Vela de Mármol Cristal Memories
+
+      Tamaño: Altura 8.5 cm | Diámetro 3.5 cm
+
+      ✨ Características
+
+      Dura hasta 3 horas
+
+      Diseño elegante con textura de mármol
+
+      Ecológica, hecha de estearina
+
+      Disponible en varios colores
+
+      Perfecta para ocasiones especiales como bodas, ceremonias religiosas y más
+
+      🧾 Material
+
+      Estearina de alta calidad
+
+      📏 Dimensiones
+
+      Altura: 8.5 cm
+
+      Diámetro: 3.5 cm
+
+      Peso: 354 gramos
+
+      📌 Descripción
+
+      La vela de mármol cristal de Million Candles viene con un diseño elegante y una duración de hasta 4 horas.
+      Ideal para embellecer la decoración de tu hogar o crear un ambiente tranquilo y acogedor.
+      Hecha de estearina ecológica, disponible en varios colores que se adaptan a tus necesidades.
+
+      ✨ ¡Agrégala al carrito ahora y siente la diferencia!
+
+      Etiqueta removible
+
+      vela aromaterapia jogja · fábrica de velas de aromaterapia · venta de estearina cerca de mí · million candles · venta de velas grandes cerca de mí · tienda de estearina cerca de mí · logotipo de velas de aromaterapia · tienda de velas cerca de mí · cera de soya · fábrica de velas cerca de mí
+  fr:
+    name: Bougie en Cristal Marbre Memories
+    description: |-
+      Bougie en Cristal Marbre Memories
+
+      Taille : Hauteur 8,5 cm | Diamètre 3,5 cm
+
+      ✨ Caractéristiques
+
+      Durée de combustion jusqu’à 3 heures
+
+      Design élégant avec texture marbrée
+
+      Écologique, fabriquée en stéarine
+
+      Disponible en plusieurs couleurs
+
+      Parfaite pour des occasions spéciales comme mariages, cérémonies religieuses et plus
+
+      🧾 Matière
+
+      Stéarine de haute qualité
+
+      📏 Dimensions
+
+      Hauteur : 8,5 cm
+
+      Diamètre : 3,5 cm
+
+      Poids : 354 grammes
+
+      📌 Description
+
+      La bougie en cristal marbré de Million Candles séduit par son design élégant et une durée de combustion allant jusqu’à 4 heures.
+      Idéale pour embellir votre décoration intérieure ou créer une ambiance calme et chaleureuse.
+      Fabriquée en stéarine écologique, elle est disponible en plusieurs couleurs pour s’adapter à vos besoins.
+
+      ✨ Ajoutez-la au panier dès maintenant et sentez la différence !
+
+      Étiquette adhésive amovible
+
+      bougie d’aromathérapie jogja · fabrique de bougies d’aromathérapie · vente de stéarine près de chez moi · million candles · vente de grandes bougies près de chez moi · boutique de stéarine près de chez moi · logo de bougie d’aromathérapie · boutique de bougies près de chez moi · cire de soja · fabrique de bougies près de chez moi
+  hi:
+    name: क्रिस्टल मार्बल कैंडल Memories
+    description: |-
+      क्रिस्टल मार्बल कैंडल Memories
+
+      आकार: ऊँचाई 8.5 सेमी | व्यास 3.5 सेमी
+
+      ✨ विशेषताएँ
+
+      3 घंटे तक जलती है
+
+      मार्बल टेक्सचर के साथ आकर्षक डिज़ाइन
+
+      पर्यावरण के अनुकूल, स्टीयरिन से बनी
+
+      कई रंगों में उपलब्ध
+
+      विशेष अवसरों के लिए उपयुक्त जैसे शादी, पूजा आदि
+
+      🧾 सामग्री
+
+      उच्च गुणवत्ता वाली स्टीयरिन
+
+      📏 माप
+
+      ऊँचाई: 8.5 सेमी
+
+      व्यास: 3.5 सेमी
+
+      वज़न: 354 ग्राम
+
+      📌 विवरण
+
+      Million Candles की क्रिस्टल मार्बल कैंडल आकर्षक डिज़ाइन और 4 घंटे तक की जलने की क्षमता के साथ आती है।
+      यह आपके घर की सजावट को सुंदर बनाने या शांत और आरामदायक माहौल बनाने के लिए आदर्श है।
+      पर्यावरण-अनुकूल स्टीयरिन से बनी, यह विभिन्न रंगों में उपलब्ध है।
+
+      ✨ अभी कार्ट में जोड़ें और फर्क महसूस करें!
+
+      स्टिकर लेबल हटाने योग्य है
+
+      अरोमा कैंडल जोगजा · अरोमा कैंडल फैक्ट्री · मेरे पास स्टीयरिन बिक्री · million candles · मेरे पास बड़ी कैंडल बिक्री · मेरे पास स्टीयरिन की दुकान · अरोमा कैंडल लोगो · मेरे पास कैंडल की दुकान · सोया वैक्स · मेरे पास कैंडल फैक्ट्री
+  ja:
+    name: クリスタルマーブルキャンドル Memories
+    description: |-
+      クリスタルマーブルキャンドル Memories
+
+      サイズ: 高さ 8.5 cm | 直径 3.5 cm
+
+      ✨ 特徴
+
+      最長3時間 燃焼
+
+      大理石模様 のエレガントなデザイン
+
+      環境に優しい、ステアリン製
+
+      様々なカラーをご用意
+
+      結婚式、礼拝など 特別なイベントに最適
+
+      🧾 素材
+
+      高品質ステアリン
+
+      📏 寸法
+
+      高さ: 8.5 cm
+
+      直径: 3.5 cm
+
+      重さ: 354 g
+
+      📌 説明
+
+      Million Candles のクリスタルマーブルキャンドルは、エレガントなデザインと 最長4時間 の燃焼時間が魅力です。
+      お部屋のインテリアを美しく演出したり、落ち着いた快適な雰囲気を作り出すのに最適。
+      環境に優しいステアリン を使用し、ニーズに合わせて選べる様々なカラーをご用意しています。
+
+      ✨ 今すぐカートに追加して、その違いを体感してください！
+
+      ステッカーラベルは取り外し可能
+
+      アロマキャンドル ジョグジャ · アロマキャンドル 工場 · 近くのステアリン販売 · ミリオンキャンドルズ · 近くの大型キャンドル販売 · 近くのステアリンショップ · アロマキャンドル ロゴ · 近くのキャンドルショップ · ソイワックス · 近くのキャンドル工場
+  kr:
+    name: 크리스탈 마블 캔들 Memories
+    description: |-
+      크리스탈 마블 캔들 Memories
+
+      사이즈: 높이 8.5 cm | 지름 3.5 cm
+
+      ✨ 특징
+
+      최대 3시간 연소
+
+      대리석 질감의 우아한 디자인
+
+      친환경적, 스테아린으로 제작
+
+      다양한 색상 제공
+
+      결혼식, 예배 등 특별한 행사에 적합
+
+      🧾 소재
+
+      고품질 스테아린
+
+      📏 규격
+
+      높이: 8.5 cm
+
+      지름: 3.5 cm
+
+      무게: 354 g
+
+      📌 설명
+
+      Million Candles의 크리스탈 마블 캔들은 우아한 디자인과 최대 4시간의 연소 시간을 자랑합니다.
+      인테리어를 아름답게 꾸미거나 차분하고 아늑한 분위기를 연출하는 데 이상적입니다.
+      친환경 스테아린으로 제작되었으며, 다양한 색상으로 필요에 맞게 선택할 수 있습니다.
+
+      ✨ 지금 장바구니에 담고 그 차이를 경험해 보세요!
+
+      스티커 라벨은 제거 가능합니다
+
+      아로마 캔들 욕야카르타 · 아로마 캔들 공장 · 근처 스테아린 판매 · Million Candles · 근처 대형 캔들 판매 · 근처 스테아린 상점 · 아로마 캔들 로고 · 근처 캔들 상점 · 소이 왁스 · 근처 캔들 공장
+  ms:
+    name: Lilin Kristal Marbel Memories
+    description: |-
+      Lilin Kristal Marbel Memories
+
+      Saiz: Tinggi 8.5 cm | Diameter 3.5 cm
+
+      ✨ Ciri-ciri
+
+      Tahan sehingga 3 jam
+
+      Rekaan elegan dengan tekstur marbel
+
+      Mesra alam, diperbuat daripada stearin
+
+      Tersedia dalam pelbagai warna
+
+      Sesuai untuk majlis istimewa seperti perkahwinan, ibadah dan lain-lain
+
+      🧾 Bahan
+
+      Stearin berkualiti tinggi
+
+      📏 Dimensi
+
+      Tinggi: 8.5 cm
+
+      Diameter: 3.5 cm
+
+      Berat: 354 gram
+
+      📌 Penerangan
+
+      Lilin kristal marbel dari Million Candles hadir dengan rekaan elegan dan ketahanan sehingga 4 jam.
+      Sesuai untuk memperindah hiasan rumah atau mencipta suasana tenang dan selesa.
+      Dihasilkan daripada stearin mesra alam, ia ditawarkan dalam pelbagai warna mengikut keperluan anda.
+
+      ✨ Tambahkan ke troli sekarang dan rasai perbezaannya!
+
+      Label pelekat boleh ditanggalkan
+
+      lilin aromaterapi jogja · kilang lilin aromaterapi · jual stearin berdekatan · million candles · jual lilin besar berdekatan · kedai stearin berdekatan · logo lilin aromaterapi · kedai lilin berdekatan · lilin soya · kilang lilin berdekatan
+  pt:
+    name: Vela de Mármore Cristal Memories
+    description: |-
+      Vela de Mármore Cristal Memories
+
+      Tamanho: Altura 8,5 cm | Diâmetro 3,5 cm
+
+      ✨ Características
+
+      Duração até 3 horas
+
+      Design elegante com textura de mármore
+
+      Ecológica, feita de estearina
+
+      Disponível em várias cores
+
+      Perfeita para ocasiões especiais como casamentos, cerimónias religiosas e mais
+
+      🧾 Material
+
+      Estearina de alta qualidade
+
+      📏 Dimensões
+
+      Altura: 8,5 cm
+
+      Diâmetro: 3,5 cm
+
+      Peso: 354 g
+
+      📌 Descrição
+
+      A vela de mármore cristal da Million Candles apresenta um design elegante e uma duração de até 4 horas.
+      Ideal para decorar a sua casa ou criar um ambiente tranquilo e acolhedor.
+      Feita de estearina ecológica, disponível em várias cores para se adaptar às suas necessidades.
+
+      ✨ Adicione ao carrinho agora e sinta a diferença!
+
+      Etiqueta removível
+
+      vela aromaterapia jogja · fábrica de velas aromaterapia · venda de estearina perto de mim · million candles · venda de velas grandes perto de mim · loja de estearina perto de mim · logotipo de vela aromaterapia · loja de velas perto de mim · cera de soja · fábrica de velas perto de mim
+  ru:
+    name: Кристальная мраморная свеча Memories
+    description: |-
+      Кристальная мраморная свеча Memories
+
+      Размер: Высота 8,5 см | Диаметр 3,5 см
+
+      ✨ Особенности
+
+      Время горения до 3 часов
+
+      Элегантный дизайн с мраморной текстурой
+
+      Экологически чистая, изготовлена из стеарина
+
+      Доступна в различных цветах
+
+      Идеальна для особых случаев, таких как свадьбы, богослужения и др.
+
+      🧾 Материал
+
+      Стеарин высокого качества
+
+      📏 Размеры
+
+      Высота: 8,5 см
+
+      Диаметр: 3,5 см
+
+      Вес: 354 г
+
+      📌 Описание
+
+      Кристальная мраморная свеча от Million Candles сочетает в себе элегантный дизайн и время горения до 4 часов.
+      Идеально подходит для украшения интерьера или создания спокойной и уютной атмосферы.
+      Изготовлена из экологически чистого стеарина, представлена в различных цветах для любых ваших потребностей.
+
+      ✨ Добавьте в корзину прямо сейчас и почувствуйте разницу!
+
+      Стикер-этикетку можно снять
+
+      ароматическая свеча джокья · фабрика ароматических свечей · продажа стеарина рядом со мной · million candles · продажа больших свечей рядом со мной · магазин стеарина рядом со мной · логотип ароматической свечи · магазин свечей рядом со мной · соевый воск · фабрика свечей рядом со мной
+  th:
+    name: เทียนหินอ่อนคริสตัล Memories
+    description: |-
+      เทียนหินอ่อนคริสตัล Memories
+
+      ขนาด: สูง 8.5 ซม. | เส้นผ่านศูนย์กลาง 3.5 ซม.
+
+      ✨ คุณสมบัติ
+
+      จุดได้นานถึง 3 ชั่วโมง
+
+      ดีไซน์หรูหราด้วย ลายหินอ่อน
+
+      เป็นมิตรต่อสิ่งแวดล้อม ทำจากสเตียริน
+
+      มีหลายสีให้เลือก
+
+      เหมาะสำหรับโอกาสพิเศษ เช่น งานแต่งงาน การนมัสการ และอื่น ๆ
+
+      🧾 วัสดุ
+
+      สเตียรินคุณภาพสูง
+
+      📏 ขนาด
+
+      ความสูง: 8.5 ซม.
+
+      เส้นผ่านศูนย์กลาง: 3.5 ซม.
+
+      น้ำหนัก: 354 กรัม
+
+      📌 คำอธิบาย
+
+      เทียนหินอ่อนคริสตัลจาก Million Candles มาพร้อมดีไซน์หรูหราและเวลาการเผาไหม้ยาวนานถึง 4 ชั่วโมง
+      เหมาะสำหรับตกแต่งบ้านหรือสร้างบรรยากาศเงียบสงบและอบอุ่น
+      ทำจาก สเตียรินที่เป็นมิตรต่อสิ่งแวดล้อม มีหลายสีให้เลือกตามความต้องการ
+
+      ✨ เพิ่มลงตะกร้าตอนนี้แล้วสัมผัสความแตกต่าง!
+
+      สติกเกอร์ฉลากสามารถถอดออกได้
+
+      เทียนอโรม่า ยอกยา · โรงงานเทียนอโรม่า · ร้านขายสเตียรินใกล้ฉัน · million candles · ร้านขายเทียนใหญ่ใกล้ฉัน · ร้านสเตียรินใกล้ฉัน · โลโก้เทียนอโรม่า · ร้านขายเทียนใกล้ฉัน · ขี้ผึ้งถั่วเหลือง · โรงงานเทียนใกล้ฉัน
+  vi:
+    name: Nến Pha Lê Đá Cẩm Thạch Memories
+    description: |-
+      Nến Pha Lê Đá Cẩm Thạch Memories
+
+      Kích thước: Cao 8.5 cm | Đường kính 3.5 cm
+
+      ✨ Đặc điểm
+
+      Thời gian cháy đến 3 giờ
+
+      Thiết kế sang trọng với vân đá cẩm thạch
+
+      Thân thiện môi trường, làm từ stearin
+
+      Có nhiều màu sắc khác nhau
+
+      Phù hợp cho các dịp đặc biệt như đám cưới, lễ tôn giáo và nhiều hơn nữa
+
+      🧾 Chất liệu
+
+      Stearin cao cấp
+
+      📏 Kích thước
+
+      Cao: 8.5 cm
+
+      Đường kính: 3.5 cm
+
+      Trọng lượng: 354 g
+
+      📌 Mô tả
+
+      Nến pha lê đá cẩm thạch của Million Candles có thiết kế tinh tế và thời gian cháy lên đến 4 giờ.
+      Hoàn hảo để trang trí nhà cửa hoặc tạo bầu không khí ấm áp, yên bình.
+      Làm từ stearin thân thiện môi trường, có nhiều màu sắc để lựa chọn phù hợp với nhu cầu.
+
+      ✨ Thêm ngay vào giỏ hàng và cảm nhận sự khác biệt!
+
+      Nhãn dán có thể tháo rời
+
+      nến thơm jogja · nhà máy nến thơm · bán stearin gần tôi · million candles · bán nến lớn gần tôi · cửa hàng stearin gần tôi · logo nến thơm · cửa hàng nến gần tôi · sáp đậu nành · nhà máy nến gần tôi
+  zh:
+    name: 水晶大理石蜡烛 Memories
+    description: |-
+      水晶大理石蜡烛 Memories
+
+      尺寸: 高 8.5 cm | 直径 3.5 cm
+
+      ✨ 特点
+
+      燃烧时间长达 3小时
+
+      大理石纹理 优雅设计
+
+      环保，采用硬脂酸制成
+
+      提供多种颜色
+
+      适合用于 婚礼、礼拜等特殊场合
+
+      🧾 材料
+
+      高品质硬脂酸
+
+      📏 尺寸
+
+      高度: 8.5 cm
+
+      直径: 3.5 cm
+
+      重量: 354 g
+
+      📌 描述
+
+      Million Candles 的水晶大理石蜡烛具有优雅的设计，燃烧时间可达 4小时。
+      非常适合装饰家居或营造宁静舒适的氛围。
+      采用 环保硬脂酸 制成，提供多种颜色可供选择。
+
+      ✨ 立即加入购物车，感受不同之处！
+
+      可移除标签
+
+      芳香蜡烛 日惹 · 芳香蜡烛工厂 · 附近硬脂酸出售 · million candles · 附近大型蜡烛出售 · 附近硬脂酸商店 · 芳香蜡烛标志 · 附近蜡烛店 · 大豆蜡 · 附近蜡烛工厂

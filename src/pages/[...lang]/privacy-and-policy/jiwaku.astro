@@ -1,0 +1,20 @@
+---
+// Kebijakan privasi aplikasi Jiwaku (noindex), isi sama dengan situs lama.
+import { remark } from "remark";
+import html from "remark-html";
+import gfm from "remark-gfm";
+import Site from "../../../layouts/Site.astro";
+import raw from "../../../lib/jiwaku.md?raw";
+import { allLocalePaths, type Locale } from "../../../i18n";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from "../../../site";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+const content = String(await remark().use(html).use(gfm).process(raw));
+---
+
+<Site locale={locale} path="/privacy-and-policy/jiwaku" title={DEFAULT_TITLE} description={DEFAULT_DESCRIPTION} noindex>
+  <div class="w-full bg-white text-gray-600">
+    <article class="prose prose-xl m-auto px-4 py-32 prose-p:text-gray-400" set:html={content} />
+  </div>
+</Site>

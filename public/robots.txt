@@ -1,9 +1,5 @@
-# *
 User-agent: *
 Allow: /
 
-# Host
-Host: https://souvenirlilin.id
-
-# Sitemaps
 Sitemap: https://souvenirlilin.id/sitemap.xml
+Sitemap: https://souvenirlilin.id/image-sitemap.xml

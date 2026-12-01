@@ -1,0 +1,333 @@
+# Lilin Marbel Kristal Warna-Warni Ujung Tumpul – Tinggi 12, 15, 20, 25 cm – Diameter 1 cm
+# URL: /products/lilin-kristal-ibadah-warna-warni (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 10
+code: TLT
+price: 25000
+stock: 999
+images:
+  - ../../assets/products/lilin-kristal-ibadah-warna-warni/01.webp
+i18n:
+  id:
+    name: Lilin Marbel Kristal Warna-Warni Ujung Tumpul – Tinggi 12, 15, 20, 25 cm – Diameter 1 cm
+    description: |-
+      Spesifikasi:
+
+      Tinggi tersedia: 12 cm, 15 cm, 20 cm, 25 cm
+
+      Diameter: 5 cm
+
+      Dapat menyala hingga 10–12 jam
+
+      Isi 10 batang dalam satu kemasan
+
+      Murah dan ekonomis
+
+      Terbuat dari stearin yang ramah lingkungan
+
+      Bebas polusi, tidak menghasilkan asap hitam
+
+      Bahan:
+
+      Stearin berkualitas tinggi
+
+      Deskripsi Lengkap:
+
+      Lilin ini adalah pilihan sempurna untuk berbagai kebutuhan penerangan Anda. Dibuat dari stearin berkualitas tinggi yang ramah lingkungan, lilin ini tidak hanya efisien tetapi juga aman digunakan. Setiap batang lilin dapat menyala hingga 10 jam, memberikan pencahayaan yang stabil dan terang tanpa asap hitam yang mengganggu. Lilin ini sangat ekonomis dan cocok untuk digunakan sehari-hari atau acara khusus.
+
+      Catatan:
+      Label sticker/plastik dapat dilepas jika tidak diperlukan.
+
+      Kata Kunci:
+
+      lilin aromaterapi jogja, pabrik lilin, aromaterapi, jual stearin terdekat, million candles, jual lilin besar terdekat, toko stearin terdekat, logo lilin, aromaterapi toko lilin terdekat, soy wax, pabrik lilin terdekat
+  ar:
+    name: شمعة ماربل كريستال متعددة الألوان بطرف مستدير – ارتفاع 12، 15، 20، 25 سم – قطر 1 سم.
+    description: |-
+      المواصفات:
+
+      الارتفاع: 12، 15، 20، 25 سم
+
+      القطر: 5 سم
+
+      مدة الإضاءة: 10–12 ساعة
+
+      10 شموع في العبوة
+
+      اقتصادية ومنخفضة التكلفة
+
+      مصنوعة من الستيارين الصديق للبيئة
+
+      خالية من التلوث ولا تنتج دخانًا أسود
+
+      الوصف:
+      هذه الشمعة مثالية لمختلف احتياجات الإضاءة. مصنوعة من ستيرارين عالي الجودة وصديق للبيئة، توفر إضاءة مستقرة تصل إلى 10 ساعات دون دخان أسود. مناسبة للاستخدام اليومي والمناسبات الخاصة.
+
+      يمكن إزالة الملصق البلاستيكي إذا لم يكن مطلوبًا.
+  bn:
+    name: মার্বেল ক্রিস্টাল রঙিন মোমবাতি – উচ্চতা ১২, ১৫, ২০, ২৫ সেমি – ব্যাস ১ সেমি।
+    description: |-
+      মার্বেল ক্রিস্টাল রঙিন মোমবাতি – গোলাকার মাথা – উচ্চতা ১২/১৫/২০/২৫ সেমি – ব্যাস ৫ সেমি।
+
+      বৈশিষ্ট্য:
+
+      উচ্চতা: ১২–২৫ সেমি
+
+      ব্যাস: ৫ সেমি
+
+      জ্বলার সময়: ১০–১২ ঘণ্টা
+
+      প্রতি প্যাকে ১০টি
+
+      সাশ্রয়ী ও পরিবেশবান্ধব
+
+      স্টিয়ারিন দ্বারা তৈরি
+
+      বিবরণ:
+      দীর্ঘস্থায়ী, উজ্জ্বল আলো দেয় এবং কালো ধোঁয়া উৎপন্ন করে না। দৈনন্দিন ব্যবহার বা বিশেষ অনুষ্ঠানের জন্য উপযুক্ত।
+  de:
+    name: Marmor-Kristall-Kerze in verschiedenen Farben – Abgerundete Spitze – 12/15/20/25 cm hoch – Durchmesser 5 cm.
+    description: |-
+      Spezifikationen:
+
+      Höhe: 12–25 cm
+
+      Durchmesser: 5 cm
+
+      Brenndauer: 10–12 Stunden
+
+      10 Stück pro Packung
+
+      Umweltfreundliches Stearin
+
+      Rauchfrei
+
+      Beschreibung:
+      Ideal für alltägliche Beleuchtung oder besondere Anlässe. Hergestellt aus hochwertigem, umweltfreundlichem Stearin.
+  en:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  es:
+    name: Vela de Cristal Mármol Multicolor – Punta Redondeada – Altura 12/15/20/25 cm – Diámetro 5 cm.
+    description: |-
+      Especificaciones:
+
+      Altura: 12–25 cm
+
+      Diámetro: 5 cm
+
+      Duración: 10–12 horas
+
+      Paquete de 10
+
+      Estearina ecológica
+
+      Sin humo negro
+  fr:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  hi:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  ja:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  kr:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  ms:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  pt:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  ru:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  th:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  vi:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.
+  zh:
+    name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
+    description: |-
+      Specifications:
+
+      Heights: 12, 15, 20, 25 cm
+
+      Diameter: 5 cm
+
+      Burn time: 10–12 hours
+
+      10 sticks per pack
+
+      Eco-friendly stearin
+
+      Smoke-free
+
+      Description:
+      This candle offers stable, bright light for up to 10 hours without producing black smoke. Suitable for both daily use and special occasions.

@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+/*
+ * Tema lama (tailwind.config.js) tidak punya ekstensi: warna dan font memakai
+ * default Tailwind (amber, gray, green, blue, font sans sistem). Jadi tidak ada
+ * yang perlu dipindah selain font stack eksplisit tanpa webfont (tanpa CLS).
+ */
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji";
+}
+
+/* Tailwind 4 memakai currentColor untuk border default; v3 memakai gray-200. */
+@layer base {
+  *,
+  ::after,
+  ::before {
+    border-color: var(--color-gray-200);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* Animasi masuk hero (pengganti framer-motion), mati kalau user minta reduced motion. */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@utility animate-fade-up {
+  animation: fade-up 0.8s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+  }
+}

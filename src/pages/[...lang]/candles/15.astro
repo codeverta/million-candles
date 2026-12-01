@@ -1,0 +1,268 @@
+---
+// Halaman showcase lilin kristal. Port dari pages/candles/15.tsx, teks dan
+// foto (Unsplash) sama. Tombol pesan sekarang membuka WhatsApp, karena
+// tombol keranjang di situs lama tidak melakukan apa-apa.
+import Site from "../../../layouts/Site.astro";
+import Icon from "../../../components/Icon.astro";
+import { allLocalePaths, type Locale } from "../../../i18n";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, whatsappLink } from "../../../site";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+
+const colors = [
+  { name: "white", color: "#ffffff", label: "Putih" },
+  { name: "red", color: "#dc2626", label: "Merah" },
+  { name: "pink", color: "#ec4899", label: "Pink" },
+  { name: "purple", color: "#9333ea", label: "Ungu" },
+  { name: "blue", color: "#2563eb", label: "Biru" },
+  { name: "green", color: "#059669", label: "Hijau" },
+  { name: "yellow", color: "#eab308", label: "Kuning" },
+  { name: "orange", color: "#ea580c", label: "Oranye" },
+];
+const images = [
+  "https://images.unsplash.com/photo-1540932239986-30128078f3c5?w=600&h=600&fit=crop",
+  "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&h=600&fit=crop",
+];
+const features = [
+  { icon: "clock", title: "Tahan Lama", desc: "Hingga 8 jam nyala" },
+  { icon: "palette", title: "Desain Elegan", desc: "Tekstur marble premium" },
+  { icon: "leaf", title: "Ramah Lingkungan", desc: "Stearin berkualitas tinggi" },
+  { icon: "star", title: "Multi Warna", desc: "Berbagai pilihan warna" },
+] as const;
+const occasions = [
+  { title: "Pernikahan", image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=300&h=200&fit=crop" },
+  { title: "Ibadah", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=200&fit=crop" },
+  { title: "Dinner Romantis", image: "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=300&h=200&fit=crop" },
+  { title: "Relaksasi", image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=300&h=200&fit=crop" },
+];
+const order = whatsappLink("Halo saya ingin memesan \nLilin Kristal Premium");
+---
+
+<Site locale={locale} path="/candles/15" title={DEFAULT_TITLE} description={DEFAULT_DESCRIPTION}>
+  <div class="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50">
+    <div class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-r from-orange-600/20 to-amber-600/20"></div>
+      <div class="relative mx-auto max-w-7xl px-4 py-20">
+        <div class="mb-16 text-center">
+          <h1 class="mb-6 text-5xl font-bold tracking-tight text-gray-900 md:text-7xl">
+            Million <span class="text-orange-600">Candles</span>
+          </h1>
+          <p class="mx-auto max-w-3xl text-xl leading-relaxed text-gray-700 md:text-2xl">
+            Lilin Kristal Premium dengan Desain Elegan dan Daya Tahan Luar Biasa
+          </p>
+        </div>
+
+        <div class="grid items-center gap-16 lg:grid-cols-2">
+          <div class="relative" data-slider>
+            <div class="relative aspect-square overflow-hidden rounded-3xl bg-white shadow-2xl">
+              <img
+                data-slide-main
+                src={images[0]}
+                alt="Lilin Million Candles"
+                width="600"
+                height="600"
+                fetchpriority="high"
+                class="h-full w-full object-cover transition-all duration-500"
+              />
+              <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+              <button type="button" data-slide-prev aria-label="Foto sebelumnya" class="absolute start-4 top-1/2 -translate-y-1/2 rounded-full bg-white/80 p-3 text-gray-800 shadow-lg transition-all duration-200 hover:scale-110 hover:bg-white">
+                <Icon name="left" class="h-6 w-6 rtl:rotate-180" />
+              </button>
+              <button type="button" data-slide-next aria-label="Foto berikutnya" class="absolute end-4 top-1/2 -translate-y-1/2 rounded-full bg-white/80 p-3 text-gray-800 shadow-lg transition-all duration-200 hover:scale-110 hover:bg-white">
+                <Icon name="right" class="h-6 w-6 rtl:rotate-180" />
+              </button>
+              <div class="absolute bottom-4 left-1/2 flex -translate-x-1/2 space-x-2">
+                {images.map((_, i) => (
+                  <button type="button" data-slide-dot={i} aria-label={`Foto ${i + 1}`} class={`h-3 w-3 rounded-full transition-all duration-200 ${i === 0 ? "bg-white" : "bg-white/50"}`}></button>
+                ))}
+              </div>
+            </div>
+            <div class="mt-6 flex justify-center space-x-4">
+              {images.map((img, i) => (
+                <button
+                  type="button"
+                  data-slide-thumb={i}
+                  aria-label={`Thumbnail ${i + 1}`}
+                  class={`h-20 w-20 overflow-hidden rounded-xl transition-all duration-200 ${i === 0 ? "scale-110 ring-4 ring-orange-500" : "opacity-70 hover:opacity-100"}`}
+                >
+                  <img src={img} alt={`Thumbnail ${i + 1}`} width="80" height="80" loading="lazy" class="h-full w-full object-cover" />
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div class="space-y-8">
+            <div>
+              <h2 class="mb-4 text-4xl font-bold text-gray-900">Lilin Kristal Premium</h2>
+              <p class="text-lg leading-relaxed text-gray-600">
+                Lilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 8 jam. Cocok untuk
+                mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang
+                ramah lingkungan.
+              </p>
+            </div>
+
+            <div data-colors>
+              <h3 class="mb-4 text-xl font-semibold text-gray-900">Pilih Warna Favorit Anda</h3>
+              <div class="grid grid-cols-4 gap-3">
+                {colors.map((c, i) => (
+                  <button
+                    type="button"
+                    data-color={c.name}
+                    aria-pressed={i === 0 ? "true" : "false"}
+                    class="relative rounded-xl border-2 border-gray-200 p-4 transition-all duration-200 hover:scale-105 hover:border-gray-300 aria-pressed:border-orange-500 aria-pressed:ring-4 aria-pressed:ring-orange-200"
+                  >
+                    <div
+                      class="mx-auto mb-2 h-8 w-8 rounded-full shadow-lg"
+                      style={`background-color:${c.color};${c.name === "white" ? "border:2px solid #e5e7eb" : ""}`}
+                    ></div>
+                    <span class="text-sm font-medium text-gray-700">{c.label}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-white/50 bg-white/70 p-6 backdrop-blur-sm">
+              <h3 class="mb-4 text-xl font-semibold text-gray-900">Spesifikasi Produk</h3>
+              <div class="grid grid-cols-2 gap-4 text-sm">
+                <div class="space-y-2">
+                  <div class="flex justify-between"><span class="text-gray-600">Tinggi:</span><span class="font-medium">20 cm</span></div>
+                  <div class="flex justify-between"><span class="text-gray-600">Diameter:</span><span class="font-medium">2.3 cm</span></div>
+                </div>
+                <div class="space-y-2">
+                  <div class="flex justify-between"><span class="text-gray-600">Berat:</span><span class="font-medium">190 gram</span></div>
+                  <div class="flex justify-between"><span class="text-gray-600">Bahan:</span><span class="font-medium">Stearin</span></div>
+                </div>
+              </div>
+              <div class="mt-4 border-t border-gray-200 pt-4">
+                <p class="text-xs italic text-gray-500">*Sticker label dapat dilepas</p>
+              </div>
+            </div>
+
+            <a
+              href={order}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-placement="candles-15"
+              class="flex items-center justify-center space-x-2 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 px-8 py-4 text-lg font-semibold text-white shadow-lg transition-all duration-200 hover:scale-105 hover:from-orange-700 hover:to-amber-700"
+            >
+              <Icon name="cart" class="h-5 w-5" />
+              <span>Pesan via WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white/30 py-20 backdrop-blur-sm">
+      <div class="mx-auto max-w-7xl px-4">
+        <h2 class="mb-16 text-center text-4xl font-bold text-gray-900">Keunggulan Produk</h2>
+        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+          {features.map((f) => (
+            <div class="group text-center">
+              <div class="mb-6 inline-flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-r from-orange-500 to-amber-500 text-white shadow-lg transition-transform duration-200 group-hover:scale-110">
+                <Icon name={f.icon} class="h-8 w-8" />
+              </div>
+              <h3 class="mb-3 text-xl font-semibold text-gray-900">{f.title}</h3>
+              <p class="text-gray-600">{f.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <div class="py-20">
+      <div class="mx-auto max-w-4xl px-4 text-center">
+        <h2 class="mb-8 text-4xl font-bold text-gray-900">Lihat Lilin Kami Beraksi</h2>
+        <div class="relative aspect-video overflow-hidden rounded-3xl shadow-2xl">
+          <img
+            src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&h=450&fit=crop"
+            alt="Video Preview"
+            width="800"
+            height="450"
+            loading="lazy"
+            class="h-full w-full object-cover"
+          />
+          <div class="absolute inset-0 flex items-center justify-center bg-black/30">
+            <span class="rounded-full bg-white/90 p-6 text-orange-600 shadow-xl"><Icon name="play" class="h-12 w-12 ms-1" /></span>
+          </div>
+          <div class="absolute bottom-6 start-6 text-start text-white">
+            <h3 class="mb-2 text-xl font-semibold">Panduan Penggunaan &amp; Review</h3>
+            <p class="text-white/80">Durasi: 3 menit 45 detik</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-gradient-to-r from-orange-100 to-amber-100 py-20">
+      <div class="mx-auto max-w-7xl px-4">
+        <div class="mb-16 text-center">
+          <h2 class="mb-6 text-4xl font-bold text-gray-900">Perfect untuk Setiap Momen Spesial</h2>
+          <p class="mx-auto max-w-3xl text-xl text-gray-600">
+            Lilin premium kami cocok untuk berbagai acara dan suasana yang ingin Anda ciptakan
+          </p>
+        </div>
+        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
+          {occasions.map((o) => (
+            <div class="group">
+              <div class="relative mb-4 aspect-[4/3] overflow-hidden rounded-2xl shadow-lg transition-all duration-300 group-hover:shadow-xl">
+                <img src={o.image} alt={o.title} width="300" height="200" loading="lazy" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" />
+              </div>
+              <h3 class="text-center text-xl font-semibold text-gray-900 transition-colors duration-200 group-hover:text-orange-600">{o.title}</h3>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-gradient-to-r from-orange-600 to-amber-600 py-20">
+      <div class="mx-auto max-w-4xl px-4 text-center text-white">
+        <h2 class="mb-6 text-4xl font-bold md:text-5xl">Rasakan Perbedaannya Sekarang!</h2>
+        <p class="mb-10 text-xl opacity-90">Dapatkan lilin premium dengan kualitas terbaik untuk momen spesial Anda</p>
+        <a
+          href={order}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-placement="candles-15"
+          class="inline-flex items-center space-x-3 rounded-xl bg-white px-12 py-4 text-lg font-semibold text-orange-600 shadow-lg transition-all duration-200 hover:scale-105 hover:bg-gray-100"
+        >
+          <Icon name="cart" class="h-6 w-6" />
+          <span>Pesan Sekarang</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</Site>
+
+<script>
+  // Slider foto dan pilihan warna (state React lama jadi atribut DOM).
+  const slider = document.querySelector<HTMLElement>("[data-slider]");
+  const main = slider?.querySelector<HTMLImageElement>("[data-slide-main]");
+  const thumbs = [...(slider?.querySelectorAll<HTMLButtonElement>("[data-slide-thumb]") ?? [])];
+  const dots = [...(slider?.querySelectorAll<HTMLButtonElement>("[data-slide-dot]") ?? [])];
+  let current = 0;
+  const show = (i: number) => {
+    if (!main || thumbs.length === 0) return;
+    current = (i + thumbs.length) % thumbs.length;
+    main.src = thumbs[current].querySelector("img")!.src.replace(/w=\d+&h=\d+/, "w=600&h=600");
+    thumbs.forEach((t, n) => {
+      t.classList.toggle("ring-4", n === current);
+      t.classList.toggle("ring-orange-500", n === current);
+      t.classList.toggle("scale-110", n === current);
+      t.classList.toggle("opacity-70", n !== current);
+    });
+    dots.forEach((d, n) => {
+      d.classList.toggle("bg-white", n === current);
+      d.classList.toggle("bg-white/50", n !== current);
+    });
+  };
+  slider?.querySelector("[data-slide-prev]")?.addEventListener("click", () => show(current - 1));
+  slider?.querySelector("[data-slide-next]")?.addEventListener("click", () => show(current + 1));
+  thumbs.forEach((t, i) => t.addEventListener("click", () => show(i)));
+  dots.forEach((d, i) => d.addEventListener("click", () => show(i)));
+
+  const colors = [...document.querySelectorAll<HTMLButtonElement>("[data-color]")];
+  colors.forEach((c) =>
+    c.addEventListener("click", () => colors.forEach((x) => x.setAttribute("aria-pressed", String(x === c))))
+  );
+</script>

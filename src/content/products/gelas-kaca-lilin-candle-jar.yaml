@@ -1,0 +1,619 @@
+# Gelas Kaca Lilin / Candle Jar
+# URL: /products/gelas-kaca-lilin-candle-jar (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 17
+code: W-GLS
+price: 5000
+stock: 1003
+images: []
+i18n:
+  id:
+    name: Gelas Kaca Lilin / Candle Jar
+    description: |-
+      Nama Produk: Gelas Kaca Lilin / Candle Jar
+      Ukuran:
+
+      Tinggi: 6 cm
+
+      Diameter: 5 cm
+
+      Fitur Utama:
+
+      🔹 Material Berkualitas: Terbuat dari kaca bening yang kuat, tebal, dan tahan panas.
+
+      🔹 Desain Elegan: Bentuk sederhana dan transparan, cocok untuk menampilkan warna lilin dengan lebih indah.
+
+      🔹 Serbaguna: Bisa digunakan untuk lilin aromaterapi, lilin dekorasi, lilin souvenir, maupun lilin custom.
+
+      🔹 Reusable: Setelah lilin habis, gelas dapat digunakan kembali sebagai wadah mini, pot tanaman kecil, atau dekorasi rumah.
+
+      🔹 Aman Digunakan: Material kaca food-grade, aman untuk lilin indoor, tidak mudah pecah saat terkena panas lilin.
+
+      Keunggulan:
+
+      ✅ Memberikan tampilan lilin lebih premium & profesional
+      ✅ Cocok untuk acara pernikahan, ulang tahun, dekorasi rumah, hingga souvenir
+      ✅ Ukuran compact, mudah dibawa dan diletakkan di mana saja
+      ✅ Mendukung hasil lilin yang rapi, tahan lama, dan eksklusif
+
+      Penggunaan:
+
+      Lilin aromaterapi
+
+      Lilin souvenir pernikahan / acara khusus
+
+      Lilin dekoratif rumah & kafe
+
+      DIY candle making
+  ar:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  bn:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  de:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  en:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  es:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  fr:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  hi:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  ja:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  kr:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  ms:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  pt:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  ru:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  th:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  vi:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making
+  zh:
+    name: Glass Candle Jar
+    description: |-
+      Product Name: Glass Candle Jar
+      Size:
+
+      Height: 6 cm
+
+      Diameter: 5 cm
+
+      Key Features:
+
+      🔹 High-Quality Material: Made from clear, thick, and heat-resistant glass.
+
+      🔹 Elegant Design: Simple and transparent look, perfect for showcasing candle colors beautifully.
+
+      🔹 Versatile Use: Suitable for aromatherapy candles, decorative candles, souvenir candles, or custom candle making.
+
+      🔹 Reusable: Once the candle is finished, the jar can be reused as a mini container, small plant pot, or home décor piece.
+
+      🔹 Safe to Use: Food-grade glass material, safe for indoor candles, and resistant to heat without breaking easily.
+
+      Advantages:
+
+      ✅ Provides a premium and professional look for candles
+      ✅ Perfect for weddings, birthdays, home decorations, or souvenirs
+      ✅ Compact size, easy to carry and place anywhere
+      ✅ Supports neat, long-lasting, and exclusive candle results
+
+      Applications:
+
+      Aromatherapy candles
+
+      Wedding or event souvenir candles
+
+      Decorative candles for homes & cafés
+
+      DIY candle making

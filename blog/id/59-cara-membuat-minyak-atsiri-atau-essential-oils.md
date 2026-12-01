@@ -1,7 +1,7 @@
 ---
 title: "Cara Membuat Essential Oils dan Jenis2nya: Panduan Lengkap untuk Pemula"
 date: "2025-04-21"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FLILXxlETubzhZ9kdR27S0KwYgxVPRPFXdCfvk85s.png?alt=media"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Temukan cara membuat essential oils dan jenis2nya dalam panduan lengkap ini. Pelajari manfaat, alat yang dibutuhkan, hingga resep mudah untuk membuat minyak atsiri sendiri di rumah!"
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
 ---

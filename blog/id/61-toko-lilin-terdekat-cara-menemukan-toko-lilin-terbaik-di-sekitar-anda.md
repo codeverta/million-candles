@@ -1,7 +1,7 @@
 ---
 title: "Toko Lilin Terdekat: Cara Menemukan yang Terbaik di Sekitar Anda (Panduan 2025)"
 date: "2025-04-27"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FLILXxlETubzhZ9kdR27S0KwYgxVPRPFXdCfvk85s.png?alt=media"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Toko lilin terdekat - Temukan panduan lengkap untuk memilih toko lilin terbaik di sekitar Anda. Tips praktis, rekomendasi kota besar, dan FAQ 2024!"
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
 ---

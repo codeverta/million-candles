@@ -47,3 +47,6 @@ next-env.d.ts
 # Secret: jangan commit service account
 backend/firebasecredentials.json
 *firebase-adminsdk*.json
+dist/
+.astro/
+.wrangler/

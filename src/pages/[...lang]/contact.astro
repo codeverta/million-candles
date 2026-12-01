@@ -1,0 +1,227 @@
+---
+// Kontak. Port dari pages/contact.tsx. Form TIDAK dikirim ke server: tombol
+// kirim memvalidasi lalu membuka WhatsApp dengan detail yang diisi
+// (src/lib/inquiry.ts). Teks `contact.*` tidak ada di JSON locale, jadi semua
+// bahasa memakai teks default seperti situs lama; teks inquiry hanya en/id.
+import Site from "../../layouts/Site.astro";
+import Icon from "../../components/Icon.astro";
+import { allLocalePaths, type Locale } from "../../i18n";
+import { tOr } from "../../lib/tOr";
+import { inquiryLang, segmentedInquiryMessage } from "../../lib/inquiry";
+import { whatsappLink } from "../../site";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+const lang = inquiryLang(locale);
+const en = lang === "en";
+const c = (key: string, fallback: string) => tOr(locale, `contact.${key}`, fallback);
+
+const input =
+  "w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 focus:border-transparent focus:ring-2 focus:ring-amber-500 focus:outline-none";
+const labelCls = "mb-1 block text-sm font-medium text-gray-700";
+const fieldLabels = {
+  name: c("form.name_label", "Full Name"),
+  email: c("form.email_label", "Email Address"),
+  phone: c("form.phone_label", "Phone Number"),
+  subject: c("form.subject_label", "Subject"),
+  message: c("form.message_label", "Message"),
+};
+const L = {
+  choose: en ? "Choose the buyer path that fits you:" : "Pilih jalur inquiry yang sesuai:",
+  shop: en ? "I represent a religious-supply shop" : "Saya mewakili toko perlengkapan ibadah",
+  church: en ? "I represent a church" : "Saya mewakili gereja",
+  represent: en ? "I represent" : "Saya mewakili",
+  pick: en ? "Choose one" : "Pilih salah satu",
+  shopOpt: en ? "Religious-supply shop" : "Toko perlengkapan ibadah",
+  churchOpt: en ? "Church" : "Gereja",
+  send: en ? "Open WhatsApp to send" : "Buka WhatsApp untuk mengirim",
+  note: en
+    ? "WhatsApp opens with your details filled in. Tap Send in WhatsApp to deliver the inquiry."
+    : "WhatsApp akan terbuka dengan detail terisi. Tekan Kirim di WhatsApp untuk mengirim inquiry.",
+  h2: en ? "Questions about products or ordering?" : "Ada pertanyaan tentang produk atau pemesanan?",
+  p: en
+    ? "Tell us whether you represent a religious-supply shop or a church, which products you are considering, and what information you need."
+    : "Ceritakan apakah Anda mewakili toko perlengkapan ibadah atau gereja, produk yang sedang dipertimbangkan, dan informasi yang dibutuhkan.",
+};
+const waQuestion = en
+  ? "Hello, I have a question about your candles."
+  : "Halo, saya ingin bertanya tentang produk lilin.";
+---
+
+<Site
+  locale={locale}
+  path="/contact"
+  title={c("page_title", "Contact Us | Handcrafted Indonesian Candles")}
+  description={c(
+    "meta_description",
+    "Get in touch with our team for inquiries, custom orders, or to learn more about our handcrafted candles."
+  )}
+>
+  <div class="w-full animate-fade-up bg-gradient-to-b from-amber-50 to-white text-gray-700">
+    <div class="mx-auto max-w-6xl px-4 pb-16 pt-20 sm:px-6 lg:px-8">
+      <div class="mb-12 flex flex-col items-center text-center">
+        <h1 class="mb-4 text-4xl font-bold text-amber-800 md:text-5xl">{c("hero_title", "Contact Us")}</h1>
+        <div class="mb-6 h-1 w-24 rounded bg-amber-500"></div>
+        <p class="max-w-3xl text-lg text-gray-700 md:text-xl">
+          {c("hero_subtitle", "We'd love to hear from you. Get in touch with our team for any questions, custom orders, or feedback.")}
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="w-full bg-white py-12 md:py-20">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+        <div class="lg:col-span-1">
+          <div class="rounded-2xl bg-gray-50 p-8 shadow-lg">
+            <h2 class="mb-6 text-2xl font-bold text-amber-800">{c("info_title", "Get In Touch")}</h2>
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-amber-100 text-amber-600">
+                  <Icon name="bag" class="h-5 w-5" />
+                </div>
+                <div class="ms-4">
+                  <p class="text-sm font-medium text-gray-900">WhatsApp</p>
+                  <a
+                    href={whatsappLink(waQuestion)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-wa-placement="contact-info"
+                    class="text-base text-amber-600 hover:underline"
+                    dir="ltr">+62 815-7895-6156</a>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-amber-100 text-amber-600">
+                  <Icon name="phone" class="h-5 w-5" />
+                </div>
+                <div class="ms-4">
+                  <p class="text-sm font-medium text-gray-900">{c("phone_label", "Phone")}</p>
+                  <a href="tel:+6281578956156" class="text-base text-amber-600 hover:underline" dir="ltr">+62 815-7895-6156</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <div class="rounded-2xl bg-white p-8 shadow-lg">
+            <h2 class="mb-6 text-2xl font-bold text-amber-800">{c("form_title", "Send Us a Message")}</h2>
+
+            <div class="mb-6 rounded-lg border border-amber-200 bg-amber-50 p-4">
+              <p class="mb-3 font-medium text-amber-900">{L.choose}</p>
+              <div class="grid gap-3 sm:grid-cols-2">
+                {
+                  (["shop", "church"] as const).map((segment) => (
+                    <a
+                      href={whatsappLink(segmentedInquiryMessage(segment, lang))}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-wa-placement="contact"
+                      data-wa-segment={segment}
+                      class="rounded-lg bg-green-700 px-4 py-3 text-center font-medium text-white hover:bg-green-800"
+                    >
+                      {L[segment]}
+                    </a>
+                  ))
+                }
+              </div>
+            </div>
+
+            <form id="contact-form" class="space-y-6" novalidate data-lang={lang}>
+              <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+                <div>
+                  <label for="name" class={labelCls}>{fieldLabels.name}*</label>
+                  <input type="text" id="name" name="name" required maxlength="120" class={input} placeholder={c("form.name_placeholder", "Your name")} />
+                </div>
+                <div>
+                  <label for="email" class={labelCls}>{fieldLabels.email}*</label>
+                  <input type="email" id="email" name="email" required maxlength="254" class={input} placeholder={c("form.email_placeholder", "your.email@example.com")} />
+                </div>
+              </div>
+
+              <div>
+                <label for="segment" class={labelCls}>{L.represent}*</label>
+                <select id="segment" name="segment" required class={input}>
+                  <option value="" disabled selected>{L.pick}</option>
+                  <option value="shop">{L.shopOpt}</option>
+                  <option value="church">{L.churchOpt}</option>
+                </select>
+              </div>
+
+              <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+                <div>
+                  <label for="phone" class={labelCls}>{fieldLabels.phone}</label>
+                  <input type="tel" id="phone" name="phone" maxlength="30" class={input} placeholder={c("form.phone_placeholder", "+62-xxx-xxxx")} />
+                </div>
+                <div>
+                  <label for="subject" class={labelCls}>{fieldLabels.subject}*</label>
+                  <input type="text" id="subject" name="subject" required maxlength="120" class={input} placeholder={c("form.subject_placeholder", "How can we help?")} />
+                </div>
+              </div>
+
+              <div>
+                <label for="message" class={labelCls}>{fieldLabels.message}*</label>
+                <textarea id="message" name="message" required maxlength="2000" rows="6" class={input} placeholder={c("form.message_placeholder", "Your message here...")}></textarea>
+              </div>
+
+              <p data-form-error hidden role="alert" class="rounded-lg bg-red-100 p-3 text-sm text-red-800"></p>
+
+              <div class="flex flex-col gap-3 sm:flex-row sm:justify-end">
+                <button type="submit" class="rounded-lg bg-green-700 px-6 py-3 text-center font-medium text-white shadow-md transition hover:bg-green-800">
+                  {L.send}
+                </button>
+              </div>
+              <p class="text-sm text-gray-600">{L.note}</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="w-full bg-white py-16">
+    <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+      <h2 class="mb-4 text-3xl font-bold text-amber-800">{L.h2}</h2>
+      <p class="text-lg text-gray-700">{L.p}</p>
+    </div>
+  </section>
+</Site>
+
+<script>
+  // Tidak ada server: validasi, lalu buka WhatsApp dengan detail form.
+  import { contactInquiryMessage, type InquiryLang, type Segment } from "../../lib/inquiry";
+  import { whatsappLink } from "../../site";
+
+  const form = document.querySelector<HTMLFormElement>("#contact-form");
+  const error = form?.querySelector<HTMLElement>("[data-form-error]");
+  form?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (!error) return;
+    if (!form.checkValidity()) {
+      const bad = form.querySelector<HTMLInputElement>(":invalid");
+      error.textContent = bad?.validationMessage ?? "";
+      error.hidden = false;
+      form.reportValidity();
+      return;
+    }
+    error.hidden = true;
+    const v = (name: string) => (form.elements.namedItem(name) as HTMLInputElement).value;
+    const segment = v("segment") as Segment;
+    const message = contactInquiryMessage(
+      { segment, name: v("name"), email: v("email"), phone: v("phone"), subject: v("subject"), message: v("message") },
+      (form.dataset.lang ?? "id") as InquiryLang
+    );
+    const gtag = (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
+    if (typeof gtag === "function") {
+      gtag("event", "whatsapp_click", {
+        event_category: "inquiry",
+        buyer_segment: segment,
+        cta_placement: "contact-form",
+        page_path: location.pathname,
+      });
+    }
+    window.open(whatsappLink(message), "_blank", "noopener,noreferrer");
+  });
+  form?.addEventListener("input", () => error && (error.hidden = true));
+</script>

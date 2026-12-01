@@ -1,0 +1,19 @@
+---
+// Pembuat invoice (noindex). Satu-satunya halaman yang memuat React: island
+// `client:only="react"`. Situs lama membangunnya untuk semua locale.
+import Site from "../../layouts/Site.astro";
+import InvoiceApp from "../../components/invoice/InvoiceApp.tsx";
+import { allLocalePaths, type Locale } from "../../i18n";
+import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from "../../site";
+
+export const getStaticPaths = allLocalePaths;
+const { locale } = Astro.props as { locale: Locale };
+---
+
+<Site locale={locale} path="/invoice" title={DEFAULT_TITLE} description={DEFAULT_DESCRIPTION} noindex>
+  <InvoiceApp client:only="react">
+    <div slot="fallback" class="mx-auto max-w-3xl px-4 py-12">
+      <h1 class="mb-3 text-3xl font-semibold">Invoice</h1>
+    </div>
+  </InvoiceApp>
+</Site>

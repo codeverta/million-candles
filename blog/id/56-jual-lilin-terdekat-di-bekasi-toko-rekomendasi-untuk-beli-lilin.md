@@ -1,7 +1,7 @@
 ---
 title: "Jual Lilin Terdekat di Bekasi: 9 Toko Rekomendasi untuk Beli Lilin Favoritmu!"
 date: "2025-04-21"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FLILXxlETubzhZ9kdR27S0KwYgxVPRPFXdCfvk85s.png?alt=media"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Jual Lilin Terdekat di Bekasi – Inilah 9 toko terbaik yang jual lilin aromaterapi, lilin besar, dan souvenir lilin di Bekasi. Cek juga cara belanja mudah di Souvenirlilin.id!"
 tags: "toko lilin terdekat, toko lilin aromaterapi, jual lilin besar terdekat"
 ---

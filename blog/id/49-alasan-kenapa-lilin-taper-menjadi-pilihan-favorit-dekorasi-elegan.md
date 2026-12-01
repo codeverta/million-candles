@@ -1,7 +1,6 @@
 ---
 title: "Lilin taper memberikan sentuhan estetik dan romantis untuk setiap ruangan. Temukan tempat *jual lilin taper terdekat* dan pesan di www.souvenirlilin.id sekarang juga!"
 date: "2025-04-19"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FV3kq1X85NIuiH4lhlsGrPpuaQjbG932lKdjWjHFe.png?alt=media"
 desc: "Temukan cara membuat Reed diffuser sendiri di rumah dengan bahan alami. Panduan lengkap, mudah, dan hemat untuk mengharumkan ruangan secara alami."
 tags: "lilin taper, jumat agung, jual lilin paskah, toko lilin terdekat, jual lilin taper terdekat"
 ---
@@ -38,7 +37,7 @@ Dalam ruang spa, yoga, maupun meditasi, lilin taper digunakan untuk menciptakan 
 
 ---
 
-![Lilin Pilar Ibadah](https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FV3kq1X85NIuiH4lhlsGrPpuaQjbG932lKdjWjHFe.png?alt=media)
+![Lilin Pilar Ibadah](/images/blog/lilin-pilar-ibadah.webp)
 
 ## **Kelebihan Menggunakan Lilin Taper**
 

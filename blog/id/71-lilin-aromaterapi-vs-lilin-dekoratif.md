@@ -1,7 +1,6 @@
 ---
 title: "Lilin Aromaterapi vs Lilin Dekoratif: Mana yang Cocok untuk Interior Rumahmu?"
 date: "2025-05-15"
-image: "https://images.unsplash.com/photo-1603026241819-5953604a1b1f"
 desc: "Pilih lilin yang tepat untuk memperindah ruangan Anda. Bandingkan kelebihan lilin aromaterapi dan lilin dekoratif untuk menemukan yang paling sesuai dengan gaya hidup dan interior rumah Anda."
 tags: "lilin aromaterapi, lilin dekoratif, dekorasi rumah"
 toc: true

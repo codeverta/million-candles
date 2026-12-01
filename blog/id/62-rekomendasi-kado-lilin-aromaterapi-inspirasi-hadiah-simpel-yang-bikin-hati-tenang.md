@@ -1,7 +1,7 @@
 ---
 title: "Ide Kado Lilin Aromaterapi: 17 Inspirasi Hadiah Simpel yang Bikin Hati Tenang"
 date: "2025-04-27"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FLILXxlETubzhZ9kdR27S0KwYgxVPRPFXdCfvk85s.png?alt=media"
+image: "/images/blog/lilin-aromaterapi.webp"
 desc: "kini jadi pilihan populer! Temukan 17 inspirasi hadiah lilin aromaterapi yang simpel tapi penuh makna di artikel ini."
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
 ---

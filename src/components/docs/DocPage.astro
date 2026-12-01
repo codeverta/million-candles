@@ -1,0 +1,111 @@
+---
+// Halaman dokumen dengan daftar isi (terms, privacy, return, shipping),
+// port dari pages/terms.tsx. Judul/deskripsi ikut frontmatter file .md.
+import Site from "../../layouts/Site.astro";
+import { loadDocument, type DocName } from "../../lib/documents";
+import type { Locale } from "../../i18n";
+
+interface Props {
+  locale: Locale;
+  path: string;
+  name: DocName;
+  fallbackTitle: string;
+  fallbackDescription: string;
+  /** <title> tetap (privacy dan shipping lama menulisnya langsung di kode). */
+  fixedTitle?: string;
+  /** Header halaman dengan H1: "meta" = judul frontmatter, atau teks tetap. Kosong = tanpa header. */
+  header?: string;
+}
+const { locale, path, name, fallbackTitle, fallbackDescription, fixedTitle, header } = Astro.props;
+const doc = await loadDocument(locale, name);
+const { meta } = doc;
+
+// Beri id pada h2 supaya daftar isi bisa menautnya (sama dengan skrip situs lama).
+const body = doc.html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m, inner: string) => {
+  const id = inner
+    .replace(/<[^>]*>/g, "")
+    .toLowerCase()
+    .replace(/[^\w\s]/g, "")
+    .replace(/\s+/g, "-");
+  return `<h2 id="${id}">${inner}</h2>`;
+});
+---
+
+<Site
+  locale={locale}
+  path={path}
+  title={fixedTitle ?? (meta.title || fallbackTitle)}
+  description={meta.description || fallbackDescription}
+>
+  <div class="min-h-screen bg-gray-50">
+    {
+      header && (
+        <header class="bg-white shadow-sm">
+          <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+            <h1 class="text-2xl font-bold text-gray-900">{header === "meta" ? meta.title || fallbackTitle : header}</h1>
+            <button
+              type="button"
+              onclick="history.back()"
+              class="inline-flex items-center rounded-md border border-gray-300 bg-white px-3 py-1.5 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50 print:hidden"
+            >
+              <span class="rtl:hidden">←</span><span class="hidden rtl:inline">→</span>&nbsp;Back
+            </button>
+          </div>
+        </header>
+      )
+    }
+    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+        {
+          doc.sections.length > 0 && (
+            <aside class="hidden lg:col-span-3 lg:block">
+              <div class="sticky top-6 rounded-lg bg-white p-6 shadow-md">
+                <h2 class="mb-4 text-lg font-medium text-gray-900">Table of Contents</h2>
+                <nav class="space-y-1">
+                  {doc.sections.map((s) => (
+                    <a href={`#${s.anchor}`} class="block rounded-md px-3 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900">
+                      {s.title}
+                    </a>
+                  ))}
+                </nav>
+              </div>
+            </aside>
+          )
+        }
+        <div class:list={["mt-6 lg:mt-0", doc.sections.length > 0 ? "lg:col-span-9" : "lg:col-span-12"]}>
+          <div class="overflow-hidden rounded-lg bg-white shadow-md">
+            {
+              doc.sections.length > 0 && (
+                <details class="border-b border-gray-200 p-4 lg:hidden">
+                  <summary class="cursor-pointer font-medium text-gray-900">Table of Contents</summary>
+                  <nav class="mt-3 space-y-1 border-s-2 border-gray-200 ps-2 pe-4">
+                    {doc.sections.map((s) => (
+                      <a href={`#${s.anchor}`} class="block py-2 text-sm text-gray-700 hover:text-gray-900">
+                        {s.title}
+                      </a>
+                    ))}
+                  </nav>
+                </details>
+              )
+            }
+            <div class="px-6 py-8">
+              <div
+                class="prose prose-blue max-w-none prose-h2:mt-8 prose-h2:border-t prose-h2:border-gray-100 prose-h2:pt-6 prose-h2:scroll-mt-20"
+                set:html={body}
+              />
+            </div>
+            <div class="flex items-center justify-between bg-gray-50 px-6 py-4">
+              <p class="text-sm text-gray-500">
+                {meta.version && `Version ${meta.version} - `}
+                {meta.lastUpdated && `Last updated: ${meta.lastUpdated}`}
+              </p>
+              <a href="#main" class="rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50 print:hidden">
+                Back to top
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</Site>

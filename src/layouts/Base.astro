@@ -1,0 +1,153 @@
+---
+// Satu-satunya tempat tag <head>. Semua halaman lewat layout ini supaya
+// title, canonical, hreflang, OG, dan JSON-LD konsisten. Nilai default
+// meniru situs Next.js lama (pages/_app.tsx, pages/_document.tsx) agar SEO
+// yang sudah berjalan tidak berubah.
+import "../styles/global.css";
+import {
+  absoluteUrl,
+  alternates,
+  langTag,
+  LOCALES,
+  ogLocale,
+  SITE_URL,
+  textDirection,
+  type Locale,
+} from "../i18n";
+
+export interface Props {
+  locale: Locale;
+  /** Path tanpa prefix locale, mis. "/" atau "/posts/abc". */
+  path: string;
+  /** Isi <title>, dipakai apa adanya. */
+  title: string;
+  description: string;
+  /** og:title; default sama dengan title. */
+  ogTitle?: string;
+  ogDescription?: string;
+  ogType?: "website" | "article" | "product";
+  /** URL absolut atau path di /public. */
+  ogImage?: string;
+  ogImageAlt?: string;
+  keywords?: string;
+  /** Locale yang punya versi halaman ini (untuk hreflang). Default: semua. */
+  availableLocales?: readonly Locale[];
+  noindex?: boolean;
+  /** Objek JSON-LD tambahan untuk halaman ini. */
+  jsonLd?: Record<string, unknown>[];
+  /** Muat skrip AdSense (hanya artikel blog). */
+  ads?: boolean;
+}
+
+const {
+  locale,
+  path,
+  title,
+  description,
+  ogTitle = title,
+  ogDescription = description,
+  ogType = "website",
+  ogImage = "/og-image.png",
+  ogImageAlt = ogTitle,
+  keywords = "jual lilin, jual lilin jogja, lilin aromaterapi jogja, lilin batang, souvenir cantik, souvenir jogja, ud million candles, souvenir lilin, lilin warna, lilin hias, lilin berkualitas",
+  availableLocales = LOCALES,
+  noindex = false,
+  jsonLd = [],
+  ads = false,
+} = Astro.props;
+
+const GA_ID = "G-3T26EKXGFR";
+const ADSENSE_CLIENT = "ca-pub-2242816010232507";
+const SITE_NAME = "UD Million Candles";
+const TWITTER = "@souvenirlilin";
+
+const canonical = absoluteUrl(path, locale);
+const links = noindex ? [] : alternates(path, availableLocales);
+const ogImageUrl = new URL(ogImage, SITE_URL).href;
+const robots = noindex ? "noindex,follow" : "index,follow,max-image-preview:large";
+
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: SITE_NAME,
+  url: SITE_URL,
+  logo: `${SITE_URL}/logolilin.png`,
+};
+
+// Escape "<" supaya teks konten tidak bisa menutup tag <script>.
+const toJsonLd = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c");
+---
+
+<!doctype html>
+<html lang={langTag(locale)} dir={textDirection(locale)}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    <meta name="keywords" content={keywords} />
+    <link rel="canonical" href={canonical} />
+    {links.map((l) => <link rel="alternate" hreflang={l.hreflang} href={l.href} />)}
+
+    <meta property="og:title" content={ogTitle} />
+    <meta property="og:description" content={ogDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    {/* Ukuran hanya diketahui pasti untuk og-image.png bawaan. */}
+    {ogImage === "/og-image.png" && <meta property="og:image:width" content="1402" />}
+    {ogImage === "/og-image.png" && <meta property="og:image:height" content="1090" />}
+    <meta property="og:locale" content={ogLocale(locale)} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content={TWITTER} />
+    <meta name="twitter:creator" content={TWITTER} />
+
+    <meta name="theme-color" content="#2563eb" />
+    <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href="/rss.xml" />
+
+    <script type="application/ld+json" set:html={toJsonLd(organization)} />
+    {jsonLd.map((item) => <script type="application/ld+json" set:html={toJsonLd(item)} />)}
+
+    {/* gtag.js dimuat setelah halaman selesai (load + idle) supaya tidak
+        bersaing dengan render; event sebelum itu antre di dataLayer. */}
+    <script is:inline define:vars={{ GA_ID }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = gtag;
+      gtag("js", new Date());
+      gtag("config", GA_ID, { page_path: window.location.pathname });
+      function loadGtag() {
+        var s = document.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+        document.head.appendChild(s);
+      }
+      addEventListener("load", function () {
+        if ("requestIdleCallback" in window) requestIdleCallback(loadGtag, { timeout: 3000 });
+        else setTimeout(loadGtag, 1);
+      });
+    </script>
+    {
+      ads && (
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+          crossorigin="anonymous"
+        />
+      )
+    }
+    <slot name="head" />
+  </head>
+  <body class="min-h-screen bg-white text-gray-800 antialiased">
+    <slot />
+  </body>
+</html>

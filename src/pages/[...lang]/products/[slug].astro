@@ -1,0 +1,270 @@
+---
+// Halaman produk, statis untuk 24 produk x 16 bahasa. Order lewat WhatsApp
+// (langsung) atau keranjang di browser (src/scripts/cart.ts).
+//
+// Kontrak tombol keranjang (dibaca src/scripts/cart.ts):
+//   <button data-cart-add data-slug data-code data-name data-price data-url>
+//   jumlah diambil dari <input data-cart-qty> di dalam [data-product] yang sama.
+import { Picture } from "astro:assets";
+import { remark } from "remark";
+import html from "remark-html";
+import gfm from "remark-gfm";
+import Site from "../../../layouts/Site.astro";
+import { absoluteUrl, LOCALES, langParam, localizedPath, SITE_URL, type Locale } from "../../../i18n";
+import { formatPrice, getProducts, productText, summarize, type Product } from "../../../lib/products";
+import { orderMessage, whatsappLink } from "../../../site";
+
+export async function getStaticPaths() {
+  const products = await getProducts();
+  return LOCALES.flatMap((locale) =>
+    products.map((product) => ({
+      params: { lang: langParam(locale), slug: product.slug },
+      props: { locale, product },
+    }))
+  );
+}
+
+const { locale, product } = Astro.props as { locale: Locale; product: Product };
+const path = `/products/${product.slug}`;
+const url = absoluteUrl(path, locale);
+const { name, description } = productText(product, locale);
+const inStock = product.stock > 0;
+const descriptionHtml = String(await remark().use(html).use(gfm).process(description));
+
+const products = await getProducts();
+const others = products.filter((p) => p.slug !== product.slug);
+// 4 produk lain, dimulai setelah produk ini supaya tiap halaman berbeda.
+const start = products.findIndex((p) => p.slug === product.slug);
+const related = [...others.slice(start), ...others.slice(0, start)].slice(0, 4);
+
+const imageUrls = product.images.map((img) => new URL(img.src, SITE_URL).href);
+const fallbackImage = `${SITE_URL}/logolilin.png`;
+
+const productLd = {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    name,
+    description: summarize(description, 500),
+    sku: product.code,
+    image: imageUrls.length ? imageUrls : [fallbackImage],
+    brand: { "@type": "Brand", name: "UD Million Candles" },
+    offers: {
+      "@type": "Offer",
+      url,
+      priceCurrency: "IDR",
+      price: product.price,
+      itemCondition: "https://schema.org/NewCondition",
+      availability: inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+      hasMerchantReturnPolicy: {
+        "@type": "MerchantReturnPolicy",
+        merchantReturnLink: absoluteUrl("/return-policy", locale),
+      },
+    },
+};
+
+// Produk tanpa harga tidak diberi Product schema: Offer wajib punya harga, dan
+// harga tidak boleh dikarang.
+const jsonLd: Record<string, unknown>[] = [
+  ...(product.price > 0 ? [productLd] : []),
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: absoluteUrl("/", locale) },
+      { "@type": "ListItem", position: 2, name: "Products", item: absoluteUrl("/products", locale) },
+      { "@type": "ListItem", position: 3, name, item: url },
+    ],
+  },
+];
+
+const title = `${name} | UD Million Candles`;
+---
+
+<Site
+  locale={locale}
+  path={path}
+  title={title}
+  description={summarize(description)}
+  ogType="product"
+  ogImage={imageUrls[0]}
+  ogImageAlt={name}
+  jsonLd={jsonLd}
+>
+  <div class="mx-auto max-w-7xl px-4 py-8" data-product>
+    <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 overflow-hidden text-sm text-gray-500">
+      <a href={localizedPath("/", locale)} class="shrink-0 hover:text-amber-700">Home</a>
+      <span aria-hidden="true" class="shrink-0 rtl:rotate-180">›</span>
+      <a href={localizedPath("/products", locale)} class="shrink-0 hover:text-amber-700">Products</a>
+      <span aria-hidden="true" class="shrink-0 rtl:rotate-180">›</span>
+      <span class="truncate font-medium text-gray-900">{name}</span>
+    </nav>
+
+    <div class="grid gap-8 md:grid-cols-2">
+      <section aria-label="Foto produk">
+        {
+          product.images.length > 0 ? (
+            <div>
+              <div class="aspect-square overflow-hidden rounded-2xl bg-gray-100">
+                {product.images.map((img, i) => (
+                  <Picture
+                    src={img}
+                    alt={i === 0 ? name : `${name} - foto ${i + 1}`}
+                    formats={["avif", "webp"]}
+                    fallbackFormat="webp"
+                    widths={[400, 700, 1000]}
+                    sizes="(min-width: 768px) 50vw, 100vw"
+                    loading={i === 0 ? "eager" : "lazy"}
+                    fetchpriority={i === 0 ? "high" : undefined}
+                    class:list={["h-full w-full object-cover", i > 0 && "hidden"]}
+                    data-gallery-slide={i}
+                  />
+                ))}
+              </div>
+              {product.images.length > 1 && (
+                <ul class="mt-4 grid grid-cols-5 gap-2">
+                  {product.images.map((img, i) => (
+                    <li>
+                      <button
+                        type="button"
+                        aria-label={`Lihat foto ${i + 1}`}
+                        aria-pressed={i === 0 ? "true" : "false"}
+                        class="block aspect-square w-full overflow-hidden rounded-lg border border-gray-200 hover:border-amber-500 aria-pressed:border-amber-600"
+                        data-gallery-thumb={i}
+                      >
+                        <Picture
+                          src={img}
+                          alt=""
+                          formats={["avif", "webp"]}
+                    fallbackFormat="webp"
+                          widths={[120, 240]}
+                          sizes="120px"
+                          class="h-full w-full object-cover"
+                        />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          ) : (
+            <div class="flex aspect-square items-center justify-center rounded-2xl bg-amber-50">
+              <img src="/logolilin.png" alt="" width="160" height="160" class="opacity-40" />
+            </div>
+          )
+        }
+      </section>
+
+      <section>
+        <h1 class="mb-2 text-2xl font-bold text-gray-900 md:text-3xl">{name}</h1>
+        <p class="mb-4 text-sm text-gray-500">Kode: {product.code}</p>
+        <p class="mb-2 text-3xl font-bold text-amber-700">{formatPrice(product.price)}</p>
+        <p class="mb-6 text-sm text-gray-500">Konfirmasi harga & stok via WhatsApp.</p>
+        <p class:list={["mb-6 text-sm font-medium", inStock ? "text-green-700" : "text-red-600"]}>
+          {inStock ? `Stok: ${product.stock}` : "Out of stock"}
+        </p>
+
+        <div class="mb-8 rounded-2xl border border-gray-200 p-5">
+          <h2 class="mb-4 text-lg font-semibold">Atur jumlah dan catatan</h2>
+          <label class="mb-4 flex items-center gap-3">
+            <span class="text-sm text-gray-600">Jumlah</span>
+            <input
+              type="number"
+              min="1"
+              value="1"
+              inputmode="numeric"
+              data-cart-qty
+              class="w-24 rounded-lg border border-gray-300 px-3 py-2"
+            />
+          </label>
+          <div class="flex flex-col gap-3 sm:flex-row">
+            <a
+              href={whatsappLink(orderMessage(name, product.code, 1))}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-wa-placement="product-page"
+              data-wa-order
+              data-name={name}
+              data-code={product.code}
+              class="flex-1 rounded-xl bg-green-600 px-5 py-3 text-center font-semibold text-white hover:bg-green-700"
+            >
+              Pesan via WhatsApp
+            </a>
+            <button
+              type="button"
+              data-cart-add
+              data-slug={product.slug}
+              data-code={product.code}
+              data-name={name}
+              data-price={product.price}
+              data-url={localizedPath(path, locale)}
+              class="flex-1 rounded-xl border border-amber-600 px-5 py-3 font-semibold text-amber-700 hover:bg-amber-50"
+            >
+              + Keranjang
+            </button>
+          </div>
+        </div>
+
+        <div class="prose max-w-none prose-li:my-0.5" set:html={descriptionHtml} />
+      </section>
+    </div>
+
+    <section class="mt-16" aria-labelledby="other-products">
+      <h2 id="other-products" class="mb-6 text-2xl font-bold text-gray-900">Produk Lainnya</h2>
+      <ul class="grid grid-cols-2 gap-4 md:grid-cols-4">
+        {
+          related.map((p) => {
+            const text = productText(p, locale);
+            return (
+              <li class="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm">
+                <a href={localizedPath(`/products/${p.slug}`, locale)} class="group block">
+                  <div class="aspect-square bg-amber-50">
+                    {p.images[0] ? (
+                      <Picture
+                        src={p.images[0]}
+                        alt={text.name}
+                        formats={["avif", "webp"]}
+                    fallbackFormat="webp"
+                        widths={[300, 600]}
+                        sizes="(min-width: 768px) 25vw, 50vw"
+                        class="h-full w-full object-cover"
+                      />
+                    ) : (
+                      <img src="/logolilin.png" alt="" width="96" height="96" loading="lazy" class="mx-auto h-full w-1/3 object-contain opacity-40" />
+                    )}
+                  </div>
+                  <div class="p-3">
+                    <h3 class="line-clamp-2 text-sm font-semibold text-gray-900 group-hover:text-amber-700">{text.name}</h3>
+                    <p class="mt-1 text-sm font-bold text-amber-700">{formatPrice(p.price)}</p>
+                  </div>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </section>
+  </div>
+</Site>
+
+<script>
+  // Jumlah di link WhatsApp ikut input jumlah; thumbnail mengganti foto utama.
+  import { orderMessage, whatsappLink } from "../../../site";
+  const root = document.querySelector<HTMLElement>("[data-product]");
+  const qty = root?.querySelector<HTMLInputElement>("[data-cart-qty]");
+  const wa = root?.querySelector<HTMLAnchorElement>("[data-wa-order]");
+  qty?.addEventListener("input", () => {
+    if (!wa) return;
+    const n = Math.max(1, Number.parseInt(qty.value, 10) || 1);
+    wa.href = whatsappLink(orderMessage(wa.dataset.name!, wa.dataset.code!, n));
+  });
+
+  const slides = root?.querySelectorAll<HTMLImageElement>("[data-gallery-slide]") ?? [];
+  const thumbs = root?.querySelectorAll<HTMLButtonElement>("[data-gallery-thumb]") ?? [];
+  thumbs.forEach((thumb) => {
+    thumb.addEventListener("click", () => {
+      const index = thumb.dataset.galleryThumb;
+      slides.forEach((img) => img.classList.toggle("hidden", img.dataset.gallerySlide !== index));
+      thumbs.forEach((t) => t.setAttribute("aria-pressed", String(t === thumb)));
+    });
+  });
+</script>

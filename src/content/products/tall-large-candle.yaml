@@ -1,0 +1,29 @@
+# Tall Large Candle
+# URL: /products/tall-large-candle (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 4
+code: TL
+price: 25000
+stock: 999
+images:
+  - ../../assets/products/tall-large-candle/01.webp
+i18n:
+  id:
+    name: Tall Large Candle
+    description: |-
+      Lilin Kristal Warna Warni Tinggi 30cm Diameter 5cm
+
+      - Tinggi 30cm Diameter 5cm
+      - Dapat menyala hingga 10 jam
+      - Murah dan ekonomis
+      - Terbuat dari stearin yang ramah lingkungan
+      - Bebas polusi, tidak menghasilkan asap hitam
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Lilin ini adalah pilihan sempurna untuk berbagai kebutuhan penerangan Anda. Dibuat dari stearin berkualitas tinggi yang ramah lingkungan, lilin ini tidak hanya efisien tetapi juga aman digunakan. Setiap batang lilin dapat menyala hingga 10 jam, memberikan pencahayaan yang stabil dan terang tanpa asap hitam yang mengganggu. Lilin ini sangat ekonomis dan cocok untuk digunakan sehari-hari atau acara khusus.
+
+      *label sticker/plastik dapat dilepas jika tidak diperlukann

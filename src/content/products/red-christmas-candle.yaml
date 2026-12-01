@@ -1,0 +1,453 @@
+# RED Christmas Candle
+# URL: /products/red-christmas-candle (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 19
+code: RED-CHRISTMAS
+price: 25000
+stock: 999
+images: []
+i18n:
+  id:
+    name: RED Christmas Candle
+    description: |-
+      🕯️Lilin Pilar Merah Stearic Acid & Minyak Kelapa Sawit (Palm Wax)
+
+      Lilin pilar berwarna merah menyala ini dibuat dari perpaduan premium Stearic Acid dan Minyak Kelapa Sawit (Palm Wax), menjamin pembakaran yang bersih dan daya tahan yang sangat lama.
+
+      Ideal untuk:
+      - Dekorasi pesta atau acara.Penciptaan suasana hangat dan romantis.Pelengkap ritual atau meditasi.
+
+      ✨ Keunggulan Produk:
+      - Bahan Ramah Lingkungan: Menggunakan Stearic Acid dan Palm Wax berkualitas tinggi.
+      - Warna Merah Cerah: Pigmen merah pekat yang konsisten dan menarik.
+      - Ukuran Serbaguna: Diameter ideal 5 cm dengan tinggi bervariasi antara 10-25 cm (silakan pilih varian).
+      - Hemat & Tahan Lama: Waktu pembakaran yang lebih panjang dibandingkan lilin parafin biasa.
+
+      📐 Spesifikasi Detail
+      Bahan: Stearic Acid & Palm Wax (Minyak Kelapa Sawit)
+      Warna: Merah
+
+      Diameter: 5cm
+      Tinggi: 10-25cm(Tergantung Varian)
+
+      #LilinPilar #LilinMerah #LilinStearicAcid #LilinPalmWax #LilinTahanLama #LilinAromaterapi #DekorasiPesta #PerlengkapanMeditasi #LilinCustom #PusatLilinMurah
+  ar:
+    name: شمعة حمراء عمودية - حمض الستياريك وشمع النخيل
+    description: |-
+      شمعة حمراء عمودية - حمض الستياريك وشمع النخيل
+
+      هذه الشمعة العمودية الحمراء النابضة بالحياة مصنوعة من مزيج فاخر من حمض الستياريك وشمع النخيل، مما يضمن احتراقًا نظيفًا وعمرًا طويلاً استثنائيًا.
+
+      مثالية لـ:
+
+      تزيين الحفلات أو المناسبات.
+
+      خلق جو دافئ ورومانسي.
+
+      مكمل للطقوس أو التأمل.
+
+      مزايا المنتج:
+
+      مواد صديقة للبيئة: تستخدم حمض الستياريك وشمع النخيل عالي الجودة.
+
+      لون أحمر ساطع: صبغة حمراء عميقة جذابة ومتسقة.
+
+      حجم متعدد الاستخدامات: قطر مثالي 5 سم مع ارتفاع يتراوح بين 10-25 سم (يرجى اختيار البديل).
+
+      اقتصادية وتدوم طويلاً: وقت احتراق أطول مقارنة بشموع البارافين العادية.
+
+      المواصفات التفصيلية المواد: حمض الستياريك وشمع النخيل اللون: أحمر القطر: 5 سم الارتفاع: 10-25 سم (حسب البديل)
+
+      #Hastags #شمعة_عمودية #شمعة_حمراء #شمعة_حمض_الستياريك #شمعة_شمع_النخيل #شمعة_تدوم_طويلاً #شمعة_علاج_عطري #تزيين_حفلات #مستلزمات_تأمل #شمعة_مخصصة #مركز_شموع_رخيصة
+  bn:
+    name: লাল স্তম্ভ মোমবাতি - স্টিয়ারিক অ্যাসিড ও পাম ওয়াক্স
+    description: |-
+      লাল স্তম্ভ মোমবাতি - স্টিয়ারিক অ্যাসিড ও পাম ওয়াক্স
+
+      এই উজ্জ্বল লাল স্তম্ভ মোমবাতিটি স্টিয়ারিক অ্যাসিড এবং পাম ওয়াক্সের প্রিমিয়াম মিশ্রণ থেকে তৈরি, যা একটি পরিষ্কার জ্বলন এবং ব্যতিক্রমী দীর্ঘায়ু নিশ্চিত করে।
+
+      জন্য আদর্শ:
+
+      পার্টি বা অনুষ্ঠানের সজ্জা।
+
+      একটি উষ্ণ এবং রোমান্টিক পরিবেশ তৈরি করা।
+
+      আচার বা ধ্যানের পরিপূরক।
+
+      পণ্যের সুবিধা:
+
+      পরিবেশ-বান্ধব উপাদান: উচ্চ মানের স্টিয়ারিক অ্যাসিড এবং পাম ওয়াক্স ব্যবহার করে।
+
+      উজ্জ্বল লাল রঙ: সামঞ্জস্যপূর্ণ এবং আকর্ষণীয় গভীর লাল পিগমেন্ট।
+
+      বহুমুখী আকার: আদর্শ ব্যাস 5 সেমি, উচ্চতা 10-25 সেমি এর মধ্যে পরিবর্তিত হয় (দয়া করে ভেরিয়েন্ট নির্বাচন করুন)।
+
+      সাশ্রয়ী ও দীর্ঘস্থায়ী: সাধারণ প্যারাফিন মোমবাতির তুলনায় দীর্ঘ জ্বলন সময়।
+
+      বিস্তারিত স্পেসিফিকেশন উপাদান: স্টিয়ারিক অ্যাসিড ও পাম ওয়াক্স রঙ: লাল ব্যাস: 5 সেমি উচ্চতা: 10-25 সেমি (ভেরিয়েন্ট অনুযায়ী)
+
+      #Hastags #স্তম্ভমোমবাতি #লালমোমবাতি #স্ টিয়ারিকঅ্যাসিডমোমবাতি #পামওয়াক্সমোমবাতি #দীর্ঘস্থায়ী মোমবাতি #অ্যারোমাথেরাপি মোমবাতি #পার্টিরসজ্জা #ধ্যানেরসরঞ্জাম #কাস্টমমোমবাতি #সস্তামোমবাতিকেন্দ্র
+  de:
+    name: Rote Stumpenkerze - Stearinsäure & Palmwachs
+    description: |-
+      Rote Stumpenkerze - Stearinsäure & Palmwachs
+
+      Diese leuchtend rote Stumpenkerze besteht aus einer hochwertigen Mischung aus Stearinsäure und Palmwachs, die eine saubere Verbrennung und eine außergewöhnlich lange Brenndauer gewährleistet.
+
+      Ideal für:
+
+      Party- oder Eventdekoration.
+
+      Schaffung einer warmen und romantischen Atmosphäre.
+
+      Ergänzung von Ritualen oder Meditation.
+
+      Produktvorteile:
+
+      Umweltfreundliche Materialien: Verwendet hochwertige Stearinsäure und Palmwachs.
+
+      Helle rote Farbe: Konsistentes und ansprechendes tiefrotes Pigment.
+
+      Vielseitige Größe: Idealer Durchmesser 5 cm, Höhe variiert zwischen 10-25 cm (bitte Variante auswählen).
+
+      Sparsam & Langlebig: Längere Brenndauer im Vergleich zu normalen Paraffinkerzen.
+
+      Detaillierte Spezifikation Materialien: Stearinsäure & Palmwachs Farbe: Rot Durchmesser: 5cm Höhe: 10-25cm (Je nach Variante)
+
+      #Hastags #Stumpenkerze #RoteKerze #StearinsäureKerze #PalmWachsKerze #LanglebigeKerze #AromatherapieKerze #PartyDekoration #Meditationszubehör #IndividuelleKerze #GünstigesKerzenzentrum
+  en:
+    name: Red Pillar Candle - Stearic Acid & Palm Wax
+    description: |-
+      This vibrant red pillar candle is made from a premium blend of Stearic Acid and Palm Wax, ensuring a clean burn and exceptional longevity.
+
+      Ideal for:
+
+      Party or event decoration.
+
+      Creating a warm and romantic ambiance.
+
+      Complementing rituals or meditation.
+
+      Product Advantages:
+
+      Eco-Friendly Materials: Uses high-quality Stearic Acid and Palm Wax.
+
+      Bright Red Color: Consistent and attractive deep red pigment.
+
+      Versatile Size: Ideal diameter 5 cm with height varying between 10-25 cm (please select variant).
+
+      Economical & Long-Lasting: Longer burn time compared to regular paraffin candles.
+
+      Detailed Specification Materials: Stearic Acid & Palm Wax Color: Red Diameter: 5cm Height: 10-25cm (Depending on Variant)
+
+      #PillarCandle #RedCandle #StearicAcidCandle #PalmWaxCandle #LongLastingCandle #AromatherapyCandle #PartyDecoration #MeditationSupplies #CustomCandle #CheapCandleCenter
+  es:
+    name: Vela Pilar Roja - Ácido Esteárico y Cera de Palma
+    description: |-
+      Vela Pilar Roja - Ácido Esteárico y Cera de Palma
+
+      Esta vibrante vela pilar roja está hecha de una mezcla premium de Ácido Esteárico y Cera de Palma, lo que garantiza una combustión limpia y una longevidad excepcional.
+
+      Ideal para:
+
+      Decoración de fiestas o eventos.
+
+      Creación de un ambiente cálido y romántico.
+
+      Complemento para rituales o meditación.
+
+      Ventajas del Producto:
+
+      Materiales Ecológicos: Utiliza Ácido Esteárico y Cera de Palma de alta calidad.
+
+      Color Rojo Brillante: Pigmento rojo intenso consistente y atractivo.
+
+      Tamaño Versátil: Diámetro ideal de 5 cm con una altura que varía entre 10 y 25 cm (por favor, seleccione la variante).
+
+      Económica y Duradera: Mayor tiempo de combustión en comparación con las velas de parafina normales.
+
+      Especificación Detallada Materiales: Ácido Esteárico y Cera de Palma Color: Rojo Diámetro: 5cm Altura: 10-25cm (Dependiendo de la Variante)
+
+      #Hastags #VelaPilar #VelaRoja #VelaAcidoEstearico #VelaCeraPalma #VelaDuradera #VelaAromaterapia #DecoracionFiestas #SuministrosMeditacion #VelaPersonalizada #CentroVelasBarato
+  fr:
+    name: Bougie Pilier Rouge - Acide Stéarique et Cire de Palme
+    description: |-
+      Bougie Pilier Rouge - Acide Stéarique et Cire de Palme
+
+      Cette bougie pilier rouge éclatante est fabriquée à partir d'un mélange premium d'Acide Stéarique et de Cire de Palme, assurant une combustion propre et une longévité exceptionnelle.
+
+      Idéale pour:
+
+      Décoration de fêtes ou d'événements.
+
+      Créer une ambiance chaleureuse et romantique.
+
+      Compléter les rituels ou la méditation.
+
+      Avantages du Produit:
+
+      Matériaux Écologiques: Utilise de l'Acide Stéarique et de la Cire de Palme de haute qualité.
+
+      Couleur Rouge Vif: Pigment rouge foncé constant et attrayant.
+
+      Taille Polyvalente: Diamètre idéal de 5 cm avec une hauteur variant entre 10 et 25 cm (veuillez choisir la variante).
+
+      Économique et Durable: Durée de combustion plus longue que les bougies à la paraffine ordinaires.
+
+      Spécification Détaillée Matériaux: Acide Stéarique et Cire de Palme Couleur: Rouge Diamètre: 5cm Hauteur: 10-25cm (Selon la Variante)
+
+      #Hastags #BougiePilier #BougieRouge #BougieAcideStearique #BougieCirePalme #BougieLongueDuree #BougieAromatherapie #DecorationFetes #FournituresMeditation #BougiePersonnalisee #CentreBougiesPasCher
+  hi:
+    name: लाल पिलर मोमबत्ती - स्टीयरिक एसिड और पाम वैक्स
+    description: |-
+      लाल पिलर मोमबत्ती - स्टीयरिक एसिड और पाम वैक्स
+
+      यह जीवंत लाल पिलर मोमबत्ती स्टीयरिक एसिड और पाम वैक्स के प्रीमियम मिश्रण से बनाई गई है, जो एक स्वच्छ दहन और असाधारण लंबी उम्र सुनिश्चित करती है।
+
+      इसके लिए आदर्श:
+
+      पार्टी या कार्यक्रम की सजावट।
+
+      गर्म और रोमांटिक माहौल बनाना।
+
+      अनुष्ठानों या ध्यान का पूरक।
+
+      उत्पाद के लाभ:
+
+      पर्यावरण के अनुकूल सामग्री: उच्च गुणवत्ता वाले स्टीयरिक एसिड और पाम वैक्स का उपयोग करता है।
+
+      चमकीला लाल रंग: सुसंगत और आकर्षक गहरा लाल रंगद्रव्य।
+
+      बहुमुखी आकार: आदर्श व्यास 5 सेमी, ऊंचाई 10-25 सेमी के बीच भिन्न होती है (कृपया संस्करण चुनें)।
+
+      किफायती और लंबे समय तक चलने वाली: सामान्य पैराफिन मोमबत्तियों की तुलना में लंबे समय तक जलने का समय।
+
+      विस्तृत विशिष्टता सामग्री: स्टीयरिक एसिड और पाम वैक्स रंग: लाल व्यास: 5 सेमी ऊंचाई: 10-25 सेमी (संस्करण के आधार पर)
+
+      #Hastags #पिलरमोमबत्ती #लालमोमबत्ती #स्टीयरिकएसिडमोमबत्ती #पामवैक्समोमबत्ती #लंबेसमयतकचलनेवालीमोमबत्ती #एरोमाथेरेपीमोमबत्ती #पार्टीसजावट #ध्यानसामग्री #कस्टममोमबत्ती #सस्तामोमबत्तीकेंद्र
+  ja:
+    name: 赤いピラーキャンドル - ステアリン酸＆パームワックス
+    description: |-
+      赤いピラーキャンドル - ステアリン酸＆パームワックス
+
+      この鮮やかな赤いピラーキャンドルは、ステアリン酸とパームワックスのプレミアムブレンドから作られており、クリーンな燃焼と優れた長寿命を保証します。
+
+      理想的な用途:
+
+      パーティーやイベントの装飾。
+
+      暖かくロマンチックな雰囲気の演出。
+
+      儀式や瞑想の補完。
+
+      製品の利点:
+
+      環境に優しい素材: 高品質のステアリン酸とパームワックスを使用。
+
+      鮮やかな赤色: 一貫性のある魅力的な深紅色の顔料。
+
+      多用途なサイズ: 直径5cmが理想的で、高さは10～25cmの間で変化します（バリエーションを選択してください）。
+
+      経済的で長持ち: 通常のパラフィンキャンドルよりも長い燃焼時間。
+
+      詳細仕様 素材: ステアリン酸＆パームワックス 色: 赤 直径: 5cm 高さ: 10-25cm (バリエーションによる)
+
+      #Hastags #ピラーキャンドル #赤いキャンドル #ステアリン酸キャンドル #パームワックスキャンドル #長持ちキャンドル #アロマセラピーキャンドル #パーティー装飾 #瞑想用品 #カスタムキャンドル #安いキャンドルセンター
+  kr:
+    name: 레드 필라 캔들 - 스테아르산 & 팜 왁스
+    description: |-
+      레드 필라 캔들 - 스테아르산 & 팜 왁스
+
+      이 생동감 넘치는 레드 필라 캔들은 스테아르산과 팜 왁스의 프리미엄 혼합으로 만들어져 깨끗한 연소와 탁월한 긴 수명을 보장합니다.
+
+      이상적인 용도:
+
+      파티 또는 이벤트 장식.
+
+      따뜻하고 낭만적인 분위기 조성.
+
+      의식 또는 명상 보조.
+
+      제품 장점:
+
+      친환경 소재: 고품질 스테아르산과 팜 왁스 사용.
+
+      밝은 빨간색: 일관되고 매력적인 짙은 빨간색 안료.
+
+      다용도 크기: 이상적인 지름 5cm, 높이는 10-25cm 사이로 다양합니다 (버전을 선택해 주세요).
+
+      경제적 & 오래 지속됨: 일반 파라핀 캔들보다 긴 연소 시간.
+
+      상세 사양 소재: 스테아르산 & 팜 왁스 색상: 빨간색 지름: 5cm 높이: 10-25cm (버전에 따라)
+
+      #Hastags #필라캔들 #레드캔들 #스테아르산캔들 #팜왁스캔들 #오래가는캔들 #아로마테라피캔들 #파티장식 #명상용품 #맞춤캔들 #저렴한캔들센터
+  ms:
+    name: Lilin Tiang Merah - Asid Stearik & Lilin Kelapa Sawit (Palm Wax)
+    description: |-
+      Lilin Tiang Merah - Asid Stearik & Lilin Kelapa Sawit (Palm Wax)
+
+      Lilin tiang merah menyala ini diperbuat daripada adunan premium Asid Stearik dan Lilin Kelapa Sawit (Palm Wax), menjamin pembakaran yang bersih dan ketahanan yang luar biasa lama.
+
+      Sesuai untuk:
+
+      Hiasan parti atau acara.
+
+      Mencipta suasana hangat dan romantis.
+
+      Pelengkap ritual atau meditasi.
+
+      Kelebihan Produk:
+
+      Bahan Mesra Alam: Menggunakan Asid Stearik dan Lilin Kelapa Sawit berkualiti tinggi.
+
+      Warna Merah Cerah: Pigmen merah pekat yang konsisten dan menarik.
+
+      Saiz Serbaguna: Diameter ideal 5 cm dengan ketinggian yang berbeza antara 10-25 cm (sila pilih varian).
+
+      Ekonomi & Tahan Lama: Masa pembakaran yang lebih panjang berbanding lilin parafin biasa.
+
+      Spesifikasi Terperinci Bahan: Asid Stearik & Lilin Kelapa Sawit (Palm Wax) Warna: Merah Diameter: 5cm Tinggi: 10-25cm (Bergantung kepada Varian)
+
+      #Hastags #LilinTiang #LilinMerah #LilinAsidStearik #LilinPalmWax #LilinTahanLama #LilinAromaterapi #HiasanParti #KelengkapanMeditasi #LilinTempahan #PusatLilinMurah
+  pt:
+    name: Vela Pilar Vermelha - Ácido Esteárico e Cera de Palma
+    description: |-
+      Vela Pilar Vermelha - Ácido Esteárico e Cera de Palma
+
+      Esta vibrante vela pilar vermelha é feita a partir de uma mistura premium de Ácido Esteárico e Cera de Palma, garantindo uma combustão limpa e uma longevidade excepcional.
+
+      Ideal para:
+
+      Decoração de festas ou eventos.
+
+      Criação de um ambiente acolhedor e romântico.
+
+      Complemento para rituais ou meditação.
+
+      Vantagens do Produto:
+
+      Materiais Ecológicos: Utiliza Ácido Esteárico e Cera de Palma de alta qualidade.
+
+      Cor Vermelha Brilhante: Pigmento vermelho profundo consistente e atraente.
+
+      Tamanho Versátil: Diâmetro ideal de 5 cm com altura variando entre 10-25 cm (por favor, selecione a variante).
+
+      Econômica e Durável: Tempo de queima mais longo em comparação com velas de parafina comuns.
+
+      Especificação Detalhada Materiais: Ácido Esteárico e Cera de Palma Cor: Vermelho Diâmetro: 5cm Altura: 10-25cm (Dependendo da Variante)
+
+      #Hastags #VelaPilar #VelaVermelha #VelaAcidoEstearico #VelaCeraPalma #VelaDuravel #VelaAromaterapia #DecoracaoFestas #SuprimentosMeditacao #VelaPersonalizada #CentroVelasBarato
+  ru:
+    name: Красная Столбовая Свеча - Стеариновая Кислота и Пальмовый Воск
+    description: |-
+      Красная Столбовая Свеча - Стеариновая Кислота и Пальмовый Воск
+
+      Эта яркая красная столбовая свеча изготовлена из премиальной смеси стеариновой кислоты и пальмового воска, что обеспечивает чистое горение и исключительную долговечность.
+
+      Идеально подходит для:
+
+      Украшения вечеринок или мероприятий.
+
+      Создания теплой и романтической атмосферы.
+
+      Дополнения к ритуалам или медитации.
+
+      Преимущества продукта:
+
+      Экологически чистые материалы: Используется высококачественная стеариновая кислота и пальмовый воск.
+
+      Яркий красный цвет: Стойкий и привлекательный глубокий красный пигмент.
+
+      Универсальный размер: Идеальный диаметр 5 см, высота варьируется от 10 до 25 см (пожалуйста, выберите вариант).
+
+      Экономичность и долговечность: Более длительное время горения по сравнению с обычными парафиновыми свечами.
+
+      Подробная Спецификация Материалы: Стеариновая кислота и Пальмовый Воск Цвет: Красный Диаметр: 5см Высота: 10-25см (В зависимости от варианта)
+
+      #Hastags #СтолбоваяСвеча #КраснаяСвеча #СвечаСтеариноваяКислота #СвечаПальмовыйВоск #ДолговечнаяСвеча #АроматерапияСвеча #ДекорВечеринок #ПринадлежностиДляМедитации #СвечаНаЗаказ #ЦентрДешевыхСвечей
+  th:
+    name: เทียนแท่งเสาแดง - กรดสเตียริกและขี้ผึ้งปาล์ม
+    description: |-
+      เทียนแท่งเสาแดง - กรดสเตียริกและขี้ผึ้งปาล์ม
+
+      เทียนแท่งเสาสีแดงสดใสนี้ผลิตจากส่วนผสมพรีเมียมของกรดสเตียริกและขี้ผึ้งปาล์ม ทำให้มั่นใจได้ว่ามีการเผาไหม้ที่สะอาดและอายุการใช้งานที่ยาวนานเป็นพิเศษ
+
+      เหมาะสำหรับ:
+
+      การตกแต่งงานปาร์ตี้หรือกิจกรรมต่างๆ
+
+      การสร้างบรรยากาศที่อบอุ่นและโรแมนติก
+
+      การประกอบพิธีกรรมหรือการทำสมาธิ
+
+      ข้อดีของผลิตภัณฑ์:
+
+      วัสดุที่เป็นมิตรต่อสิ่งแวดล้อม: ใช้กรดสเตียริกและขี้ผึ้งปาล์มคุณภาพสูง
+
+      สีแดงสดใส: เม็ดสีแดงเข้มที่สม่ำเสมอและน่าดึงดูด
+
+      ขนาดที่หลากหลาย: เส้นผ่านศูนย์กลางที่เหมาะสม 5 ซม. โดยมีความสูงแตกต่างกันไประหว่าง 10-25 ซม. (โปรดเลือกรุ่น)
+
+      ประหยัดและติดทนนาน: เวลาเผาไหม้ที่นานกว่าเมื่อเทียบกับเทียนพาราฟินทั่วไป
+
+      รายละเอียดข้อมูลจำเพาะ วัสดุ: กรดสเตียริกและขี้ผึ้งปาล์ม สี: แดง เส้นผ่านศูนย์กลาง: 5 ซม. ความสูง: 10-25 ซม. (ขึ้นอยู่กับรุ่น)
+
+      #Hastags #เทียนแท่งเสา #เทียนแดง #เทียนกรดสเตียริก #เทียนขี้ผึ้งปาล์ม #เทียนติดทนนาน #เทียนอโรมา #ตกแต่งปาร์ตี้ #อุปกรณ์ทำสมาธิ #เทียนสั่งทำ #ศูนย์เทียนราคาถูก
+  vi:
+    name: Nến Trụ Đỏ - Axit Stearic & Sáp Cọ
+    description: |-
+      Nến Trụ Đỏ - Axit Stearic & Sáp Cọ
+
+      Cây nến trụ màu đỏ rực rỡ này được làm từ sự pha trộn cao cấp của Axit Stearic và Sáp Cọ, đảm bảo cháy sạch và độ bền đặc biệt lâu dài.
+
+      Lý tưởng cho:
+
+      Trang trí tiệc hoặc sự kiện.
+
+      Tạo ra bầu không khí ấm áp và lãng mạn.
+
+      Bổ sung cho nghi lễ hoặc thiền định.
+
+      Ưu điểm sản phẩm:
+
+      Vật liệu Thân thiện với Môi trường: Sử dụng Axit Stearic và Sáp Cọ chất lượng cao.
+
+      Màu Đỏ Tươi: Sắc tố đỏ đậm nhất quán và hấp dẫn.
+
+      Kích thước Đa năng: Đường kính lý tưởng 5 cm với chiều cao thay đổi từ 10-25 cm (vui lòng chọn biến thể).
+
+      Tiết kiệm & Bền lâu: Thời gian cháy dài hơn so với nến paraffin thông thường.
+
+      Thông số Kỹ thuật Chi tiết Vật liệu: Axit Stearic & Sáp Cọ Màu sắc: Đỏ Đường kính: 5cm Chiều cao: 10-25cm (Tùy thuộc vào Biến thể)
+
+      #Hastags #NếnTrụ #NếnĐỏ #NếnAxitStearic #NếnSápCọ #NếnBềnLâu #NếnThơm #TrangTríTiệc #ThiếtBịThiềnĐịnh #NếnTùyChỉnh #TrungTâmNếnGiáRẻ
+  zh:
+    name: 红色柱状蜡烛 - 硬脂酸与棕榈蜡
+    description: |-
+      红色柱状蜡烛 - 硬脂酸与棕榈蜡
+
+      这款鲜艳的红色柱状蜡烛由优质硬脂酸和棕榈蜡混合制成，确保燃烧清洁，使用寿命极长。
+
+      适用于:
+
+      派对或活动装饰。
+
+      营造温暖浪漫的氛围。
+
+      补充仪式或冥想。
+
+      产品优势:
+
+      环保材料: 使用高质量的硬脂酸和棕榈蜡。
+
+      鲜艳的红色: 一致且有吸引力的深红色颜料。
+
+      多功能尺寸: 理想直径5厘米，高度在10-25厘米之间变化（请选择变体）。
+
+      经济耐用: 比普通石蜡蜡烛燃烧时间更长。
+
+      详细规格 材料: 硬脂酸与棕榈蜡 颜色: 红色 直径: 5厘米 高度: 10-25厘米 (取决于变体)
+
+      #Hastags #柱状蜡烛 #红色蜡烛 #硬脂酸蜡烛 #棕榈蜡烛 #长效蜡烛 #香薰蜡烛 #派对装饰 #冥想用品 #定制蜡烛 #便宜蜡烛中心

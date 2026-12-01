@@ -1,8 +1,7 @@
 ---
 title: "Temukan Lilin Aromaterapi Terdekat: Panduan untuk Pembelian dan Penjual"
 
-desc: "Lilin aromaterapi adalah jenis lilin yang mengandung minyak esensial untuk memberikan manfaat terapeutik. Minyak esensial dalam lilin ini dirancang untuk meningkatkan suasana hati, meredakan stres, atau memberikan rasa nyaman. Lilin aromaterapi sering digunakan dalam praktik aromaterapi untuk menciptakan lingkungan yang menenangkan dan mendukung kesehatan emosional.
-"
+desc: "Lilin aromaterapi adalah jenis lilin yang mengandung minyak esensial untuk memberikan manfaat terapeutik. Minyak esensial dalam lilin ini dirancang untuk meningkatkan suasana hati, meredakan stres, atau memberikan rasa nyaman. Lilin aromaterapi sering digunakan dalam praktik aromaterapi untuk menciptakan lingkungan yang menenangkan dan mendukung kesehatan emosional. "
 
 tags: "lilin, pabrik lilin, sejarah lilin, jenis lilin, manfaat lilin, lilin aromaterapi, pembuatan lilin, tips lilin"
 

@@ -1,0 +1,38 @@
+# Crystal Medium Candle
+# URL: /products/crystal-medium-candle (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 5
+code: KL20
+price: 10000
+stock: 997
+images:
+  - ../../assets/products/crystal-medium-candle/01.webp
+  - ../../assets/products/crystal-medium-candle/02.webp
+  - ../../assets/products/crystal-medium-candle/03.webp
+i18n:
+  id:
+    name: Crystal Medium Candle
+    description: |-
+      Lilin Kristal Marbel Warna Oranye Tinggi 20 cm Diameter 2.3 cm
+
+      - Tahan lama hingga 4 jam
+      - Desain elegan dengan tekstur marble
+      - Ramah lingkungan, terbuat dari stearin
+      - Tersedia dalam berbagai macam warna
+      - Digunakan untuk berbagai acara spesial seperti pernikahan, ibadah, dll
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Ukuran:
+      - Tinggi: 20 cm
+      - Diameter: 2.3 cm
+      - Berat: 190 gram
+
+      Lilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 4 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!
+
+      *Sticker label dapat dilepas
+
+      lilin aromaterapi jogja pabrik lilin aromaterapi jual stearin terdekat million candles jual lilin besar terdekat toko stearin terdekat logo lilin aromaterapi toko lilin terdekat soy wax pabrik lilin terdekat

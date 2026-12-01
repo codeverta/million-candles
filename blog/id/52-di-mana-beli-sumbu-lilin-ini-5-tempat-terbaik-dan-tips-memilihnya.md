@@ -1,7 +1,6 @@
 ---
 title: "Di Mana Beli Sumbu Lilin? Ini 5 Tempat Terbaik dan Tips Memilihnya"
 date: "2025-04-21"
-image: "https://firebasestorage.googleapis.com/v0/b/firstproject-ad87e.appspot.com/o/images%2FV3kq1X85NIuiH4lhlsGrPpuaQjbG932lKdjWjHFe.png?alt=media"
 desc: "Bingung cari sumbu lilin? Temukan jawabannya di sini! Ini 5 tempat terbaik beli sumbu lilin terdekat, lengkap dengan tips memilihnya. Cek juga www.souvenirlilin.id untuk belanja bahan lilin terpercaya."
 tags: "jual sumbu lilin terdekat, sumbu lilin beli di mana, toko bahan lilin terdekat"
 ---

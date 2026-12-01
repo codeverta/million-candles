@@ -1,0 +1,38 @@
+# Lilin Aromaterapi
+# URL: /products/lilin-aromaterapi (nama file = slug, jangan diganti tanpa redirect)
+# order: urutan di daftar produk (kecil = duluan). price dalam IDR.
+# images: path relatif ke file ini, urutan = urutan tampil.
+# i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
+order: 13
+code: AROMA
+price: 17000
+stock: 999
+images:
+  - ../../assets/products/lilin-aromaterapi/01.webp
+  - ../../assets/products/lilin-aromaterapi/02.webp
+  - ../../assets/products/lilin-aromaterapi/03.webp
+  - ../../assets/products/lilin-aromaterapi/04.webp
+i18n:
+  id:
+    name: Lilin Aromaterapi
+    description: |-
+      Lilin Kristal Gelas Warna Putih Tinggi 6 cm Diameter 5 cm
+
+      - Tahan lama hingga 1.5 jam
+      - Desain elegan dengan tekstur marble
+      - Ramah lingkungan, terbuat dari stearin
+      - Tersedia dalam berbagai macam warna
+
+      Bahan:
+      - Stearin berkualitas tinggi
+
+      Ukuran:
+      - Tinggi: 6 cm
+      - Diameter: 5 cm
+      - Berat: 180 gram
+
+      Lilin kristal dari Million Candles hadir dengan desain yang elegan dan daya tahan hingga 1.5 jam. Cocok untuk mempercantik dekorasi ruangan atau memberikan suasana yang tenang dan nyaman. Terbuat dari bahan stearin yang ramah lingkungan, lilin ini tersedia dalam berbagai macam warna yang bisa disesuaikan dengan kebutuhan Anda. Tambahkan ke keranjang sekarang dan rasakan perbedaannya!
+
+      *Sticker label dapat dilepas
+
+      lilin aromaterapi jogja, pabrik lilin, aromaterapi, jual stearin terdekat, million candles, jual lilin besar terdekat, toko stearin terdekat, logo lilin, aromaterapi toko lilin terdekat, soy wax, pabrik lilin terdekat

@@ -1,0 +1,223 @@
+---
+// Indeks blog. Semua artikel satu bahasa dirender sebagai <a> biasa di HTML
+// statis (crawlable); paginasi 30 per halaman dan pencarian Pagefind hanya
+// peningkatan di browser. Kategori palsu dan waktu baca palsu versi lama
+// diganti tag asli dan tanggal asli.
+import Site from "../../../layouts/Site.astro";
+import { allLocalePaths, langTag, localizedPath, useTranslations, type Locale } from "../../../i18n";
+import { getPosts, getTagPages, tagSlug } from "../../../lib/blog";
+
+export const getStaticPaths = allLocalePaths;
+
+const { locale } = Astro.props as { locale: Locale };
+const tagPages = await getTagPages(locale);
+const t = useTranslations(locale);
+const posts = await getPosts(locale);
+
+const dateFmt = new Intl.DateTimeFormat(langTag(locale), {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "UTC",
+});
+const fmt = (d: string) => {
+  const date = new Date(d);
+  return Number.isNaN(date.getTime()) ? d : dateFmt.format(date);
+};
+
+// Sama dengan pages/posts/index.tsx: deskripsi = deskripsi artikel terbaru.
+const description = posts[0]?.desc ?? "Kumpulan cerita dan tips mengenai lilin.";
+---
+
+<Site locale={locale} path="/posts" title={t("blog_section.title")} description={description}>
+  <div class="min-h-screen bg-gradient-to-b from-gray-50 to-white">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+      <section class="container mx-auto px-4 py-12 text-center">
+        <h1
+          class="mb-4 bg-gradient-to-r from-purple-500 to-blue-600 bg-clip-text text-xl font-bold tracking-tight text-transparent md:text-5xl lg:text-6xl"
+        >
+          {t("blog.title")}
+        </h1>
+        <p class="mx-auto mb-8 max-w-2xl text-lg text-gray-600">{t("blog.description")}</p>
+
+        <form
+          id="blog-search-form"
+          action={localizedPath("/posts", locale)}
+          method="get"
+          role="search"
+          class="relative mx-auto mb-6 max-w-md"
+        >
+          <input
+            id="blog-search"
+            type="search"
+            name="search"
+            placeholder="Cari artikel..."
+            aria-label="Cari artikel..."
+            class="w-full rounded-full border border-gray-300 bg-white py-3 ps-5 pe-24 shadow-sm outline-none transition hover:shadow-md focus:border-purple-500 focus:ring-2 focus:ring-purple-200"
+          />
+          <button
+            type="submit"
+            class="absolute inset-y-0 end-0 rounded-full bg-gradient-to-r from-purple-500 to-blue-600 px-5 text-sm font-medium text-white"
+          >
+            Cari
+          </button>
+        </form>
+      </section>
+
+      <section id="search-results" class="mb-12 hidden" aria-live="polite">
+        <h2 id="search-heading" class="mb-4 text-xl font-semibold text-gray-900"></h2>
+        <ul id="search-list" class="space-y-4"></ul>
+        <div id="search-empty" class="hidden py-8 text-center">
+          <h3 class="mb-2 text-xl font-medium text-gray-900">{t("blog.not_found.title")}</h3>
+          <p class="text-gray-500">{t("blog.not_found.description")}</p>
+        </div>
+      </section>
+
+      {
+        posts.length === 0 ? (
+          <div class="py-16 text-center">
+            <h2 class="mb-2 text-xl font-medium text-gray-900">{t("blog.not_found.title")}</h2>
+            <p class="text-gray-500">{t("blog.not_found.description")}</p>
+          </div>
+        ) : (
+          <div id="post-browse">
+            <ul id="post-list" class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+              {posts.map((post) => (
+                <li data-post class="flex flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-md">
+                  {post.image && (
+                    <a href={localizedPath(`/posts/${post.slug}`, locale)} tabindex="-1" aria-hidden="true">
+                      <img
+                        src={post.image}
+                        alt=""
+                        width="600"
+                        height="338"
+                        loading="lazy"
+                        decoding="async"
+                        class="aspect-video w-full bg-gray-200 object-cover"
+                      />
+                    </a>
+                  )}
+                  <div class="flex flex-1 flex-col p-5">
+                    {post.tags.length > 0 && (
+                      <ul class="mb-3 flex flex-wrap gap-2" aria-label="Tags">
+                        {post.tags.slice(0, 3).map((tag) => (
+                          <li>
+                            {tagPages.has(tagSlug(tag)) ? (
+                              <a
+                                href={localizedPath(`/posts/tag/${tagSlug(tag)}`, locale)}
+                                class="inline-flex rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-medium text-blue-800 hover:bg-blue-200"
+                              >
+                                {tag}
+                              </a>
+                            ) : (
+                              <span class="inline-flex rounded-full bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-gray-600">{tag}</span>
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                    <h2 class="mb-2 text-lg font-bold leading-snug text-gray-900">
+                      <a href={localizedPath(`/posts/${post.slug}`, locale)} class="hover:text-blue-600">
+                        {post.title}
+                      </a>
+                    </h2>
+                    <p class="line-clamp-3 text-sm text-gray-600">{post.desc}</p>
+                    <time datetime={post.date} class="mt-auto pt-4 text-xs text-gray-500">
+                      {fmt(post.date)}
+                    </time>
+                  </div>
+                </li>
+              ))}
+            </ul>
+            <nav id="pager" aria-label="Pagination" class="mt-12 flex flex-wrap justify-center gap-2" data-per-page="30"></nav>
+          </div>
+        )
+      }
+    </div>
+  </div>
+</Site>
+
+<script>
+  const PER_PAGE = 30;
+  const items = Array.from(document.querySelectorAll<HTMLElement>("#post-list > [data-post]"));
+  const pager = document.getElementById("pager");
+  const input = document.getElementById("blog-search") as HTMLInputElement | null;
+  const params = new URLSearchParams(location.search);
+
+  // Paginasi
+  const pages = Math.max(1, Math.ceil(items.length / PER_PAGE));
+  let current = Math.min(pages, Math.max(1, parseInt(params.get("page") || "1", 10) || 1));
+  function renderPage(scroll = false) {
+    items.forEach((el, i) => {
+      el.hidden = Math.floor(i / PER_PAGE) + 1 !== current;
+    });
+    if (!pager) return;
+    pager.replaceChildren();
+    if (pages <= 1) return;
+    const btn = (label: string, page: number, active = false, disabled = false) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = label;
+      b.disabled = disabled;
+      if (active) b.setAttribute("aria-current", "page");
+      b.className =
+        "min-w-10 rounded-full px-3 py-2 text-sm font-medium " +
+        (active ? "bg-blue-600 text-white" : "bg-white text-gray-700 ring-1 ring-gray-200 hover:bg-gray-50") +
+        (disabled ? " opacity-40" : "");
+      b.addEventListener("click", () => {
+        current = page;
+        const u = new URL(location.href);
+        if (page === 1) u.searchParams.delete("page");
+        else u.searchParams.set("page", String(page));
+        history.replaceState(null, "", u);
+        renderPage(true);
+      });
+      pager.append(b);
+    };
+    btn("‹", current - 1, false, current === 1);
+    for (let p = 1; p <= pages; p++) btn(String(p), p, p === current);
+    btn("›", current + 1, false, current === pages);
+    if (scroll) document.getElementById("post-list")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  if (items.length) renderPage();
+
+  // Pencarian Pagefind: ?search=kata dibaca saat load.
+  const query = (params.get("search") || "").trim();
+  if (input) input.value = query;
+  if (query) {
+    const section = document.getElementById("search-results")!;
+    const heading = document.getElementById("search-heading")!;
+    const list = document.getElementById("search-list")!;
+    const empty = document.getElementById("search-empty")!;
+    section.classList.remove("hidden");
+    heading.textContent = `"${query}"`;
+    (async () => {
+      try {
+        const pagefindUrl = "/pagefind/pagefind.js";
+        const pf = await import(/* @vite-ignore */ pagefindUrl);
+        await pf.options({ baseUrl: "/" });
+        const search = await pf.search(query);
+        const results = await Promise.all(search.results.slice(0, 30).map((r: any) => r.data()));
+        if (!results.length) empty.classList.remove("hidden");
+        for (const r of results) {
+          const li = document.createElement("li");
+          li.className = "rounded-xl border border-gray-100 bg-white p-4 shadow-sm";
+          const h = document.createElement("h3");
+          h.className = "font-bold text-gray-900";
+          const a = document.createElement("a");
+          a.href = r.url.replace(/\.html$/, ""); // Pagefind memberi path file, URL situs tanpa .html
+          a.textContent = r.meta?.title || r.url;
+          a.className = "hover:text-blue-600";
+          h.append(a);
+          const p = document.createElement("p");
+          p.className = "mt-1 text-sm text-gray-600";
+          p.innerHTML = r.excerpt; // excerpt Pagefind sudah di-escape, hanya <mark>
+          li.append(h, p);
+          list.append(li);
+        }
+      } catch {
+        empty.classList.remove("hidden");
+      }
+    })();
+  }
+</script>
