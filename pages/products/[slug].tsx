@@ -140,7 +140,15 @@ ProductDetail.getLayout = function (page) {
 
 const API_BASE =
   process.env.NEXT_PUBLIC_BASE_API || "https://api.souvenirlilin.id/api/v1";
-const JSON_API_HEADERS = { Accept: "application/vnd.api+json" };
+// api.souvenirlilin.id ada di belakang Cloudflare, yang memberi managed
+// challenge (403) ke IP datacenter seperti Vercel. Header ini dipakai rule WAF
+// Cloudflare untuk melewati challenge khusus request dari server Next.
+const JSON_API_HEADERS: Record<string, string> = {
+  Accept: "application/vnd.api+json",
+  ...(process.env.API_BYPASS_TOKEN
+    ? { "X-Server-Token": process.env.API_BYPASS_TOKEN }
+    : {}),
+};
 
 // Halaman produk di-render statis (ISR). Pembaruan datang dari Laravel lewat
 // /api/revalidate saat produk diubah; revalidate harian hanya jaring pengaman.

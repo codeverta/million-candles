@@ -14,10 +14,12 @@ const nextConfig = {
       "public/assets/**",
       "blog/**/*.{png,jpg,jpeg,webp,gif}",
       "public/**/*.{png,jpg,jpeg,JPG,JPEG,webp,gif,svg,ico,HEIC,heic,mp4,mov,pdf,xml}",
-      "backend/**",
-      "media-archive/**",
-      "pages/**",
-      "components/**",
+      // PERHATIAN: glob di sini dicocokkan sebagai SUBSTRING di path mana pun,
+      // termasuk node_modules. "components/**" pernah membuang
+      // next/dist/client/components (crash hooks-server-context) dan
+      // "backend/**" membuang i18next-fs-backend. Jangan tambah pola nama
+      // folder generik; folder yang tak perlu di-upload taruh di .vercelignore
+      // (backend/ dan media-archive/ sudah di sana).
       "*.tsbuildinfo",
       "pnpm-lock.yaml",
       "docs/**",
