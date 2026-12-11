@@ -1,0 +1,46 @@
+---
+// 3 artikel terbaru (fallback ke en kalau locale tidak punya artikel).
+import { langTag, localizedPath, useTranslations, type Locale } from "../../i18n";
+import { getPosts } from "../../lib/blog";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale, "landing");
+let postsLocale: Locale = locale;
+let posts = (await getPosts(locale)).slice(0, 3);
+if (posts.length === 0) {
+  postsLocale = "en";
+  posts = (await getPosts("en")).slice(0, 3);
+}
+const dateFmt = new Intl.DateTimeFormat(langTag(postsLocale), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+const fmt = (d: string) => {
+  const date = new Date(d);
+  return Number.isNaN(date.getTime()) ? d : dateFmt.format(date);
+};
+---
+
+<section class="border-t-2 border-steel bg-cotton" aria-labelledby="posts-title">
+  <div class="mx-auto max-w-screen-xl px-4 py-16 md:px-6 lg:px-8 lg:py-20">
+    <div class="flex items-end justify-between gap-4">
+      <h2 id="posts-title" class="font-stamp text-4xl leading-none text-steel sm:text-5xl">{t("blog.title")}</h2>
+      <a href={localizedPath("/posts", locale)} class="shrink-0 font-semibold text-ember underline decoration-2 underline-offset-4 hover:text-ember-dark">{t("blog.all")}</a>
+    </div>
+    <ul class="mt-10 grid gap-8 md:grid-cols-3">
+      {
+        posts.map((post) => (
+          <li>
+            <a href={localizedPath(`/posts/${post.slug}`, postsLocale)} class="group block">
+              {post.image && (
+                <img src={post.image} alt="" width="600" height="338" loading="lazy" decoding="async" class="aspect-video w-full rounded-sm bg-white object-cover" />
+              )}
+              <time datetime={post.date} class="mt-4 block text-sm text-steel-soft">{fmt(post.date)}</time>
+              <h3 class="mt-1 text-lg font-bold leading-snug text-steel group-hover:text-ember">{post.title}</h3>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

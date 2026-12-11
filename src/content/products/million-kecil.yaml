@@ -7,6 +7,8 @@ order: 1
 code: MK
 price: 6000
 stock: 999
+categories:
+  - darurat
 images:
   - ../../assets/products/million-kecil/01.webp
   - ../../assets/products/million-kecil/02.webp

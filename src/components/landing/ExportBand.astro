@@ -1,0 +1,23 @@
+---
+// Pintu ke situs ekspor saudara. Sengaja berbahasa Inggris di semua locale.
+import { useTranslations, type Locale } from "../../i18n";
+
+interface Props {
+  locale: Locale;
+}
+const t = useTranslations(Astro.props.locale, "landing");
+---
+
+<aside class="border-y-2 border-steel bg-flame" lang="en" aria-label="Export">
+  <div class="mx-auto flex max-w-screen-xl flex-col gap-3 px-4 py-6 md:flex-row md:items-center md:justify-between md:px-6 lg:px-8">
+    <p class="max-w-3xl text-lg font-medium text-steel">{t("export.text")}</p>
+    <a
+      href="https://www.indonesiacandle.com/"
+      target="_blank"
+      rel="noopener"
+      class="inline-flex shrink-0 items-center justify-center rounded-md bg-steel px-5 py-3 font-semibold text-wax hover:bg-black"
+    >
+      {t("export.link")}
+    </a>
+  </div>
+</aside>

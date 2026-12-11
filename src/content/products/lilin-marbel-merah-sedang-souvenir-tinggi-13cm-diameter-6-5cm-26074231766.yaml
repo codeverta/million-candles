@@ -8,6 +8,8 @@ order: 48
 code: "26074231766"
 price: 30000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-merah-sedang-souvenir-tinggi-13cm-diameter-6-5cm-26074231766/01.webp
   - ../../assets/products/lilin-marbel-merah-sedang-souvenir-tinggi-13cm-diameter-6-5cm-26074231766/02.webp

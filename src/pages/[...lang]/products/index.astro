@@ -4,11 +4,12 @@
 import { Picture } from "astro:assets";
 import Site from "../../../layouts/Site.astro";
 import { absoluteUrl, allLocalePaths, localizedPath, useTranslations, type Locale } from "../../../i18n";
-import { formatPrice, getProducts, productText } from "../../../lib/products";
+import { formatPrice, getProducts, productText, PRODUCT_CATEGORIES } from "../../../lib/products";
 
 export const getStaticPaths = allLocalePaths;
 const { locale } = Astro.props as { locale: Locale };
 const t = useTranslations(locale);
+const lt = useTranslations(locale, "landing");
 const products = await getProducts();
 
 const items = products.map((product) => ({ product, ...productText(product, locale) }));
@@ -43,15 +44,37 @@ const itemList = {
       <p class="mx-auto max-w-2xl text-lg text-gray-600">{t("products.description")}</p>
     </div>
 
+    <!-- Filter segmen (?kategori=), tanpa JS semua produk tetap tampil. -->
+    <nav class="mb-8 w-full max-w-7xl" aria-label={lt("products_filter.label")} data-filter>
+      <ul class="flex flex-wrap gap-2">
+        {
+          ["", ...PRODUCT_CATEGORIES].map((c) => (
+            <li>
+              <a
+                href={localizedPath(c ? `/products?kategori=${c}` : "/products", locale)}
+                data-filter-link={c}
+                aria-current={c === "" ? "page" : undefined}
+                class="inline-flex rounded-full border-2 border-steel px-4 py-1.5 text-sm font-semibold text-steel hover:bg-cotton aria-[current=page]:bg-steel aria-[current=page]:text-wax"
+              >
+                {lt(`products_filter.${c || "all"}`)}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="mt-3 text-sm text-steel-soft" aria-live="polite"><span data-filter-count>{items.length}</span> {lt("products_filter.count")}</p>
+    </nav>
+
     <ul class="grid w-full max-w-7xl grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
       {
         items.map(({ product, name }, index) => (
           <li
             data-product
+            data-categories={product.categories.join(" ")}
             class="flex flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm"
           >
             <a href={localizedPath(`/products/${product.slug}`, locale)} class="group block flex-1">
-              <div class="aspect-square bg-amber-50">
+              <div class="aspect-square bg-cotton">
                 {product.images[0] ? (
                   <Picture
                     src={product.images[0]}
@@ -76,8 +99,8 @@ const itemList = {
                 )}
               </div>
               <div class="p-3">
-                <h3 class="line-clamp-2 text-sm font-semibold text-gray-900 group-hover:text-amber-700">{name}</h3>
-                <p class="mt-1 text-sm font-bold text-amber-700">{formatPrice(product.price)}</p>
+                <h3 class="line-clamp-2 text-sm font-semibold text-gray-900 group-hover:text-ember">{name}</h3>
+                <p class="mt-1 text-sm font-bold text-ember">{formatPrice(product.price)}</p>
               </div>
             </a>
             <div class="px-3 pb-3">
@@ -89,7 +112,7 @@ const itemList = {
                 data-name={name}
                 data-price={product.price}
                 data-url={localizedPath(`/products/${product.slug}`, locale)}
-                class="w-full rounded-lg border border-amber-600 px-3 py-2 text-sm font-semibold text-amber-700 hover:bg-amber-50"
+                class="w-full rounded-lg border border-ember px-3 py-2 text-sm font-semibold text-ember hover:bg-cotton"
               >
                 + Keranjang
               </button>
@@ -100,3 +123,33 @@ const itemList = {
     </ul>
   </div>
 </Site>
+
+<script>
+  // Filter segmen di halaman statis: baca ?kategori=, sembunyikan produk lain.
+  const root = document.querySelector<HTMLElement>("[data-filter]");
+  if (root) {
+    const cards = document.querySelectorAll<HTMLElement>("li[data-categories]");
+    const links = root.querySelectorAll<HTMLAnchorElement>("[data-filter-link]");
+    const count = root.querySelector("[data-filter-count]");
+    const apply = (cat: string) => {
+      let n = 0;
+      cards.forEach((li) => {
+        const show = !cat || li.dataset.categories!.split(" ").includes(cat);
+        li.hidden = !show;
+        if (show) n++;
+      });
+      links.forEach((a) => (a.dataset.filterLink === cat ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
+      if (count) count.textContent = String(n);
+    };
+    const valid = (c: string | null) => (c && [...links].some((a) => a.dataset.filterLink === c) ? c : "");
+    apply(valid(new URLSearchParams(location.search).get("kategori")));
+    links.forEach((a) =>
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const cat = a.dataset.filterLink ?? "";
+        history.replaceState(null, "", a.href);
+        apply(cat);
+      })
+    );
+  }
+</script>

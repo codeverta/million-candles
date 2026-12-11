@@ -8,6 +8,8 @@ order: 36
 code: "26306821249"
 price: 9000
 stock: 999
+categories:
+  - darurat
 images:
   - ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249/01.webp
   - ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-15cm-x-1cm-26306821249/02.webp

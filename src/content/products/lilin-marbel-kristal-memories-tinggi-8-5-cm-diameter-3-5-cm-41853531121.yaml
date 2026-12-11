@@ -8,6 +8,8 @@ order: 31
 code: "41853531121"
 price: 6000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-kristal-memories-tinggi-8-5-cm-diameter-3-5-cm-41853531121/01.webp
   - ../../assets/products/lilin-marbel-kristal-memories-tinggi-8-5-cm-diameter-3-5-cm-41853531121/02.webp

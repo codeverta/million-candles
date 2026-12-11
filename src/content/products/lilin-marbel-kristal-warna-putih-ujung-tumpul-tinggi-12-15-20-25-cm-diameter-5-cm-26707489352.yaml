@@ -8,6 +8,9 @@ order: 40
 code: "26707489352"
 price: 16000
 stock: 999
+categories:
+  - horeka
+  - darurat
 images:
   - ../../assets/products/lilin-marbel-kristal-warna-putih-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-26707489352/01.webp
   - ../../assets/products/lilin-marbel-kristal-warna-putih-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-26707489352/02.webp

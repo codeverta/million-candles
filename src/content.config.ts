@@ -40,6 +40,8 @@ const products = defineCollection({
       // 0 = belum ada harga ("tanya harga via WhatsApp").
       price: z.number().int().min(0),
       stock: z.number().int().min(0),
+      // Segmen pembeli untuk filter /products?kategori= dan kartu beranda.
+      categories: z.array(z.enum(["ibadah", "horeka", "darurat"])).default([]),
       images: z.array(image()).default([]),
       // Klip produk: src = file di public/, poster = gambar di src/assets.
       video: z

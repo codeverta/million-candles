@@ -7,6 +7,8 @@ order: 8
 code: MMC
 price: 30000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/memories-sharp-candle/01.webp
 i18n:

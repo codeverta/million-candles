@@ -8,6 +8,8 @@ order: 61
 code: "28507112379"
 price: 16000
 stock: 999
+categories:
+  - darurat
 images:
   - ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-17cm-x-1-7cm-28507112379/01.webp
   - ../../assets/products/lilin-putih-mati-lampu-isi-10-batang-17cm-x-1-7cm-28507112379/02.webp

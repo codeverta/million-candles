@@ -7,6 +7,8 @@ order: 6
 code: KL10
 price: 5000
 stock: 0
+categories:
+  - horeka
 images:
   - ../../assets/products/crystal-small-candle/01.webp
   - ../../assets/products/crystal-small-candle/02.webp

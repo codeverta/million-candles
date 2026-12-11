@@ -8,6 +8,8 @@ order: 32
 code: "40250918406"
 price: 25000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-biru-sedang-souvenir-tinggi-13cm-diameter-6-5cm-40250918406/01.webp
 i18n:

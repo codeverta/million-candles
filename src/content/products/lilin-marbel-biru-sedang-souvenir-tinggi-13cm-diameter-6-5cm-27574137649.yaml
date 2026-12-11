@@ -8,6 +8,8 @@ order: 46
 code: "27574137649"
 price: 30000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-biru-sedang-souvenir-tinggi-13cm-diameter-6-5cm-27574137649/01.webp
   - ../../assets/products/lilin-marbel-biru-sedang-souvenir-tinggi-13cm-diameter-6-5cm-27574137649/02.webp

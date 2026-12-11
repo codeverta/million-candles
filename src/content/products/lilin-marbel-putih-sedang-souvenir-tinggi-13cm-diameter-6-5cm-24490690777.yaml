@@ -8,6 +8,8 @@ order: 41
 code: "24490690777"
 price: 19000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-putih-sedang-souvenir-tinggi-13cm-diameter-6-5cm-24490690777/01.webp
   - ../../assets/products/lilin-marbel-putih-sedang-souvenir-tinggi-13cm-diameter-6-5cm-24490690777/02.webp

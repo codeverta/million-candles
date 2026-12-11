@@ -8,6 +8,8 @@ order: 42
 code: "29507212208"
 price: 46000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-kristal-isi-6-tinggi-8-5-cm-diameter-3-5-cm-29507212208/01.webp
   - ../../assets/products/lilin-marbel-kristal-isi-6-tinggi-8-5-cm-diameter-3-5-cm-29507212208/02.webp

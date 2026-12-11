@@ -8,6 +8,9 @@ order: 35
 code: "29758183042"
 price: 16000
 stock: 999
+categories:
+  - horeka
+  - darurat
 images:
   - ../../assets/products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042/01.webp
   - ../../assets/products/lilin-marbel-kristal-warna-biru-ujung-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-29758183042/02.webp

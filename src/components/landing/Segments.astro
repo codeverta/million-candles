@@ -1,0 +1,70 @@
+---
+// Empat segmen pembeli: tiap kartu ke daftar produk terfilter + WA terisi.
+import { Picture } from "astro:assets";
+import { localizedPath, useTranslations, type Locale } from "../../i18n";
+import { getProducts } from "../../lib/products";
+import { whatsappLink } from "../../site";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale, "landing");
+const products = await getProducts();
+const photo = (slug: string) => products.find((p) => p.slug === slug)?.images[0];
+
+const segments = [
+  { id: "ibadah", url: "/products?kategori=ibadah", image: photo("lilin-marbel-kristal-ibadah-gambar-bunda-maria-warna-putih-tinggi-11cm-diameter-6cm-27959229383") },
+  { id: "reseller", url: "/products", image: photo("lilin-marbel-kristal-isi-6-tinggi-8-5-cm-diameter-3-5-cm-29507212208") },
+  { id: "horeka", url: "/products?kategori=horeka", image: photo("lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810") },
+  { id: "darurat", url: "/products?kategori=darurat", image: photo("lilin-putih-mati-lampu-isi-10-batang-17cm-x-1-7cm-28507112379") },
+];
+---
+
+<section class="border-y-2 border-steel bg-cotton" aria-labelledby="segments-title">
+  <div class="mx-auto max-w-screen-xl px-4 py-16 md:px-6 lg:px-8 lg:py-20">
+    <div class="max-w-2xl">
+      <h2 id="segments-title" class="font-stamp text-4xl leading-none text-steel sm:text-5xl">{t("segments.title")}</h2>
+      <p class="mt-4 text-lg text-steel-soft">{t("segments.lead")}</p>
+    </div>
+    <ul class="mt-10 grid gap-px bg-steel sm:grid-cols-2">
+      {
+        segments.map((s) => (
+          <li class="grid grid-cols-[7rem_1fr] gap-5 bg-wax p-5 sm:grid-cols-[9rem_1fr] sm:p-6">
+            {s.image && (
+              <Picture
+                src={s.image}
+                alt=""
+                formats={["avif", "webp"]}
+                fallbackFormat="webp"
+                widths={[160, 320]}
+                sizes="9rem"
+                loading="lazy"
+                class="aspect-square w-full rounded-sm bg-white object-cover"
+              />
+            )}
+            <div class="flex flex-col">
+              <h3 class="font-stamp text-2xl leading-tight text-steel">{t(`segments.items.${s.id}.name`)}</h3>
+              <p class="mt-2 text-[0.95rem] leading-relaxed text-steel-soft">{t(`segments.items.${s.id}.text`)}</p>
+              <p class="mt-auto flex flex-wrap gap-x-5 gap-y-1 pt-4 text-sm font-semibold">
+                <a href={localizedPath(s.url, locale)} class="text-ember underline decoration-2 underline-offset-4 hover:text-ember-dark">
+                  {t("segments.see_products")}
+                </a>
+                <a
+                  href={whatsappLink(t(`segments.items.${s.id}.message`))}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-wa-placement="home-segment"
+                  data-wa-segment={s.id}
+                  class="text-steel underline decoration-cotton-dark decoration-2 underline-offset-4 hover:decoration-steel"
+                >
+                  {t("segments.ask_whatsapp")}
+                </a>
+              </p>
+            </div>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

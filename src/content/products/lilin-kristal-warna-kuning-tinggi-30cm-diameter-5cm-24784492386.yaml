@@ -8,6 +8,8 @@ order: 55
 code: "24784492386"
 price: 49000
 stock: 999
+categories:
+  - ibadah
 images:
   - ../../assets/products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386/01.webp
   - ../../assets/products/lilin-kristal-warna-kuning-tinggi-30cm-diameter-5cm-24784492386/02.webp

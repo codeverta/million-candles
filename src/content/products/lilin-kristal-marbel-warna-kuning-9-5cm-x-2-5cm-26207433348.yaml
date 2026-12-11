@@ -8,6 +8,8 @@ order: 37
 code: "26207433348"
 price: 11000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348/01.webp
   - ../../assets/products/lilin-kristal-marbel-warna-kuning-9-5cm-x-2-5cm-26207433348/02.webp

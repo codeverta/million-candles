@@ -8,6 +8,8 @@ order: 34
 code: "29956605846"
 price: 49000
 stock: 999
+categories:
+  - ibadah
 images:
   - ../../assets/products/lilin-kristal-ibadah-warna-warni-ukuran-30cm-29956605846/01.webp
   - ../../assets/products/lilin-kristal-ibadah-warna-warni-ukuran-30cm-29956605846/02.webp

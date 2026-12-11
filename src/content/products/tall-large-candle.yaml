@@ -7,6 +7,8 @@ order: 4
 code: TL
 price: 25000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/tall-large-candle/01.webp
 i18n:

@@ -10,6 +10,7 @@ interface Props {
 }
 const { locale } = Astro.props;
 const t = useTranslations(locale);
+const lt = useTranslations(locale, "landing");
 const href = (p: string) => localizedPath(p, locale);
 
 const sections = [
@@ -70,10 +71,10 @@ const paymentMethods = [t("payment.bca"), t("payment.mandiri"), t("payment.bni")
 const shippingMethods = ["JNE", "J&T", "SiCepat", "AnterAja", "Grab", "GoSend"];
 
 const year = new Date().getFullYear();
-const chip = "flex h-8 min-w-16 items-center justify-center rounded-md bg-gray-100 px-2 text-xs font-medium";
+const chip = "flex h-8 min-w-16 items-center justify-center rounded-sm border border-cotton-dark bg-white px-2 text-xs font-medium text-steel";
 ---
 
-<footer class="bg-white print:hidden">
+<footer class="border-t-2 border-steel bg-wax print:hidden">
   <div class="mx-auto max-w-screen-xl px-4 pb-6 pt-4 md:px-6 lg:px-8">
     <div class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
       <div>
@@ -88,16 +89,13 @@ const chip = "flex h-8 min-w-16 items-center justify-center rounded-md bg-gray-1
             src="/logolilin.png"
           />
         </a>
-        <!-- Key `footer.description` tidak ada di locale JSON; situs lama memakai default Inggris ini. -->
-        <p class="mt-4 text-sm text-gray-600">
-          Million Candles provides a wide selection of high-quality aromatherapy candles to create a comfortable and relaxing atmosphere in your home.
-        </p>
+        <p class="mt-4 max-w-xs text-sm leading-relaxed text-steel-soft">{lt("footer.description")}</p>
         <div class="mt-6 flex gap-4">
           {
             social.map((s) => (
               <a
                 href={s.url}
-                class="text-gray-500 hover:text-gray-900"
+                class="text-steel-soft hover:text-ember"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-wa-placement={s.wa ? "footer" : undefined}
@@ -115,11 +113,11 @@ const chip = "flex h-8 min-w-16 items-center justify-center rounded-md bg-gray-1
       {
         sections.map((section) => (
           <div>
-            <h2 class="text-sm font-semibold uppercase text-gray-900">{section.title}</h2>
+            <h2 class="font-stamp text-lg text-steel">{section.title}</h2>
             <ul class="mt-4 space-y-2">
               {section.links.map((link) => (
                 <li>
-                  <a href={href(link.url)} class="text-sm text-gray-600 hover:text-gray-900 hover:underline">
+                  <a href={href(link.url)} class="text-sm text-steel-soft hover:text-ember hover:underline">
                     {link.name}
                   </a>
                 </li>
@@ -130,28 +128,28 @@ const chip = "flex h-8 min-w-16 items-center justify-center rounded-md bg-gray-1
       }
     </div>
 
-    <div class="mt-12 grid grid-cols-1 gap-8 border-t border-gray-200 pt-8 md:grid-cols-2">
+    <div class="mt-12 grid grid-cols-1 gap-8 border-t border-cotton-dark pt-8 md:grid-cols-2">
       <div>
         <!-- Judul hardcoded di situs lama (key footer.paymentMethod ada tapi tidak dipakai). -->
-        <h2 class="text-sm font-semibold uppercase text-gray-900">Metode Pembayaran</h2>
+        <h2 class="font-stamp text-lg text-steel">Metode Pembayaran</h2>
         <ul class="mt-4 flex flex-wrap gap-4">
           {paymentMethods.map((name) => <li class={chip}>{name}</li>)}
         </ul>
       </div>
       <div>
-        <h2 class="text-sm font-semibold uppercase text-gray-900">Metode Pengiriman</h2>
+        <h2 class="font-stamp text-lg text-steel">Metode Pengiriman</h2>
         <ul class="mt-4 flex flex-wrap gap-4">
           {shippingMethods.map((name) => <li class={chip}>{name}</li>)}
         </ul>
       </div>
     </div>
 
-    <div class="mt-12 border-t border-gray-200 pt-8">
-      <p class="text-center text-sm text-gray-500">
+    <div class="mt-12 border-t border-cotton-dark pt-8">
+      <p class="text-center text-sm text-steel-soft">
         &copy; {year} Million Candles. All rights reserved.
         <br />
         Designed &amp; developed by{" "}
-        <a href="https://bikinwebsitejogja.com" class="text-blue-500 hover:underline" target="_blank" rel="noopener">
+        <a href="https://bikinwebsitejogja.com" class="text-ember hover:underline" target="_blank" rel="noopener">
           codeverta.com
         </a>
       </p>

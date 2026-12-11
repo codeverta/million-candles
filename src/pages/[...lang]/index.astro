@@ -1,13 +1,13 @@
 ---
 import Site from "../../layouts/Site.astro";
-import Hero from "../../components/home/Hero.astro";
-import BusinessStats from "../../components/home/BusinessStats.astro";
-import FeatureTrio from "../../components/home/FeatureTrio.astro";
-import Intro from "../../components/home/Intro.astro";
-import Premium from "../../components/home/Premium.astro";
-import Wholesale from "../../components/home/Wholesale.astro";
-import BlogPreview from "../../components/home/BlogPreview.astro";
-import Testimonials from "../../components/home/Testimonials.astro";
+import Hero from "../../components/landing/Hero.astro";
+import Segments from "../../components/landing/Segments.astro";
+import Bestsellers from "../../components/landing/Bestsellers.astro";
+import Factory from "../../components/landing/Factory.astro";
+import HowToOrder from "../../components/landing/HowToOrder.astro";
+import ExportBand from "../../components/landing/ExportBand.astro";
+import LatestPosts from "../../components/landing/LatestPosts.astro";
+import Closing from "../../components/landing/Closing.astro";
 import { allLocalePaths, useTranslations, type Locale } from "../../i18n";
 
 export const getStaticPaths = allLocalePaths;
@@ -59,13 +59,11 @@ const faq = {
   jsonLd={[faq]}
 >
   <Hero locale={locale} />
-  <!-- AdSense dihilangkan: iklan hanya di artikel blog. -->
-  <BusinessStats locale={locale} />
-  <FeatureTrio locale={locale} />
-  <Intro locale={locale} />
-  <Premium locale={locale} />
-  <Wholesale locale={locale} />
-  <!-- TODO Fase 2/3: daftar artikel terbaru di BlogPreview. -->
-  <BlogPreview locale={locale} />
-  <Testimonials locale={locale} />
+  <Segments locale={locale} />
+  <Bestsellers locale={locale} />
+  <Factory locale={locale} />
+  <HowToOrder locale={locale} />
+  <ExportBand locale={locale} />
+  <LatestPosts locale={locale} />
+  <Closing locale={locale} />
 </Site>

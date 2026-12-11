@@ -8,6 +8,8 @@ order: 53
 code: "27156784587"
 price: 25000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-kristal-warna-warni-tinggi-11cm-diameter-6cm-27156784587/01.webp
   - ../../assets/products/lilin-marbel-kristal-warna-warni-tinggi-11cm-diameter-6cm-27156784587/02.webp

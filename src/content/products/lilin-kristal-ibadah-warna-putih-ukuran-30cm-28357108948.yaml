@@ -8,6 +8,8 @@ order: 49
 code: "28357108948"
 price: 49000
 stock: 999
+categories:
+  - ibadah
 images:
   - ../../assets/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948/01.webp
   - ../../assets/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948/02.webp

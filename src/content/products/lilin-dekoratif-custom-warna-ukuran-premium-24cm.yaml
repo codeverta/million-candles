@@ -7,6 +7,8 @@ order: 23
 code: ADVENT-4BTG
 price: 55000
 stock: 999
+categories:
+  - horeka
 images: []
 i18n:
   id:

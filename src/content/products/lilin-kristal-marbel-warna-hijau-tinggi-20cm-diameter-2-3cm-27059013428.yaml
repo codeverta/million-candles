@@ -8,6 +8,8 @@ order: 45
 code: "27059013428"
 price: 19000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-marbel-warna-hijau-tinggi-20cm-diameter-2-3cm-27059013428/01.webp
   - ../../assets/products/lilin-kristal-marbel-warna-hijau-tinggi-20cm-diameter-2-3cm-27059013428/02.webp

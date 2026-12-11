@@ -7,6 +7,8 @@ order: 2
 code: MT
 price: 11000
 stock: 100
+categories:
+  - darurat
 images:
   - ../../assets/products/million-tanggung/01.webp
   - ../../assets/products/million-tanggung/02.webp

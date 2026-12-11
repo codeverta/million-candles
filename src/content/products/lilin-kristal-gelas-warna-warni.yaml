@@ -7,6 +7,8 @@ order: 7
 code: GLS
 price: 7000
 stock: 100
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-gelas-warna-warni/01.webp
 i18n:
