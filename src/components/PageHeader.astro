@@ -1,0 +1,20 @@
+---
+// Kepala halaman bersama (revamp Des 2026): judul condensed rata kiri,
+// pengantar opsional, slot kanan untuk tombol/form.
+interface Props {
+  title: string;
+  lead?: string;
+  id?: string;
+}
+const { title, lead, id = "page-title" } = Astro.props;
+---
+
+<section class="border-b-2 border-steel" aria-labelledby={id}>
+  <div class="mx-auto flex max-w-screen-xl flex-col gap-8 px-4 pb-10 pt-12 md:px-6 lg:flex-row lg:items-end lg:justify-between lg:px-8 lg:pt-16">
+    <div class="max-w-3xl">
+      <h1 id={id} class="font-stamp text-5xl leading-[0.98] text-steel sm:text-6xl">{title}</h1>
+      {lead && <p class="mt-4 max-w-2xl text-lg leading-relaxed text-steel-soft">{lead}</p>}
+    </div>
+    <slot />
+  </div>
+</section>

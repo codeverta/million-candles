@@ -3,6 +3,7 @@
 // mengambil data dari API di browser). Head identik dengan situs lama.
 import { Picture } from "astro:assets";
 import Site from "../../../layouts/Site.astro";
+import PageHeader from "../../../components/PageHeader.astro";
 import { absoluteUrl, allLocalePaths, localizedPath, useTranslations, type Locale } from "../../../i18n";
 import { formatPrice, getProducts, productText, PRODUCT_CATEGORIES } from "../../../lib/products";
 
@@ -38,11 +39,8 @@ const itemList = {
   keywords="lilin aromaterapi, scented candles, souvenir pernikahan, wedding favors, handmade candles, lilin wangi, hadiah personal"
   jsonLd={[itemList]}
 >
-  <div class="flex flex-col items-center bg-white px-4 py-8">
-    <div class="mb-12 animate-fade-up text-center">
-      <h1 class="mb-4 text-3xl font-bold text-gray-900">{t("products.title")}</h1>
-      <p class="mx-auto max-w-2xl text-lg text-gray-600">{t("products.description")}</p>
-    </div>
+  <PageHeader title={t("products.title")} lead={t("products.description")} />
+  <div class="flex flex-col items-center px-4 py-10 md:px-6 lg:px-8">
 
     <!-- Filter segmen (?kategori=), tanpa JS semua produk tetap tampil. -->
     <nav class="mb-8 w-full max-w-7xl" aria-label={lt("products_filter.label")} data-filter>
@@ -71,7 +69,7 @@ const itemList = {
           <li
             data-product
             data-categories={product.categories.join(" ")}
-            class="flex flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm"
+            class="flex flex-col overflow-hidden rounded-sm border border-cotton-dark bg-white"
           >
             <a href={localizedPath(`/products/${product.slug}`, locale)} class="group block flex-1">
               <div class="aspect-square bg-cotton">
@@ -99,7 +97,7 @@ const itemList = {
                 )}
               </div>
               <div class="p-3">
-                <h3 class="line-clamp-2 text-sm font-semibold text-gray-900 group-hover:text-ember">{name}</h3>
+                <h3 class="line-clamp-2 text-sm font-semibold text-steel group-hover:text-ember">{name}</h3>
                 <p class="mt-1 text-sm font-bold text-ember">{formatPrice(product.price)}</p>
               </div>
             </a>
@@ -112,7 +110,7 @@ const itemList = {
                 data-name={name}
                 data-price={product.price}
                 data-url={localizedPath(`/products/${product.slug}`, locale)}
-                class="w-full rounded-lg border border-ember px-3 py-2 text-sm font-semibold text-ember hover:bg-cotton"
+                class="w-full rounded-sm border border-ember px-3 py-2 text-sm font-semibold text-ember hover:bg-cotton"
               >
                 + Keranjang
               </button>

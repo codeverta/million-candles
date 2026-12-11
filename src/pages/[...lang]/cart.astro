@@ -17,21 +17,21 @@ const products = localizedPath("/products", locale);
   description="Keranjang belanja UD Million Candles. Pesanan dikirim lewat WhatsApp."
   noindex
 >
-  <div class="container mx-auto px-4 py-8" data-cart-root>
-    <h1 class="mb-8 text-2xl font-bold">Keranjang Anda</h1>
+  <div class="mx-auto max-w-screen-xl px-4 py-12 md:px-6 lg:px-8" data-cart-root>
+    <h1 class="font-stamp mb-8 text-5xl leading-none text-steel">Keranjang Anda</h1>
 
-    <p data-cart-loading class="py-8 text-center text-gray-500" role="status">Memuat keranjang…</p>
+    <p data-cart-loading class="py-8 text-center text-steel-soft" role="status">Memuat keranjang…</p>
 
     <div data-cart-empty hidden class="py-8 text-center">
-      <div class="rounded-lg bg-white p-8 shadow-md">
+      <div class="rounded-sm bg-white p-8">
         <p class="mb-6 text-lg">Keranjang Anda masih kosong.</p>
-        <a href={products} class="rounded bg-blue-600 px-6 py-2 text-white hover:bg-blue-700">Lanjut Belanja</a>
+        <a href={products} class="rounded bg-steel px-6 py-2 text-white hover:bg-cotton-dark">Lanjut Belanja</a>
       </div>
     </div>
 
     <div data-cart-filled hidden class="grid grid-cols-1 gap-8 md:grid-cols-3">
       <div class="md:col-span-2">
-        <div class="overflow-x-auto rounded-lg bg-white p-6 shadow-md">
+        <div class="overflow-x-auto rounded-sm bg-white p-6">
           <table class="w-full">
             <thead>
               <tr class="border-b">
@@ -48,17 +48,17 @@ const products = localizedPath("/products", locale);
       </div>
 
       <div class="md:col-span-1">
-        <div class="rounded-lg bg-white p-6 shadow-md">
-          <h2 class="mb-4 text-lg font-bold">Ringkasan Pesanan</h2>
+        <div class="rounded-sm bg-white p-6">
+          <h2 class="font-stamp mb-4 text-lg ">Ringkasan Pesanan</h2>
           <div class="flex justify-between border-b py-2">
             <span>Subtotal</span>
             <span data-cart-subtotal></span>
           </div>
           <div class="flex justify-between border-b py-2">
             <span>Ongkir</span>
-            <span class="text-sm text-gray-600">Dikonfirmasi via WhatsApp</span>
+            <span class="text-sm text-steel-soft">Dikonfirmasi via WhatsApp</span>
           </div>
-          <p data-cart-unpriced hidden class="py-2 text-sm text-gray-600">
+          <p data-cart-unpriced hidden class="py-2 text-sm text-steel-soft">
             Produk "Tanya harga" tidak ikut dihitung dalam total.
           </p>
           <div class="flex justify-between py-4 font-bold">
@@ -71,15 +71,15 @@ const products = localizedPath("/products", locale);
             target="_blank"
             rel="noopener noreferrer"
             data-wa-placement="cart"
-            class="mt-4 block w-full rounded-md bg-green-600 px-6 py-3 text-center font-medium text-white hover:bg-green-700"
+            class="mt-4 block w-full rounded-md bg-ember px-6 py-3 text-center font-medium text-white hover:bg-ember-dark"
           >
             Pesan via WhatsApp
           </a>
-          <p class="mt-3 text-xs text-gray-500">
+          <p class="mt-3 text-xs text-steel-soft">
             Tidak ada pembayaran online. Harga dan stok dikonfirmasi lewat WhatsApp.
           </p>
           <div class="mt-6">
-            <a href={products} class="flex items-center text-blue-600 hover:text-blue-800">
+            <a href={products} class="flex items-center text-ember hover:text-steel">
               <svg class="me-1 h-5 w-5 rtl:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 17l-5-5m0 0l5-5m-5 5h12" />
               </svg>
@@ -93,21 +93,21 @@ const products = localizedPath("/products", locale);
     <template data-cart-row>
       <tr class="border-b" data-row>
         <td class="py-4">
-          <a data-name class="font-medium hover:text-amber-700"></a>
-          <p class="text-sm text-gray-600" data-code></p>
+          <a data-name class="font-medium hover:text-ember"></a>
+          <p class="text-sm text-steel-soft" data-code></p>
         </td>
         <td class="py-4">
           <div class="flex items-center justify-center">
-            <button type="button" data-dec aria-label="Kurangi jumlah" class="rounded-s bg-gray-200 px-3 py-1 hover:bg-gray-300">-</button>
+            <button type="button" data-dec aria-label="Kurangi jumlah" class="rounded-s bg-cotton px-3 py-1 hover:bg-gray-300">-</button>
             <input
               type="number"
               min="1"
               inputmode="numeric"
               data-qty
               aria-label="Jumlah"
-              class="mx-2 w-20 rounded-md border border-gray-300 py-1 text-center"
+              class="mx-2 w-20 rounded-md border border-cotton-dark py-1 text-center"
             />
-            <button type="button" data-inc aria-label="Tambah jumlah" class="rounded-e bg-gray-200 px-3 py-1 hover:bg-gray-300">+</button>
+            <button type="button" data-inc aria-label="Tambah jumlah" class="rounded-e bg-cotton px-3 py-1 hover:bg-gray-300">+</button>
           </div>
         </td>
         <td class="py-4 text-end" data-price></td>

@@ -4,6 +4,7 @@
 // (src/lib/inquiry.ts). Teks `contact.*` tidak ada di JSON locale, jadi semua
 // bahasa memakai teks default seperti situs lama; teks inquiry hanya en/id.
 import Site from "../../layouts/Site.astro";
+import PageHeader from "../../components/PageHeader.astro";
 import Icon from "../../components/Icon.astro";
 import { allLocalePaths, type Locale } from "../../i18n";
 import { tOr } from "../../lib/tOr";
@@ -17,8 +18,8 @@ const en = lang === "en";
 const c = (key: string, fallback: string) => tOr(locale, `contact.${key}`, fallback);
 
 const input =
-  "w-full rounded-lg border border-gray-300 bg-white px-4 py-3 text-gray-900 focus:border-transparent focus:ring-2 focus:ring-amber-500 focus:outline-none";
-const labelCls = "mb-1 block text-sm font-medium text-gray-700";
+  "w-full rounded-sm border border-cotton-dark bg-white px-4 py-3 text-steel focus:border-transparent focus:ring-2 focus:ring-ember focus:outline-none";
+const labelCls = "mb-1 block text-sm font-medium text-steel-soft";
 const fieldLabels = {
   name: c("form.name_label", "Full Name"),
   email: c("form.email_label", "Email Address"),
@@ -57,47 +58,40 @@ const waQuestion = en
     "Get in touch with our team for inquiries, custom orders, or to learn more about our handcrafted candles."
   )}
 >
-  <div class="w-full animate-fade-up bg-gradient-to-b from-amber-50 to-white text-gray-700">
-    <div class="mx-auto max-w-6xl px-4 pb-16 pt-20 sm:px-6 lg:px-8">
-      <div class="mb-12 flex flex-col items-center text-center">
-        <h1 class="mb-4 text-4xl font-bold text-amber-800 md:text-5xl">{c("hero_title", "Contact Us")}</h1>
-        <div class="mb-6 h-1 w-24 rounded bg-amber-500"></div>
-        <p class="max-w-3xl text-lg text-gray-700 md:text-xl">
-          {c("hero_subtitle", "We'd love to hear from you. Get in touch with our team for any questions, custom orders, or feedback.")}
-        </p>
-      </div>
-    </div>
-  </div>
+  <PageHeader
+    title={c("hero_title", "Contact Us")}
+    lead={c("hero_subtitle", "We'd love to hear from you. Get in touch with our team for any questions, custom orders, or feedback.")}
+  />
 
   <div class="w-full bg-white py-12 md:py-20">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
         <div class="lg:col-span-1">
-          <div class="rounded-2xl bg-gray-50 p-8 shadow-lg">
-            <h2 class="mb-6 text-2xl font-bold text-amber-800">{c("info_title", "Get In Touch")}</h2>
+          <div class="rounded-sm bg-wax p-8">
+            <h2 class="font-stamp mb-6 text-2xl  text-steel">{c("info_title", "Get In Touch")}</h2>
             <div class="space-y-6">
               <div class="flex items-start">
-                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-amber-100 text-amber-600">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cotton text-ember">
                   <Icon name="bag" class="h-5 w-5" />
                 </div>
                 <div class="ms-4">
-                  <p class="text-sm font-medium text-gray-900">WhatsApp</p>
+                  <p class="text-sm font-medium text-steel">WhatsApp</p>
                   <a
                     href={whatsappLink(waQuestion)}
                     target="_blank"
                     rel="noopener noreferrer"
                     data-wa-placement="contact-info"
-                    class="text-base text-amber-600 hover:underline"
+                    class="text-base text-ember hover:underline"
                     dir="ltr">+62 815-7895-6156</a>
                 </div>
               </div>
               <div class="flex items-start">
-                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-amber-100 text-amber-600">
+                <div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cotton text-ember">
                   <Icon name="phone" class="h-5 w-5" />
                 </div>
                 <div class="ms-4">
-                  <p class="text-sm font-medium text-gray-900">{c("phone_label", "Phone")}</p>
-                  <a href="tel:+6281578956156" class="text-base text-amber-600 hover:underline" dir="ltr">+62 815-7895-6156</a>
+                  <p class="text-sm font-medium text-steel">{c("phone_label", "Phone")}</p>
+                  <a href="tel:+6281578956156" class="text-base text-ember hover:underline" dir="ltr">+62 815-7895-6156</a>
                 </div>
               </div>
             </div>
@@ -105,11 +99,11 @@ const waQuestion = en
         </div>
 
         <div class="lg:col-span-2">
-          <div class="rounded-2xl bg-white p-8 shadow-lg">
-            <h2 class="mb-6 text-2xl font-bold text-amber-800">{c("form_title", "Send Us a Message")}</h2>
+          <div class="rounded-sm bg-white p-8">
+            <h2 class="font-stamp mb-6 text-2xl  text-steel">{c("form_title", "Send Us a Message")}</h2>
 
-            <div class="mb-6 rounded-lg border border-amber-200 bg-amber-50 p-4">
-              <p class="mb-3 font-medium text-amber-900">{L.choose}</p>
+            <div class="mb-6 rounded-sm border border-cotton-dark bg-cotton p-4">
+              <p class="mb-3 font-medium text-steel">{L.choose}</p>
               <div class="grid gap-3 sm:grid-cols-2">
                 {
                   (["shop", "church"] as const).map((segment) => (
@@ -119,7 +113,7 @@ const waQuestion = en
                       rel="noopener noreferrer"
                       data-wa-placement="contact"
                       data-wa-segment={segment}
-                      class="rounded-lg bg-green-700 px-4 py-3 text-center font-medium text-white hover:bg-green-800"
+                      class="rounded-sm bg-ember px-4 py-3 text-center font-medium text-white hover:bg-ember-dark"
                     >
                       {L[segment]}
                     </a>
@@ -165,14 +159,14 @@ const waQuestion = en
                 <textarea id="message" name="message" required maxlength="2000" rows="6" class={input} placeholder={c("form.message_placeholder", "Your message here...")}></textarea>
               </div>
 
-              <p data-form-error hidden role="alert" class="rounded-lg bg-red-100 p-3 text-sm text-red-800"></p>
+              <p data-form-error hidden role="alert" class="rounded-sm bg-red-100 p-3 text-sm text-red-800"></p>
 
               <div class="flex flex-col gap-3 sm:flex-row sm:justify-end">
-                <button type="submit" class="rounded-lg bg-green-700 px-6 py-3 text-center font-medium text-white shadow-md transition hover:bg-green-800">
+                <button type="submit" class="rounded-sm bg-ember px-6 py-3 text-center font-medium text-white transition hover:bg-ember-dark">
                   {L.send}
                 </button>
               </div>
-              <p class="text-sm text-gray-600">{L.note}</p>
+              <p class="text-sm text-steel-soft">{L.note}</p>
             </form>
           </div>
         </div>
@@ -182,8 +176,8 @@ const waQuestion = en
 
   <section class="w-full bg-white py-16">
     <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-      <h2 class="mb-4 text-3xl font-bold text-amber-800">{L.h2}</h2>
-      <p class="text-lg text-gray-700">{L.p}</p>
+      <h2 class="font-stamp mb-4 text-3xl  text-steel">{L.h2}</h2>
+      <p class="text-lg text-steel-soft">{L.p}</p>
     </div>
   </section>
 </Site>

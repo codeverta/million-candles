@@ -131,21 +131,21 @@ const relatedSites = [
   jsonLd={jsonLd}
   ads
 >
-  <div class="min-h-screen bg-gray-50 pb-12">
+  <div class="min-h-screen bg-wax pb-12">
     <div class="mx-auto max-w-[1200px] px-4 pt-4 sm:px-6 lg:px-8">
-      <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 overflow-hidden text-sm text-gray-500">
-        <a href={localizedPath("/", locale)} class="shrink-0 hover:text-blue-600">Home</a>
+      <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 overflow-hidden text-sm text-steel-soft">
+        <a href={localizedPath("/", locale)} class="shrink-0 hover:text-ember">Home</a>
         <span aria-hidden="true" class="shrink-0 rtl:rotate-180">›</span>
-        <a href={localizedPath("/posts", locale)} class="shrink-0 hover:text-blue-600">Blog</a>
+        <a href={localizedPath("/posts", locale)} class="shrink-0 hover:text-ember">Blog</a>
         <span aria-hidden="true" class="shrink-0 rtl:rotate-180">›</span>
-        <span class="truncate font-medium text-gray-900">{post.title}</span>
+        <span class="truncate font-medium text-steel">{post.title}</span>
       </nav>
 
       <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
-        <article class="overflow-hidden rounded-2xl border border-gray-100 bg-white p-6 shadow-sm md:p-8 lg:col-span-8">
+        <article class="overflow-hidden rounded-sm border border-cotton-dark bg-white p-6 md:p-8 lg:col-span-8">
           {
             imageUrl && (
-              <div class="mb-8 aspect-video w-full overflow-hidden rounded-xl bg-gray-200">
+              <div class="mb-8 aspect-video w-full overflow-hidden rounded-sm bg-cotton">
                 <img
                   src={post.image}
                   alt={post.title}
@@ -160,7 +160,7 @@ const relatedSites = [
             )
           }
 
-          <header class="mb-8 border-b border-gray-100 pb-8">
+          <header class="mb-8 border-b border-cotton-dark pb-8">
             {
               post.tags.length > 0 && (
                 <ul class="mb-4 flex flex-wrap gap-2" aria-label="Tags">
@@ -169,12 +169,12 @@ const relatedSites = [
                       {tagPages.has(tagSlug(tag)) ? (
                         <a
                           href={localizedPath(`/posts/tag/${tagSlug(tag)}`, locale)}
-                          class="inline-flex items-center rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-medium text-blue-800 hover:bg-blue-200"
+                          class="inline-flex items-center rounded-full bg-cotton px-2.5 py-0.5 text-xs font-medium text-steel hover:bg-cotton-dark"
                         >
                           {tag}
                         </a>
                       ) : (
-                        <span class="inline-flex items-center rounded-full bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-gray-600">
+                        <span class="inline-flex items-center rounded-full bg-cotton px-2.5 py-0.5 text-xs font-medium text-steel-soft">
                           {tag}
                         </span>
                       )}
@@ -183,17 +183,17 @@ const relatedSites = [
                 </ul>
               )
             }
-            <h1 class="mb-6 text-3xl leading-tight font-extrabold text-gray-900 md:text-4xl lg:text-5xl">
+            <h1 class="font-stamp mb-6 text-3xl leading-tight text-steel md:text-4xl lg:text-5xl">
               {post.title}
             </h1>
-            <div class="flex flex-wrap items-center gap-4 text-sm text-gray-500">
+            <div class="flex flex-wrap items-center gap-4 text-sm text-steel-soft">
               <time datetime={post.date}>{post.date}</time>
               <span>{readingMinutes} min read</span>
             </div>
           </header>
 
           <div
-            class="prose prose-lg max-w-none text-base md:text-md prose-headings:text-gray-900 prose-a:text-blue-600 prose-strong:text-gray-900 prose-img:rounded-xl prose-img:shadow-lg prose-p:leading-loose prose-li:leading-loose"
+            class="prose prose-lg max-w-none text-base md:text-md prose-headings:text-steel prose-a:text-ember prose-strong:text-steel prose-img:rounded-sm prose-img:shadow-lg prose-p:leading-loose prose-li:leading-loose"
             data-pagefind-body
             set:html={html}
           />
@@ -201,15 +201,15 @@ const relatedSites = [
 
         <aside class="space-y-8 lg:col-span-4">
           <div class="sticky top-24 space-y-8">
-            <section class="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm">
-              <h2 class="mb-4 text-lg font-bold text-gray-900">Situs Terkait</h2>
+            <section class="rounded-sm border border-cotton-dark bg-white p-6">
+              <h2 class="font-stamp mb-4 text-lg  text-steel">Situs Terkait</h2>
               <ul class="space-y-3">
                 {
                   relatedSites.map((site) => (
                     <li>
-                      <a href={site.url} target="_blank" rel="noopener" class="block rounded-lg p-3 hover:bg-gray-50">
-                        <span class="block font-semibold text-gray-900">{site.name}</span>
-                        <span class="block text-sm text-gray-500">{site.description}</span>
+                      <a href={site.url} target="_blank" rel="noopener" class="block rounded-sm p-3 hover:bg-cotton">
+                        <span class="block font-semibold text-steel">{site.name}</span>
+                        <span class="block text-sm text-steel-soft">{site.description}</span>
                       </a>
                     </li>
                   ))
@@ -223,16 +223,16 @@ const relatedSites = [
       {
         related.length > 0 && (
           <section class="mt-16" aria-labelledby="related-heading">
-            <h2 id="related-heading" class="mb-6 text-2xl font-bold text-gray-900">
+            <h2 id="related-heading" class="mb-6 text-2xl font-bold text-steel">
               Related Posts
             </h2>
             <ul class="grid gap-6 md:grid-cols-3">
               {related.map((r) => (
-                <li class="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm">
+                <li class="rounded-sm border border-cotton-dark bg-white p-6">
                   <a href={localizedPath(`/posts/${r.slug}`, locale)} class="group block">
-                    <h3 class="mb-2 font-bold text-gray-900 group-hover:text-blue-600">{r.title}</h3>
-                    <p class="line-clamp-3 text-sm text-gray-600">{r.desc}</p>
-                    <time datetime={r.date} class="mt-3 block text-xs text-gray-400">
+                    <h3 class="mb-2 font-bold text-steel group-hover:text-ember">{r.title}</h3>
+                    <p class="line-clamp-3 text-sm text-steel-soft">{r.desc}</p>
+                    <time datetime={r.date} class="mt-3 block text-xs text-steel-soft">
                       {r.date}
                     </time>
                   </a>

@@ -2,6 +2,7 @@
 // Halaman dokumen dengan daftar isi (terms, privacy, return, shipping),
 // port dari pages/terms.tsx. Judul/deskripsi ikut frontmatter file .md.
 import Site from "../../layouts/Site.astro";
+import PageHeader from "../PageHeader.astro";
 import { loadDocument, type DocName } from "../../lib/documents";
 import type { Locale } from "../../i18n";
 
@@ -28,7 +29,12 @@ const body = doc.html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m, inner: string) => {
     .replace(/[^\w\s]/g, "")
     .replace(/\s+/g, "-");
   return `<h2 id="${id}">${inner}</h2>`;
-});
+})
+  // H1 kini dari PageHeader; buang H1 di awal isi supaya tidak dobel.
+  .replace(/^\s*<h1>[\s\S]*?<\/h1>\s*/, "");
+
+// Judul frontmatter lebih dulu: `header` lama shipping-policy salah ("Terms & Conditions").
+const pageTitle = meta.title || (header && header !== "meta" ? header : fallbackTitle);
 ---
 
 <Site
@@ -37,33 +43,18 @@ const body = doc.html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m, inner: string) => {
   title={fixedTitle ?? (meta.title || fallbackTitle)}
   description={meta.description || fallbackDescription}
 >
-  <div class="min-h-screen bg-gray-50">
-    {
-      header && (
-        <header class="bg-white shadow-sm">
-          <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
-            <h1 class="text-2xl font-bold text-gray-900">{header === "meta" ? meta.title || fallbackTitle : header}</h1>
-            <button
-              type="button"
-              onclick="history.back()"
-              class="inline-flex items-center rounded-md border border-gray-300 bg-white px-3 py-1.5 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50 print:hidden"
-            >
-              <span class="rtl:hidden">←</span><span class="hidden rtl:inline">→</span>&nbsp;Back
-            </button>
-          </div>
-        </header>
-      )
-    }
-    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+  <PageHeader title={pageTitle} lead={meta.description || undefined} />
+  <div>
+    <div class="mx-auto max-w-screen-xl px-4 py-12 md:px-6 lg:px-8">
       <div class="lg:grid lg:grid-cols-12 lg:gap-8">
         {
           doc.sections.length > 0 && (
             <aside class="hidden lg:col-span-3 lg:block">
-              <div class="sticky top-6 rounded-lg bg-white p-6 shadow-md">
-                <h2 class="mb-4 text-lg font-medium text-gray-900">Table of Contents</h2>
+              <div class="sticky top-24 border-2 border-steel bg-white p-5">
+                <h2 class="font-stamp mb-3 text-xl text-steel">Daftar isi</h2>
                 <nav class="space-y-1">
                   {doc.sections.map((s) => (
-                    <a href={`#${s.anchor}`} class="block rounded-md px-3 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-gray-900">
+                    <a href={`#${s.anchor}`} class="block py-1.5 text-sm text-steel-soft hover:text-ember">
                       {s.title}
                     </a>
                   ))}
@@ -73,14 +64,14 @@ const body = doc.html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m, inner: string) => {
           )
         }
         <div class:list={["mt-6 lg:mt-0", doc.sections.length > 0 ? "lg:col-span-9" : "lg:col-span-12"]}>
-          <div class="overflow-hidden rounded-lg bg-white shadow-md">
+          <div>
             {
               doc.sections.length > 0 && (
-                <details class="border-b border-gray-200 p-4 lg:hidden">
-                  <summary class="cursor-pointer font-medium text-gray-900">Table of Contents</summary>
-                  <nav class="mt-3 space-y-1 border-s-2 border-gray-200 ps-2 pe-4">
+                <details class="mb-6 border-2 border-steel bg-white p-4 lg:hidden">
+                  <summary class="cursor-pointer font-semibold text-steel">Daftar isi</summary>
+                  <nav class="mt-3 space-y-1 border-s-2 border-cotton-dark ps-3 pe-4">
                     {doc.sections.map((s) => (
-                      <a href={`#${s.anchor}`} class="block py-2 text-sm text-gray-700 hover:text-gray-900">
+                      <a href={`#${s.anchor}`} class="block py-1.5 text-sm text-steel-soft hover:text-ember">
                         {s.title}
                       </a>
                     ))}
@@ -88,18 +79,18 @@ const body = doc.html.replace(/<h2>([\s\S]*?)<\/h2>/g, (_m, inner: string) => {
                 </details>
               )
             }
-            <div class="px-6 py-8">
+            <div>
               <div
-                class="prose prose-blue max-w-none prose-h2:mt-8 prose-h2:border-t prose-h2:border-gray-100 prose-h2:pt-6 prose-h2:scroll-mt-20"
+                class="prose max-w-[44rem] prose-headings:text-steel prose-p:text-steel-soft prose-li:text-steel-soft prose-a:text-ember prose-h2:mt-10 prose-h2:border-t prose-h2:border-dashed prose-h2:border-cotton-dark prose-h2:pt-6 prose-h2:scroll-mt-24"
                 set:html={body}
               />
             </div>
-            <div class="flex items-center justify-between bg-gray-50 px-6 py-4">
-              <p class="text-sm text-gray-500">
+            <div class="mt-12 flex max-w-[44rem] items-center justify-between border-t-2 border-steel pt-4">
+              <p class="text-sm text-steel-soft">
                 {meta.version && `Version ${meta.version} - `}
                 {meta.lastUpdated && `Last updated: ${meta.lastUpdated}`}
               </p>
-              <a href="#main" class="rounded-md border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 shadow-sm hover:bg-gray-50 print:hidden">
+              <a href="#main" class="text-sm font-semibold text-ember underline decoration-2 underline-offset-4 hover:text-ember-dark print:hidden">
                 Back to top
               </a>
             </div>

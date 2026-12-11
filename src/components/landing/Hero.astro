@@ -3,6 +3,7 @@
 import { Picture } from "astro:assets";
 import { localizedPath, useTranslations, type Locale } from "../../i18n";
 import { whatsappLink } from "../../site";
+import FactLabel from "./FactLabel.astro";
 import machine from "../../assets/factory/mesin-cetak-lilin.webp";
 
 interface Props {
@@ -10,9 +11,6 @@ interface Props {
 }
 const { locale } = Astro.props;
 const t = useTranslations(locale, "landing");
-const rows = ["made", "since", "capacity", "variants", "sold", "shipping"].map(
-  (k) => [t(`hero.label_rows.${k}.0`), t(`hero.label_rows.${k}.1`)]
-);
 ---
 
 <section class="relative overflow-hidden" aria-labelledby="hero-title">
@@ -56,23 +54,10 @@ const rows = ["made", "since", "capacity", "variants", "sold", "shipping"].map(
         class="aspect-[4/5] w-full rounded-sm object-cover sm:aspect-[5/4] lg:aspect-[4/5]"
       />
       <!-- Label kardus: fakta pabrik, dicetak seperti label pengiriman grosir. -->
-      <dl
-        class="relative -mt-24 ms-4 me-4 border-2 border-steel bg-white text-sm shadow-[6px_6px_0_0_var(--color-steel)] sm:absolute sm:bottom-6 sm:start-[-1.5rem] sm:m-0 sm:w-[22rem] lg:start-[-3rem]"
-        aria-label={t("hero.label_title")}
-      >
-        <div class="border-b-2 border-steel bg-steel px-4 py-2.5 text-wax">
-          <p class="font-stamp text-xl leading-none">{t("hero.label_title")}</p>
-          <p class="mt-1 text-xs text-cotton">{t("hero.label_subtitle")}</p>
-        </div>
-        {
-          rows.map(([k, v]) => (
-            <div class="grid grid-cols-[6.5rem_1fr] border-b border-dashed border-cotton-dark px-4 py-2 last:border-b-0">
-              <dt class="text-steel-soft">{k}</dt>
-              <dd class="font-semibold tabular-nums text-steel">{v}</dd>
-            </div>
-          ))
-        }
-      </dl>
+      <FactLabel
+        locale={locale}
+        class="relative -mt-24 ms-4 me-4 sm:absolute sm:bottom-6 sm:start-[-1.5rem] sm:m-0 sm:w-[22rem] lg:start-[-3rem]"
+      />
     </div>
   </div>
 </section>

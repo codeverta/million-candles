@@ -4,6 +4,7 @@
 import { Picture } from "astro:assets";
 import type { ImageMetadata } from "astro";
 import Site from "../../layouts/Site.astro";
+import PageHeader from "../../components/PageHeader.astro";
 import { allLocalePaths, useTranslations, type Locale } from "../../i18n";
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE } from "../../site";
 
@@ -22,16 +23,13 @@ const photos = Object.entries(modules)
 ---
 
 <Site locale={locale} path="/gallery" title={DEFAULT_TITLE} description={DEFAULT_DESCRIPTION}>
-  <div class="container mx-auto px-4 py-12">
-    <div class="mx-auto mb-8 max-w-screen-sm text-center lg:mb-16">
-      <h1 class="mb-4 text-4xl font-extrabold tracking-tight text-gray-900">{t("gallery.title")}</h1>
-      <p class="font-light text-gray-500 sm:text-xl">{t("gallery.description")}</p>
-    </div>
+  <PageHeader title={t("gallery.title")} lead={t("gallery.description")} />
+  <div class="mx-auto max-w-screen-xl px-4 py-12 md:px-6 lg:px-8">
 
     <ul class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
       {
         photos.map((photo, index) => (
-          <li class="overflow-hidden rounded-lg shadow-lg">
+          <li class="overflow-hidden rounded-sm">
             <button
               type="button"
               data-gallery-open
@@ -61,7 +59,7 @@ const photos = Object.entries(modules)
     class="m-auto max-h-[95vh] max-w-[95vw] overflow-visible bg-transparent p-0 backdrop:bg-black/80"
     aria-label={t("gallery.title")}
   >
-    <img data-gallery-image alt="" class="max-h-[90vh] max-w-[95vw] rounded-lg object-contain" />
+    <img data-gallery-image alt="" class="max-h-[90vh] max-w-[95vw] rounded-sm object-contain" />
     <button
       type="button"
       data-gallery-close
