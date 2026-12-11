@@ -116,5 +116,9 @@
     "horeka": "Hotel, restoran, dan spa",
     "darurat": "Darurat dan grosir",
     "count": "produk"
+  },
+  "order_page": {
+    "lead": "Pesan lewat WhatsApp, ambil sendiri di Sleman atau kirim ke seluruh Indonesia. Tanpa minimum order.",
+    "map": "Lihat lokasi di peta"
   }
 }

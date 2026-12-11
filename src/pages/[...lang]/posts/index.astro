@@ -30,60 +30,54 @@ const description = posts[0]?.desc ?? "Kumpulan cerita dan tips mengenai lilin."
 ---
 
 <Site locale={locale} path="/posts" title={t("blog_section.title")} description={description}>
-  <div class="min-h-screen bg-gradient-to-b from-gray-50 to-white">
-    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-      <section class="container mx-auto px-4 py-12 text-center">
-        <h1
-          class="mb-4 bg-gradient-to-r from-purple-500 to-blue-600 bg-clip-text text-xl font-bold tracking-tight text-transparent md:text-5xl lg:text-6xl"
-        >
-          {t("blog.title")}
-        </h1>
-        <p class="mx-auto mb-8 max-w-2xl text-lg text-gray-600">{t("blog.description")}</p>
+  <section class="border-b-2 border-steel" aria-labelledby="blog-title">
+    <div class="mx-auto flex max-w-screen-xl flex-col gap-8 px-4 pb-10 pt-12 md:px-6 lg:flex-row lg:items-end lg:justify-between lg:px-8 lg:pt-16">
+      <div class="max-w-2xl">
+        <h1 id="blog-title" class="font-stamp text-5xl leading-[0.98] text-steel sm:text-6xl">{t("blog.title")}</h1>
+        <p class="mt-4 text-lg leading-relaxed text-steel-soft">{t("blog.description")}</p>
+      </div>
+      <form
+        id="blog-search-form"
+        action={localizedPath("/posts", locale)}
+        method="get"
+        role="search"
+        class="flex w-full max-w-md border-2 border-steel bg-white lg:w-96"
+      >
+        <input
+          id="blog-search"
+          type="search"
+          name="search"
+          placeholder="Cari artikel..."
+          aria-label="Cari artikel..."
+          class="min-w-0 flex-1 bg-transparent px-4 py-3 text-steel outline-none placeholder:text-steel-soft"
+        />
+        <button type="submit" class="bg-steel px-5 font-semibold text-wax hover:bg-black">Cari</button>
+      </form>
+    </div>
+  </section>
 
-        <form
-          id="blog-search-form"
-          action={localizedPath("/posts", locale)}
-          method="get"
-          role="search"
-          class="relative mx-auto mb-6 max-w-md"
-        >
-          <input
-            id="blog-search"
-            type="search"
-            name="search"
-            placeholder="Cari artikel..."
-            aria-label="Cari artikel..."
-            class="w-full rounded-full border border-gray-300 bg-white py-3 ps-5 pe-24 shadow-sm outline-none transition hover:shadow-md focus:border-purple-500 focus:ring-2 focus:ring-purple-200"
-          />
-          <button
-            type="submit"
-            class="absolute inset-y-0 end-0 rounded-full bg-gradient-to-r from-purple-500 to-blue-600 px-5 text-sm font-medium text-white"
-          >
-            Cari
-          </button>
-        </form>
-      </section>
-
+  <div>
+    <div class="mx-auto max-w-screen-xl px-4 py-12 md:px-6 lg:px-8">
       <section id="search-results" class="mb-12 hidden" aria-live="polite">
-        <h2 id="search-heading" class="mb-4 text-xl font-semibold text-gray-900"></h2>
+        <h2 id="search-heading" class="font-stamp mb-4 text-3xl text-steel"></h2>
         <ul id="search-list" class="space-y-4"></ul>
         <div id="search-empty" class="hidden py-8 text-center">
-          <h3 class="mb-2 text-xl font-medium text-gray-900">{t("blog.not_found.title")}</h3>
-          <p class="text-gray-500">{t("blog.not_found.description")}</p>
+          <h3 class="mb-2 text-xl font-bold text-steel">{t("blog.not_found.title")}</h3>
+          <p class="text-steel-soft">{t("blog.not_found.description")}</p>
         </div>
       </section>
 
       {
         posts.length === 0 ? (
           <div class="py-16 text-center">
-            <h2 class="mb-2 text-xl font-medium text-gray-900">{t("blog.not_found.title")}</h2>
-            <p class="text-gray-500">{t("blog.not_found.description")}</p>
+            <h2 class="mb-2 text-xl font-bold text-steel">{t("blog.not_found.title")}</h2>
+            <p class="text-steel-soft">{t("blog.not_found.description")}</p>
           </div>
         ) : (
           <div id="post-browse">
-            <ul id="post-list" class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            <ul id="post-list" class="grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
               {posts.map((post) => (
-                <li data-post class="flex flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:shadow-md">
+                <li data-post class="flex flex-col">
                   {post.image && (
                     <a href={localizedPath(`/posts/${post.slug}`, locale)} tabindex="-1" aria-hidden="true">
                       <img
@@ -93,11 +87,11 @@ const description = posts[0]?.desc ?? "Kumpulan cerita dan tips mengenai lilin."
                         height="338"
                         loading="lazy"
                         decoding="async"
-                        class="aspect-video w-full bg-gray-200 object-cover"
+                        class="aspect-video w-full rounded-sm border border-cotton-dark bg-white object-cover"
                       />
                     </a>
                   )}
-                  <div class="flex flex-1 flex-col p-5">
+                  <div class="flex flex-1 flex-col pt-4">
                     {post.tags.length > 0 && (
                       <ul class="mb-3 flex flex-wrap gap-2" aria-label="Tags">
                         {post.tags.slice(0, 3).map((tag) => (
@@ -105,24 +99,24 @@ const description = posts[0]?.desc ?? "Kumpulan cerita dan tips mengenai lilin."
                             {tagPages.has(tagSlug(tag)) ? (
                               <a
                                 href={localizedPath(`/posts/tag/${tagSlug(tag)}`, locale)}
-                                class="inline-flex rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-medium text-blue-800 hover:bg-blue-200"
+                                class="inline-flex rounded-full border border-cotton-dark bg-cotton px-2.5 py-0.5 text-xs font-medium text-steel hover:border-steel"
                               >
                                 {tag}
                               </a>
                             ) : (
-                              <span class="inline-flex rounded-full bg-gray-100 px-2.5 py-0.5 text-xs font-medium text-gray-600">{tag}</span>
+                              <span class="inline-flex rounded-full border border-cotton-dark px-2.5 py-0.5 text-xs font-medium text-steel-soft">{tag}</span>
                             )}
                           </li>
                         ))}
                       </ul>
                     )}
-                    <h2 class="mb-2 text-lg font-bold leading-snug text-gray-900">
-                      <a href={localizedPath(`/posts/${post.slug}`, locale)} class="hover:text-blue-600">
+                    <h2 class="mb-2 text-xl font-bold leading-snug text-steel">
+                      <a href={localizedPath(`/posts/${post.slug}`, locale)} class="hover:text-ember">
                         {post.title}
                       </a>
                     </h2>
-                    <p class="line-clamp-3 text-sm text-gray-600">{post.desc}</p>
-                    <time datetime={post.date} class="mt-auto pt-4 text-xs text-gray-500">
+                    <p class="line-clamp-3 text-[0.95rem] leading-relaxed text-steel-soft">{post.desc}</p>
+                    <time datetime={post.date} class="mt-auto pt-3 text-sm text-steel-soft">
                       {fmt(post.date)}
                     </time>
                   </div>
@@ -162,7 +156,7 @@ const description = posts[0]?.desc ?? "Kumpulan cerita dan tips mengenai lilin."
       if (active) b.setAttribute("aria-current", "page");
       b.className =
         "min-w-10 rounded-full px-3 py-2 text-sm font-medium " +
-        (active ? "bg-blue-600 text-white" : "bg-white text-gray-700 ring-1 ring-gray-200 hover:bg-gray-50") +
+        (active ? "bg-steel text-wax" : "bg-white text-steel ring-2 ring-steel hover:bg-cotton") +
         (disabled ? " opacity-40" : "");
       b.addEventListener("click", () => {
         current = page;
@@ -201,16 +195,16 @@ const description = posts[0]?.desc ?? "Kumpulan cerita dan tips mengenai lilin."
         if (!results.length) empty.classList.remove("hidden");
         for (const r of results) {
           const li = document.createElement("li");
-          li.className = "rounded-xl border border-gray-100 bg-white p-4 shadow-sm";
+          li.className = "border-2 border-steel bg-white p-4";
           const h = document.createElement("h3");
-          h.className = "font-bold text-gray-900";
+          h.className = "font-bold text-steel";
           const a = document.createElement("a");
           a.href = r.url.replace(/\.html$/, ""); // Pagefind memberi path file, URL situs tanpa .html
           a.textContent = r.meta?.title || r.url;
-          a.className = "hover:text-blue-600";
+          a.className = "hover:text-ember";
           h.append(a);
           const p = document.createElement("p");
-          p.className = "mt-1 text-sm text-gray-600";
+          p.className = "mt-1 text-sm text-steel-soft";
           p.innerHTML = r.excerpt; // excerpt Pagefind sudah di-escape, hanya <mark>
           li.append(h, p);
           list.append(li);

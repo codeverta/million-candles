@@ -116,5 +116,9 @@
     "horeka": "Hotels, restaurants, and spas",
     "darurat": "Emergency and bulk",
     "count": "products"
+  },
+  "order_page": {
+    "lead": "Order on WhatsApp, pick up in Sleman or have it shipped anywhere in Indonesia. No minimum order.",
+    "map": "See the location on a map"
   }
 }
