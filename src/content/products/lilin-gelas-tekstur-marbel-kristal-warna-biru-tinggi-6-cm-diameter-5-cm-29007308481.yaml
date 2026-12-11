@@ -8,6 +8,8 @@ order: 38
 code: "29007308481"
 price: 14000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-gelas-tekstur-marbel-kristal-warna-biru-tinggi-6-cm-diameter-5-cm-29007308481/01.webp
   - ../../assets/products/lilin-gelas-tekstur-marbel-kristal-warna-biru-tinggi-6-cm-diameter-5-cm-29007308481/02.webp

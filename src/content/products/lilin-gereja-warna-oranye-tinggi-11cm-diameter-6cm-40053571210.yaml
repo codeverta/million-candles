@@ -8,6 +8,8 @@ order: 33
 code: "40053571210"
 price: 18000
 stock: 999
+categories:
+  - ibadah
 images:
   - ../../assets/products/lilin-gereja-warna-oranye-tinggi-11cm-diameter-6cm-40053571210/01.webp
   - ../../assets/products/lilin-gereja-warna-oranye-tinggi-11cm-diameter-6cm-40053571210/02.webp

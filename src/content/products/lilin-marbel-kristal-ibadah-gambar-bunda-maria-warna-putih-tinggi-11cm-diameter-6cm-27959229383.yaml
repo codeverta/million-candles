@@ -8,6 +8,8 @@ order: 56
 code: "27959229383"
 price: 25000
 stock: 999
+categories:
+  - ibadah
 images:
   - ../../assets/products/lilin-marbel-kristal-ibadah-gambar-bunda-maria-warna-putih-tinggi-11cm-diameter-6cm-27959229383/01.webp
   - ../../assets/products/lilin-marbel-kristal-ibadah-gambar-bunda-maria-warna-putih-tinggi-11cm-diameter-6cm-27959229383/02.webp

@@ -1,0 +1,28 @@
+---
+import { useTranslations, type Locale } from "../../i18n";
+import { ADDRESS_LINE, whatsappLink } from "../../site";
+
+interface Props {
+  locale: Locale;
+}
+const t = useTranslations(Astro.props.locale, "landing");
+---
+
+<section class="bg-steel text-wax" aria-labelledby="closing-title">
+  <div class="mx-auto flex max-w-screen-xl flex-col gap-8 px-4 py-16 md:flex-row md:items-end md:justify-between md:px-6 lg:px-8 lg:py-20">
+    <div class="max-w-2xl">
+      <h2 id="closing-title" class="font-stamp text-4xl leading-none sm:text-6xl">{t("closing.title")}</h2>
+      <p class="mt-4 text-lg text-cotton">{t("closing.text")}</p>
+      <p class="mt-1 text-cotton">{ADDRESS_LINE}</p>
+    </div>
+    <a
+      href={whatsappLink()}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-wa-placement="home-closing"
+      class="inline-flex shrink-0 items-center justify-center rounded-md bg-flame px-6 py-4 text-lg font-bold text-steel hover:bg-white"
+    >
+      {t("closing.cta")}
+    </a>
+  </div>
+</section>

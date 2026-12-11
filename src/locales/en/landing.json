@@ -1,0 +1,120 @@
+{
+  "hero": {
+    "title": "A candle factory in Sleman, Yogyakarta. Pouring since 2007.",
+    "lead": "Altar and church candles, glass candles for hotels and spas, emergency candles in bulk. Order straight from the factory, with no minimum order.",
+    "cta_wholesale": "Ask for wholesale prices",
+    "cta_catalog": "Browse the catalogue",
+    "photo_alt": "Candle moulding machine at the Million Candles factory, with cotton wick spools and freshly moulded white candles",
+    "label_title": "Million Candles",
+    "label_subtitle": "Stearin candles, made in Indonesia",
+    "label_rows": {
+      "made": ["Made at", "Jalan Kaliurang KM 9, Sleman"],
+      "since": ["Since", "2007"],
+      "capacity": ["Capacity", "2,000–5,000 candles a day"],
+      "variants": ["Range", "100+ sizes and colours"],
+      "sold": ["Sold", "More than 1,000,000 candles"],
+      "shipping": ["Ships to", "All of Indonesia"]
+    }
+  },
+  "segments": {
+    "title": "Who we make candles for",
+    "lead": "Pick what you need. Each WhatsApp message already holds the first questions, so you only fill in the blanks.",
+    "see_products": "See products",
+    "ask_whatsapp": "Ask on WhatsApp",
+    "items": {
+      "ibadah": {
+        "name": "Churches and worship",
+        "text": "Altar candles, Virgin Mary candles, Advent candles, and 30 cm crystal candles for mass and ceremonies.",
+        "message": "Hello Million Candles, I am from the church/community ___ in ___. I need worship candles: type ___, quantity ___ pcs. Please send your wholesale price."
+      },
+      "reseller": {
+        "name": "Resellers and candle shops",
+        "text": "The whole catalogue can be resold. Wholesale prices for resellers, and your shop label on request.",
+        "message": "Hello Million Candles, I run the shop ___ in ___. I would like wholesale prices for ___. Expected quantity per month: ___ pcs."
+      },
+      "horeka": {
+        "name": "Hotels, restaurants, and spas",
+        "text": "Glass candles, marbled souvenir candles, and aromatherapy candles for tables, rooms, and treatment rooms.",
+        "message": "Hello Million Candles, I am from the hotel/restaurant/spa ___ in ___. I need ___ candles, ___ pcs. Please send price and production time."
+      },
+      "darurat": {
+        "name": "Emergency and bulk",
+        "text": "White candles in packs of 10 for power cuts, and plain everyday candles in large quantities.",
+        "message": "Hello Million Candles, I need ___ packs of white/emergency candles delivered to ___. Please send your wholesale price."
+      }
+    }
+  },
+  "bestsellers": {
+    "title": "Church candles, what we make most",
+    "lead": "Plus a few picks for hotels, shops, and emergency stock. Retail prices shown; wholesale prices on WhatsApp.",
+    "all": "See all products"
+  },
+  "factory": {
+    "title": "From our factory",
+    "lead": "Every candle is moulded, trimmed, and packed in Sleman. These photos were taken where we make them.",
+    "photos": {
+      "machine": "The moulding machine: dozens of cotton wicks threaded, a full row of white candles moulded at once.",
+      "white": "White candles come out of the mould, then each wick is trimmed by hand.",
+      "color": "Coloured marbled wax poured into steel tube moulds.",
+      "table": "The moulding table for large pillar and glass candles."
+    },
+    "video_caption": "30 cm church candles wrapped in plastic and packed into cartons before shipping.",
+    "video_label": "Video of candles being packed into a carton"
+  },
+  "order": {
+    "title": "How to order wholesale",
+    "steps": [
+      {
+        "title": "Send what you need on WhatsApp",
+        "text": "Tell us the candle type, colour, quantity, and destination city. A sample photo helps too."
+      },
+      {
+        "title": "Get the price and production schedule",
+        "text": "We reply with the wholesale price, shipping cost, and estimated production time."
+      },
+      {
+        "title": "Pay, and we ship",
+        "text": "Bank transfer to BCA, Mandiri, BNI, or BRI. Candles are packed in cartons and sent by courier."
+      }
+    ],
+    "terms_title": "Good to know",
+    "terms": [
+      "No minimum order",
+      "Custom colours, sizes, and labels",
+      "Production time confirmed on WhatsApp"
+    ],
+    "shipping_title": "Already shipped to",
+    "shipping": "Java, Bali, Sumatra, Kalimantan, Sulawesi, Batam, NTB, NTT, and Papua.",
+    "shopee_title": "Buying a few, or want to read buyer reviews?",
+    "shopee_link": "Open our Shopee store",
+    "cta": "Start an order on WhatsApp"
+  },
+  "export": {
+    "text": "Buying candles for export? Our export catalogue, quotes, and shipping details are on indonesiacandle.com.",
+    "link": "Go to indonesiacandle.com"
+  },
+  "blog": {
+    "title": "Latest articles",
+    "all": "All articles"
+  },
+  "closing": {
+    "title": "Tell us what candles you need.",
+    "text": "We reply during working hours.",
+    "cta": "WhatsApp +62 815-7895-6156"
+  },
+  "header": {
+    "wholesale": "Wholesale prices",
+    "tagline": "Sleman, since 2007"
+  },
+  "footer": {
+    "description": "A stearin candle factory in Sleman, Yogyakarta, since 2007. Church candles, glass candles, and bulk candles for all of Indonesia."
+  },
+  "products_filter": {
+    "label": "Show",
+    "all": "All products",
+    "ibadah": "Churches and worship",
+    "horeka": "Hotels, restaurants, and spas",
+    "darurat": "Emergency and bulk",
+    "count": "products"
+  }
+}

@@ -7,6 +7,8 @@ order: 5
 code: KL20
 price: 10000
 stock: 997
+categories:
+  - horeka
 images:
   - ../../assets/products/crystal-medium-candle/01.webp
   - ../../assets/products/crystal-medium-candle/02.webp

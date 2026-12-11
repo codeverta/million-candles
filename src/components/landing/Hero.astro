@@ -1,0 +1,78 @@
+---
+// Hero: foto mesin cetak asli + "label kardus" berisi fakta pabrik.
+import { Picture } from "astro:assets";
+import { localizedPath, useTranslations, type Locale } from "../../i18n";
+import { whatsappLink } from "../../site";
+import machine from "../../assets/factory/mesin-cetak-lilin.webp";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale, "landing");
+const rows = ["made", "since", "capacity", "variants", "sold", "shipping"].map(
+  (k) => [t(`hero.label_rows.${k}.0`), t(`hero.label_rows.${k}.1`)]
+);
+---
+
+<section class="relative overflow-hidden" aria-labelledby="hero-title">
+  <div class="mx-auto grid max-w-screen-xl gap-10 px-4 pb-16 pt-10 md:px-6 lg:grid-cols-12 lg:gap-8 lg:px-8 lg:pb-24 lg:pt-16">
+    <div class="flex flex-col justify-center lg:col-span-6 lg:pe-6">
+      <h1 id="hero-title" class="font-stamp text-[2.6rem] leading-[0.98] text-steel sm:text-6xl lg:text-[4.4rem]">
+        {t("hero.title")}
+      </h1>
+      <p class="mt-6 max-w-[34rem] text-lg leading-relaxed text-steel-soft">{t("hero.lead")}</p>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a
+          href={whatsappLink(t("segments.items.reseller.message"))}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-placement="home-hero"
+          data-wa-segment="wholesale"
+          class="inline-flex items-center justify-center gap-2 rounded-md bg-ember px-6 py-3.5 text-base font-semibold text-white hover:bg-ember-dark"
+        >
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.03c-.25.69-1.44 1.33-2 1.41-.5.08-1.14.11-1.84-.12-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5-4.43-.15-.2-1.2-1.6-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37h.57c.18.01.43-.07.67.51.25.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.18-.2.74-.86.94-1.16.2-.3.39-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.71-.18 1.4Z"/></svg>
+          {t("hero.cta_wholesale")}
+        </a>
+        <a
+          href={localizedPath("/products", locale)}
+          class="inline-flex items-center justify-center rounded-md border-2 border-steel px-6 py-3 text-base font-semibold text-steel hover:bg-steel hover:text-wax"
+        >
+          {t("hero.cta_catalog")}
+        </a>
+      </div>
+    </div>
+
+    <div class="relative lg:col-span-6">
+      <Picture
+        src={machine}
+        alt={t("hero.photo_alt")}
+        formats={["avif", "webp"]}
+        fallbackFormat="webp"
+        widths={[480, 760, 1100]}
+        sizes="(min-width: 1024px) 50vw, 100vw"
+        loading="eager"
+        fetchpriority="high"
+        class="aspect-[4/5] w-full rounded-sm object-cover sm:aspect-[5/4] lg:aspect-[4/5]"
+      />
+      <!-- Label kardus: fakta pabrik, dicetak seperti label pengiriman grosir. -->
+      <dl
+        class="relative -mt-24 ms-4 me-4 border-2 border-steel bg-white text-sm shadow-[6px_6px_0_0_var(--color-steel)] sm:absolute sm:bottom-6 sm:start-[-1.5rem] sm:m-0 sm:w-[22rem] lg:start-[-3rem]"
+        aria-label={t("hero.label_title")}
+      >
+        <div class="border-b-2 border-steel bg-steel px-4 py-2.5 text-wax">
+          <p class="font-stamp text-xl leading-none">{t("hero.label_title")}</p>
+          <p class="mt-1 text-xs text-cotton">{t("hero.label_subtitle")}</p>
+        </div>
+        {
+          rows.map(([k, v]) => (
+            <div class="grid grid-cols-[6.5rem_1fr] border-b border-dashed border-cotton-dark px-4 py-2 last:border-b-0">
+              <dt class="text-steel-soft">{k}</dt>
+              <dd class="font-semibold tabular-nums text-steel">{v}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </div>
+</section>

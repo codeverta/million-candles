@@ -7,6 +7,10 @@ order: 10
 code: TLT
 price: 25000
 stock: 999
+categories:
+  - ibadah
+  - horeka
+  - darurat
 images:
   - ../../assets/products/lilin-kristal-ibadah-warna-warni/01.webp
 i18n:

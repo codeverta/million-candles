@@ -7,6 +7,8 @@ order: 3
 code: BCS
 price: 15000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/big-small-candle/01.webp
   - ../../assets/products/big-small-candle/02.webp

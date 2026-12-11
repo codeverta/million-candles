@@ -8,6 +8,8 @@ order: 63
 code: "28407160397"
 price: 19000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-marbel-warna-putih-tinggi-20cm-diameter-2-3cm-28407160397/01.webp
   - ../../assets/products/lilin-kristal-marbel-warna-putih-tinggi-20cm-diameter-2-3cm-28407160397/02.webp

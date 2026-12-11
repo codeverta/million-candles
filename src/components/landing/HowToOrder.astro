@@ -1,0 +1,71 @@
+---
+// Cara pesan grosir: 3 langkah (urutan sungguhan) + syarat + bukti Shopee.
+import { useTranslations, tRaw, type Locale } from "../../i18n";
+import { whatsappLink } from "../../site";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const t = useTranslations(locale, "landing");
+const steps = tRaw<{ title: string; text: string }[]>(locale, "order.steps", "landing");
+const terms = tRaw<string[]>(locale, "order.terms", "landing");
+const SHOPEE = "https://shopee.co.id/shop/1319254291";
+---
+
+<section class="mx-auto max-w-screen-xl px-4 py-16 md:px-6 lg:px-8 lg:py-24" aria-labelledby="order-title">
+  <h2 id="order-title" class="font-stamp text-4xl leading-none text-steel sm:text-5xl">{t("order.title")}</h2>
+  <div class="mt-10 grid gap-12 lg:grid-cols-12">
+    <ol class="space-y-8 lg:col-span-7">
+      {
+        steps.map((s, i) => (
+          <li class="grid grid-cols-[3.5rem_1fr] gap-4">
+            <span class="font-stamp flex h-14 w-14 items-center justify-center rounded-full border-2 border-steel text-2xl tabular-nums text-steel" aria-hidden="true">
+              {i + 1}
+            </span>
+            <div>
+              <h3 class="text-xl font-bold text-steel">{s.title}</h3>
+              <p class="mt-1.5 max-w-prose leading-relaxed text-steel-soft">{s.text}</p>
+            </div>
+          </li>
+        ))
+      }
+      <li class="ps-[4.5rem]">
+        <a
+          href={whatsappLink(t("segments.items.reseller.message"))}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-placement="home-order-steps"
+          data-wa-segment="wholesale"
+          class="inline-flex items-center justify-center rounded-md bg-ember px-6 py-3.5 font-semibold text-white hover:bg-ember-dark"
+        >
+          {t("order.cta")}
+        </a>
+      </li>
+    </ol>
+
+    <aside class="space-y-8 lg:col-span-5">
+      <div class="border-2 border-steel bg-white p-6">
+        <h3 class="font-stamp text-2xl text-steel">{t("order.terms_title")}</h3>
+        <ul class="mt-4 space-y-2.5">
+          {
+            terms.map((x) => (
+              <li class="flex gap-3 text-steel">
+                <svg class="mt-1 h-4 w-4 shrink-0 text-ember" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+                {x}
+              </li>
+            ))
+          }
+        </ul>
+        <h3 class="mt-6 font-semibold text-steel">{t("order.shipping_title")}</h3>
+        <p class="mt-1 leading-relaxed text-steel-soft">{t("order.shipping")}</p>
+      </div>
+      <div class="border-s-4 border-flame ps-5">
+        <p class="text-steel">{t("order.shopee_title")}</p>
+        <a href={SHOPEE} target="_blank" rel="noopener noreferrer" class="mt-1 inline-block font-semibold text-ember underline decoration-2 underline-offset-4 hover:text-ember-dark">
+          {t("order.shopee_link")}
+        </a>
+      </div>
+    </aside>
+  </div>
+</section>

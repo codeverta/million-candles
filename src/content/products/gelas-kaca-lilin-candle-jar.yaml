@@ -7,6 +7,8 @@ order: 17
 code: W-GLS
 price: 5000
 stock: 1003
+categories:
+  - horeka
 images: []
 i18n:
   id:

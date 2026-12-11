@@ -7,6 +7,8 @@ order: 20
 code: SOFT-CANDLE
 price: 1
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-marble-stearin-3-jam-pembakaran/01.webp
   - ../../assets/products/lilin-kristal-marble-stearin-3-jam-pembakaran/02.webp

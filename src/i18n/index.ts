@@ -172,7 +172,7 @@ function lookup(dict: Dict | undefined, key: string): unknown {
 }
 
 /**
- * Ambil nilai terjemahan mentah (string, array, atau objek). Fallback ke `id`.
+ * Ambil nilai terjemahan mentah (string, array, atau objek). Fallback ke `en`, lalu `id`.
  * Build gagal kalau key tidak ada di `id`, supaya teks tidak hilang diam-diam.
  */
 export function tRaw<T = unknown>(
@@ -182,6 +182,11 @@ export function tRaw<T = unknown>(
 ): T {
   const own = lookup(dictionaries[locale]?.[namespace], key);
   if (own !== undefined && own !== "") return own as T;
+  // Teks baru ditulis id + en dulu; bahasa lain memakai en sebelum id.
+  if (locale !== DEFAULT_LOCALE) {
+    const en = lookup(dictionaries.en?.[namespace], key);
+    if (en !== undefined && en !== "") return en as T;
+  }
   const fallback = lookup(dictionaries[DEFAULT_LOCALE]?.[namespace], key);
   if (fallback === undefined) {
     throw new Error(`Key terjemahan tidak ada: ${namespace}:${key}`);

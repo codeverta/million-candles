@@ -8,6 +8,8 @@ order: 50
 code: "24334452029"
 price: 49000
 stock: 999
+categories:
+  - ibadah
 images:
   - ../../assets/products/lilin-kristal-warna-hitam-tinggi-30cm-diameter-5cm-24334452029/01.webp
   - ../../assets/products/lilin-kristal-warna-hitam-tinggi-30cm-diameter-5cm-24334452029/02.webp

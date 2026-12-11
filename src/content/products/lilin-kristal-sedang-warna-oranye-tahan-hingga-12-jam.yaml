@@ -7,6 +7,8 @@ order: 22
 code: BCM-ORANGE
 price: 15000
 stock: 9999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-sedang-warna-oranye-tahan-hingga-12-jam/01.webp
   - ../../assets/products/lilin-kristal-sedang-warna-oranye-tahan-hingga-12-jam/02.webp

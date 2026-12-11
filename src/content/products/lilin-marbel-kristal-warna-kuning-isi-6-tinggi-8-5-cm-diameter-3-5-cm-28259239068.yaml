@@ -8,6 +8,8 @@ order: 59
 code: "28259239068"
 price: 46000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-kristal-warna-kuning-isi-6-tinggi-8-5-cm-diameter-3-5-cm-28259239068/01.webp
   - ../../assets/products/lilin-marbel-kristal-warna-kuning-isi-6-tinggi-8-5-cm-diameter-3-5-cm-28259239068/02.webp

@@ -8,6 +8,8 @@ order: 51
 code: "27359238515"
 price: 25000
 stock: 999
+categories:
+  - ibadah
 images:
   - ../../assets/products/lilin-marbel-kristal-ibadah-warna-putih-tinggi-11cm-diameter-6cm-27359238515/01.webp
   - ../../assets/products/lilin-marbel-kristal-ibadah-warna-putih-tinggi-11cm-diameter-6cm-27359238515/02.webp

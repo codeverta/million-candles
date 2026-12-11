@@ -8,6 +8,8 @@ order: 54
 code: "26008358617"
 price: 16000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-kristal-warna-pink-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-26008358617/01.webp
   - ../../assets/products/lilin-marbel-kristal-warna-pink-tumpul-tinggi-12-15-20-25-cm-diameter-5-cm-26008358617/02.webp

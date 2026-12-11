@@ -8,6 +8,8 @@ order: 57
 code: "28207312446"
 price: 19000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-marbel-warna-pink-tinggi-20cm-diameter-2-3cm-28207312446/01.webp
   - ../../assets/products/lilin-kristal-marbel-warna-pink-tinggi-20cm-diameter-2-3cm-28207312446/02.webp

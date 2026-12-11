@@ -7,6 +7,8 @@ order: 12
 code: BCM
 price: 18000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-sedang/01.webp
   - ../../assets/products/lilin-kristal-sedang/02.webp

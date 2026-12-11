@@ -8,6 +8,8 @@ order: 39
 code: "28207161810"
 price: 14000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810/01.webp
   - ../../assets/products/lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810/02.webp

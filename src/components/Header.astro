@@ -3,7 +3,7 @@
 // + molecules/LanguageDropodown.tsx. Login dan dark-mode toggle tidak dibawa
 // (butuh backend / tidak dirender di versi lama).
 import { LOCALES, localizedPath, useTranslations, type Locale } from "../i18n";
-import { LANGUAGES } from "../site";
+import { LANGUAGES, whatsappLink } from "../site";
 
 interface Props {
   locale: Locale;
@@ -29,41 +29,19 @@ const md = (key: string) => t(`menuData.${key}`);
 
 // URL sama dengan menu lama. Kolom "Featured" lama tidak dibawa: semua
 // targetnya (/essential-oils/new, /guides/*, /candle-making/kits) 404 di situs lama.
+const lt = useTranslations(locale, "landing");
 const categories: Category[] = [
   {
     id: "all-products",
     name: md("all-products.name"),
     subcategories: [
       {
-        name: md("all-products.subcategories.all_products_section.name"),
+        name: lt("products_filter.label"),
         items: [
-          { name: md("all-products.subcategories.all_products_section.item_all_products"), url: "/products" },
-        ],
-      },
-      {
-        name: md("all-products.subcategories.crystal_candle_section.name"),
-        items: [
-          { name: md("all-products.subcategories.crystal_candle_section.item_small"), url: "/products/crystal-small-candle" },
-          { name: md("all-products.subcategories.crystal_candle_section.item_medium"), url: "/products/big-small-candle" },
-          { name: md("all-products.subcategories.crystal_candle_section.item_large"), url: "/products/tall-large-candle" },
-        ],
-      },
-      {
-        name: md("all-products.subcategories.memories_candle_section.name"),
-        items: [
-          { name: md("all-products.subcategories.memories_candle_section.item_sharp_tip"), url: "/products/memories-sharp-candle" },
-        ],
-      },
-    ],
-  },
-  {
-    id: "glass-candle",
-    name: md("glass-candle.name"),
-    subcategories: [
-      {
-        name: md("glass-candle.subcategories.glass_candle_section.name"),
-        items: [
-          { name: md("glass-candle.subcategories.glass_candle_section.item_premium"), url: "/products/lilin-gelas" },
+          { name: lt("products_filter.all"), url: "/products" },
+          { name: lt("products_filter.ibadah"), url: "/products?kategori=ibadah" },
+          { name: lt("products_filter.horeka"), url: "/products?kategori=horeka" },
+          { name: lt("products_filter.darurat"), url: "/products?kategori=darurat" },
         ],
       },
     ],
@@ -85,18 +63,18 @@ const isActive = (url: string) => path === url || (url !== "/" && path.startsWit
 const current = LANGUAGES.find((l) => l.code === locale)!;
 
 const linkBase =
-  "relative block py-2 transition-colors after:absolute after:bottom-0 after:start-0 after:h-0.5 after:bg-blue-600 after:transition-all";
-const linkOn = "text-blue-600 font-semibold after:w-full";
-const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full";
+  "relative block py-2 transition-colors after:absolute after:bottom-0 after:start-0 after:h-0.5 after:bg-ember after:transition-all";
+const linkOn = "text-ember font-semibold after:w-full";
+const linkOff = "text-steel hover:text-ember after:w-0 hover:after:w-full";
 ---
 
 <header class="sticky top-0 z-50 print:hidden" data-site-header>
   <nav
-    class="border-b border-gray-200/60 bg-white/90 px-4 py-2.5 shadow-sm backdrop-blur-md lg:px-6"
+    class="border-b-2 border-steel bg-wax/95 px-4 py-2.5 backdrop-blur-md lg:px-6"
     aria-label="Menu utama"
   >
     <div class="mx-auto flex max-w-screen-xl items-center justify-between gap-3">
-      <a href={href("/")} class="flex items-center">
+      <a href={href("/")} class="flex shrink-0 items-center">
         <img
           src="/logolilin.png"
           width="48"
@@ -105,14 +83,14 @@ const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full"
           alt="Million Candles Logo"
         />
         <span class="flex flex-col">
-          <span class="whitespace-nowrap text-xl font-semibold text-gray-800">{t("brand")}</span>
+          <span class="font-stamp whitespace-nowrap text-xl leading-none text-steel sm:text-2xl">{t("brand")}</span>
           <!-- Key `established` tidak ada di locale JSON; situs lama memakai default ini. -->
-          <span class="text-xs text-gray-600">Est. 2007</span>
+          <span class="text-xs text-steel-soft">{lt("header.tagline")}</span>
         </span>
       </a>
 
       <!-- Desktop menu -->
-      <ul class="hidden items-center gap-8 font-medium lg:flex">
+      <ul class="hidden items-center gap-5 whitespace-nowrap font-medium lg:flex xl:gap-7">
         {
           menus.map((menu) => (
             <li>
@@ -142,6 +120,16 @@ const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full"
       </ul>
 
       <div class="flex items-center gap-1">
+        <a
+          href={whatsappLink(lt("segments.items.reseller.message"))}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-wa-placement="header"
+          data-wa-segment="wholesale"
+          class="me-1 hidden whitespace-nowrap rounded-md bg-ember px-4 py-2 text-sm font-semibold text-white hover:bg-ember-dark sm:inline-flex"
+        >
+          {lt("header.wholesale")}
+        </a>
         <!-- Keranjang (badge diisi src/scripts/cart.ts) -->
         <a
           href={href("/cart")}
@@ -154,7 +142,7 @@ const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full"
             hidden
             data-cart-count
             aria-hidden="true"
-            class="absolute -end-0.5 -top-0.5 flex h-5 min-w-5 items-center justify-center rounded-full bg-amber-600 px-1 text-xs font-bold text-white"
+            class="absolute -end-0.5 -top-0.5 flex h-5 min-w-5 items-center justify-center rounded-full bg-ember px-1 text-xs font-bold text-white"
           ></span>
         </a>
 
@@ -169,8 +157,8 @@ const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full"
             data-lang-toggle
           >
             <span aria-hidden="true">{current.flag}</span>
-            <span class="hidden sm:inline">{current.name}</span>
-            <span class="sm:hidden uppercase">{current.code}</span>
+            <span class="hidden 2xl:inline">{current.name}</span>
+            <span class="uppercase 2xl:hidden">{current.code}</span>
             <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
           </button>
           <ul
@@ -246,7 +234,7 @@ const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full"
   >
     <div class="mx-auto max-w-screen-xl px-6 py-6">
       <div class="flex">
-        <ul class="w-1/5 border-e border-gray-200 pe-4" role="tablist" aria-orientation="vertical">
+        <ul class="hidden" role="tablist" aria-orientation="vertical">
           {
             categories.map((cat, i) => (
               <li class="mb-2">
@@ -257,7 +245,7 @@ const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full"
                   aria-controls={`mega-panel-${cat.id}`}
                   aria-selected={i === 0 ? "true" : "false"}
                   data-mega-tab={cat.id}
-                  class="w-full rounded-lg px-3 py-2 text-start text-gray-700 transition-colors hover:bg-gray-100 aria-selected:bg-blue-100 aria-selected:font-medium aria-selected:text-blue-600"
+                  class="w-full rounded-lg px-3 py-2 text-start text-gray-700 transition-colors hover:bg-gray-100 aria-selected:bg-cotton aria-selected:font-medium aria-selected:text-ember"
                 >
                   {cat.name}
                 </button>
@@ -265,7 +253,7 @@ const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full"
             ))
           }
         </ul>
-        <div class="w-4/5 ps-6">
+        <div class="w-full">
           {
             categories.map((cat, i) => (
               <div
@@ -282,7 +270,7 @@ const linkOff = "text-gray-700 hover:text-blue-600 after:w-0 hover:after:w-full"
                     <ul class="space-y-2">
                       {sub.items.map((item) => (
                         <li>
-                          <a href={href(item.url)} class="text-gray-600 transition-colors hover:text-blue-600">
+                          <a href={href(item.url)} class="text-steel-soft transition-colors hover:text-ember">
                             {item.name}
                           </a>
                         </li>

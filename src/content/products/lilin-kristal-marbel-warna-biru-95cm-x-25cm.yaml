@@ -8,6 +8,8 @@ order: 21
 code: KL10-BLUE
 price: 5000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/01.webp
   - ../../assets/products/lilin-kristal-marbel-warna-biru-95cm-x-25cm/02.webp

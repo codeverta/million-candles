@@ -8,6 +8,8 @@ order: 44
 code: "25984879475"
 price: 49000
 stock: 999
+categories:
+  - ibadah
 images:
   - ../../assets/products/lilin-pilar-kristal-warna-hijau-tinggi-30cm-diameter-5cm-25984879475/01.webp
   - ../../assets/products/lilin-pilar-kristal-warna-hijau-tinggi-30cm-diameter-5cm-25984879475/02.webp

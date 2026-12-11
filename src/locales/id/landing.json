@@ -1,0 +1,120 @@
+{
+  "hero": {
+    "title": "Pabrik lilin di Sleman, Yogyakarta. Mencetak sejak 2007.",
+    "lead": "Lilin altar dan ibadah, lilin gelas untuk hotel dan spa, lilin darurat untuk grosir. Pesan langsung ke pabrik, tanpa minimum order.",
+    "cta_wholesale": "Tanya harga grosir",
+    "cta_catalog": "Lihat katalog",
+    "photo_alt": "Mesin cetak lilin di pabrik Million Candles, dengan gulungan sumbu katun dan lilin putih yang baru dicetak",
+    "label_title": "Million Candles",
+    "label_subtitle": "Lilin stearin, dibuat di Indonesia",
+    "label_rows": {
+      "made": ["Dibuat di", "Jalan Kaliurang KM 9, Sleman"],
+      "since": ["Sejak", "2007"],
+      "capacity": ["Kapasitas", "2.000–5.000 lilin per hari"],
+      "variants": ["Varian", "100+ ukuran dan warna"],
+      "sold": ["Terjual", "Lebih dari 1.000.000 lilin"],
+      "shipping": ["Dikirim ke", "Seluruh Indonesia"]
+    }
+  },
+  "segments": {
+    "title": "Untuk siapa kami membuat lilin",
+    "lead": "Pilih kebutuhan Anda. Setiap pesan WhatsApp sudah berisi pertanyaan awal, tinggal dilengkapi.",
+    "see_products": "Lihat produk",
+    "ask_whatsapp": "Tanya via WhatsApp",
+    "items": {
+      "ibadah": {
+        "name": "Gereja dan ibadah",
+        "text": "Lilin altar, lilin Bunda Maria, lilin Advent, dan lilin kristal 30 cm untuk misa dan upacara.",
+        "message": "Halo Million Candles, saya dari gereja/komunitas ___ di kota ___. Saya butuh lilin ibadah: jenis ___, jumlah ___ pcs. Mohon info harga grosir."
+      },
+      "reseller": {
+        "name": "Reseller dan toko lilin",
+        "text": "Seluruh katalog bisa dijual ulang. Harga grosir untuk reseller, dan label toko Anda bisa dipasang.",
+        "message": "Halo Million Candles, saya reseller/pemilik toko ___ di kota ___. Saya ingin harga grosir untuk ___. Perkiraan jumlah per bulan ___ pcs."
+      },
+      "horeka": {
+        "name": "Hotel, restoran, dan spa",
+        "text": "Lilin gelas, lilin marbel souvenir, dan lilin aromaterapi untuk meja, kamar, dan ruang perawatan.",
+        "message": "Halo Million Candles, saya dari hotel/restoran/spa ___ di kota ___. Saya butuh lilin ___ sebanyak ___ pcs. Mohon info harga dan waktu produksi."
+      },
+      "darurat": {
+        "name": "Darurat dan grosir",
+        "text": "Lilin putih isi 10 untuk mati lampu, lilin polos harian, dalam jumlah besar.",
+        "message": "Halo Million Candles, saya butuh lilin putih/darurat sebanyak ___ pak untuk dikirim ke ___. Mohon info harga grosir."
+      }
+    }
+  },
+  "bestsellers": {
+    "title": "Lilin ibadah, yang paling banyak kami buat",
+    "lead": "Ditambah beberapa pilihan untuk hotel, toko, dan stok darurat. Harga eceran tertera, harga grosir lewat WhatsApp.",
+    "all": "Lihat semua produk"
+  },
+  "factory": {
+    "title": "Dari pabrik kami",
+    "lead": "Semua lilin dicetak, dirapikan, dan dikemas di Sleman. Foto-foto ini diambil di tempat produksi kami.",
+    "photos": {
+      "machine": "Mesin cetak: puluhan sumbu katun terpasang, lilin putih dicetak sekaligus dalam satu baris.",
+      "white": "Lilin putih keluar dari cetakan, lalu ujung sumbu dirapikan satu per satu.",
+      "color": "Lilin marbel warna dituang ke cetakan tabung baja.",
+      "table": "Meja cetak untuk lilin pilar dan lilin gelas ukuran besar."
+    },
+    "video_caption": "Lilin ibadah 30 cm dibungkus plastik dan dimasukkan ke kardus sebelum dikirim.",
+    "video_label": "Video proses pengemasan lilin ke kardus"
+  },
+  "order": {
+    "title": "Cara pesan grosir",
+    "steps": [
+      {
+        "title": "Kirim kebutuhan lewat WhatsApp",
+        "text": "Sebutkan jenis lilin, warna, jumlah, dan kota tujuan. Foto contoh juga boleh."
+      },
+      {
+        "title": "Terima harga dan jadwal produksi",
+        "text": "Kami balas dengan harga grosir, ongkos kirim, dan perkiraan lama produksi."
+      },
+      {
+        "title": "Bayar, lalu barang dikirim",
+        "text": "Transfer BCA, Mandiri, BNI, atau BRI. Lilin dikemas di kardus dan dikirim lewat ekspedisi."
+      }
+    ],
+    "terms_title": "Yang perlu Anda tahu",
+    "terms": [
+      "Tanpa minimum order",
+      "Bisa custom warna, ukuran, dan label",
+      "Waktu produksi dikonfirmasi lewat WhatsApp"
+    ],
+    "shipping_title": "Sudah dikirim ke",
+    "shipping": "Jawa, Bali, Sumatra, Kalimantan, Sulawesi, Batam, NTB, NTT, dan Papua.",
+    "shopee_title": "Beli satuan atau ingin melihat ulasan pembeli?",
+    "shopee_link": "Buka toko kami di Shopee",
+    "cta": "Mulai pesan via WhatsApp"
+  },
+  "export": {
+    "text": "Buying candles for export? Our export catalogue, quotes, and shipping details are on indonesiacandle.com.",
+    "link": "Go to indonesiacandle.com"
+  },
+  "blog": {
+    "title": "Artikel terbaru",
+    "all": "Semua artikel"
+  },
+  "closing": {
+    "title": "Ceritakan kebutuhan lilin Anda.",
+    "text": "Kami balas di jam kerja.",
+    "cta": "Chat WhatsApp 0815-7895-6156"
+  },
+  "header": {
+    "wholesale": "Harga grosir",
+    "tagline": "Sleman, sejak 2007"
+  },
+  "footer": {
+    "description": "Pabrik lilin stearin di Sleman, Yogyakarta, sejak 2007. Lilin ibadah, lilin gelas, dan lilin grosir untuk seluruh Indonesia."
+  },
+  "products_filter": {
+    "label": "Tampilkan",
+    "all": "Semua produk",
+    "ibadah": "Gereja dan ibadah",
+    "horeka": "Hotel, restoran, dan spa",
+    "darurat": "Darurat dan grosir",
+    "count": "produk"
+  }
+}

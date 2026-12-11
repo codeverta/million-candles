@@ -8,6 +8,8 @@ order: 60
 code: "27459008799"
 price: 19000
 stock: 999
+categories:
+  - horeka
 images:
   - ../../assets/products/lilin-kristal-marbel-warna-oranye-tinggi-20cm-diameter-2-3cm-27459008799/01.webp
   - ../../assets/products/lilin-kristal-marbel-warna-oranye-tinggi-20cm-diameter-2-3cm-27459008799/02.webp

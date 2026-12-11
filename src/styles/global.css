@@ -1,23 +1,36 @@
 @import "tailwindcss";
+@import "@fontsource-variable/archivo/wdth.css";
 @plugin "@tailwindcss/typography";
 
 /*
- * Tema lama (tailwind.config.js) tidak punya ekstensi: warna dan font memakai
- * default Tailwind (amber, gray, green, blue, font sans sistem). Jadi tidak ada
- * yang perlu dipindah selain font stack eksplisit tanpa webfont (tanpa CLS).
+ * Token desain "pabrik yang rapi & hangat" (revamp Des 2026). Warna diambil
+ * dari bahan pabrik sendiri: putih stearin, sumbu katun, baja cetakan, api.
+ * Archivo variable (sumbu wdth) di-host sendiri; judul memakai versi condensed.
  */
 @theme {
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-    "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji",
-    "Segoe UI Emoji";
-}
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji";
 
+  --color-wax: #fbf9f4; /* latar: putih stearin */
+  --color-cotton: #ede5d6; /* bidang kedua: sumbu katun */
+  --color-cotton-dark: #d9cdb7; /* garis di atas katun */
+  --color-steel: #24262a; /* teks & bagian gelap: tabung cetakan */
+  --color-steel-soft: #5b5f66; /* teks sekunder */
+  --color-flame: #f0a33a; /* sorotan di latar gelap */
+  --color-ember: #9c5a0c; /* tombol & link di latar terang (AA) */
+  --color-ember-dark: #7d4808;
+}
 /* Tailwind 4 memakai currentColor untuk border default; v3 memakai gray-200. */
 @layer base {
   *,
   ::after,
   ::before {
     border-color: var(--color-gray-200);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-flame);
+    outline-offset: 2px;
   }
   button:not(:disabled),
   [role="button"]:not(:disabled) {
@@ -43,4 +56,11 @@
   .animate-fade-up {
     animation: none;
   }
+}
+
+/* Judul condensed: lebar 72% dari sumbu wdth Archivo, seperti cap di kardus grosir. */
+@utility font-stamp {
+  font-stretch: 72%;
+  font-weight: 800;
+  letter-spacing: -0.01em;
 }

@@ -32,6 +32,9 @@ importers:
       "@astrojs/sitemap":
         specifier: ^3.6.0
         version: 3.7.6
+      "@fontsource-variable/archivo":
+        specifier: ^5.3.1
+        version: 5.3.1
       "@tailwindcss/typography":
         specifier: ^0.5.20
         version: 0.5.20(tailwindcss@4.3.5)
@@ -860,6 +863,12 @@ packages:
     engines: { node: ">=18" }
     cpu: [x64]
     os: [win32]
+
+  "@fontsource-variable/archivo@5.3.1":
+    resolution:
+      {
+        integrity: sha512-kslyKExv7f1/M2puYDcNKh7cqWIBkkjKguP4cX2luuXuAW4Ogzz9DFvm6g8p92sozdTBUaxum0KNyrLvZt+DYg==,
+      }
 
   "@img/colour@1.1.0":
     resolution:
@@ -5241,6 +5250,8 @@ snapshots:
 
   "@esbuild/win32-x64@0.28.2":
     optional: true
+
+  "@fontsource-variable/archivo@5.3.1": {}
 
   "@img/colour@1.1.0": {}
 

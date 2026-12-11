@@ -7,6 +7,8 @@ order: 11
 code: BCSA
 price: 15000
 stock: 999
+categories:
+  - ibadah
 images:
   - ../../assets/products/lilin-kristal-ibadah-altar/01.webp
   - ../../assets/products/lilin-kristal-ibadah-altar/02.webp

@@ -104,9 +104,9 @@ const title = `${name} | UD Million Candles`;
 >
   <div class="mx-auto max-w-7xl px-4 py-8" data-product>
     <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 overflow-hidden text-sm text-gray-500">
-      <a href={localizedPath("/", locale)} class="shrink-0 hover:text-amber-700">Home</a>
+      <a href={localizedPath("/", locale)} class="shrink-0 hover:text-ember">Home</a>
       <span aria-hidden="true" class="shrink-0 rtl:rotate-180">›</span>
-      <a href={localizedPath("/products", locale)} class="shrink-0 hover:text-amber-700">Products</a>
+      <a href={localizedPath("/products", locale)} class="shrink-0 hover:text-ember">Products</a>
       <span aria-hidden="true" class="shrink-0 rtl:rotate-180">›</span>
       <span class="truncate font-medium text-gray-900">{name}</span>
     </nav>
@@ -152,7 +152,7 @@ const title = `${name} | UD Million Candles`;
                         type="button"
                         aria-label={`Lihat foto ${i + 1}`}
                         aria-pressed={i === 0 ? "true" : "false"}
-                        class="block aspect-square w-full overflow-hidden rounded-lg border border-gray-200 hover:border-amber-500 aria-pressed:border-amber-600"
+                        class="block aspect-square w-full overflow-hidden rounded-lg border border-gray-200 hover:border-ember aria-pressed:border-ember"
                         data-gallery-thumb={i}
                       >
                         <Picture
@@ -171,7 +171,7 @@ const title = `${name} | UD Million Candles`;
               )}
             </div>
           ) : (
-            <div class="flex aspect-square items-center justify-center rounded-2xl bg-amber-50">
+            <div class="flex aspect-square items-center justify-center rounded-2xl bg-cotton">
               <img src="/logolilin.png" alt="" width="160" height="160" class="opacity-40" />
             </div>
           )
@@ -181,7 +181,7 @@ const title = `${name} | UD Million Candles`;
       <section>
         <h1 class="mb-2 text-2xl font-bold text-gray-900 md:text-3xl">{name}</h1>
         <p class="mb-4 text-sm text-gray-500">Kode: {product.code}</p>
-        <p class="mb-2 text-3xl font-bold text-amber-700">{formatPrice(product.price)}</p>
+        <p class="mb-2 text-3xl font-bold text-ember">{formatPrice(product.price)}</p>
         <p class="mb-6 text-sm text-gray-500">Konfirmasi harga & stok via WhatsApp.</p>
         <p class:list={["mb-6 text-sm font-medium", inStock ? "text-green-700" : "text-red-600"]}>
           {inStock ? `Stok: ${product.stock}` : "Out of stock"}
@@ -221,7 +221,7 @@ const title = `${name} | UD Million Candles`;
               data-name={name}
               data-price={product.price}
               data-url={localizedPath(path, locale)}
-              class="flex-1 rounded-xl border border-amber-600 px-5 py-3 font-semibold text-amber-700 hover:bg-amber-50"
+              class="flex-1 rounded-xl border border-ember px-5 py-3 font-semibold text-ember hover:bg-cotton"
             >
               + Keranjang
             </button>
@@ -241,7 +241,7 @@ const title = `${name} | UD Million Candles`;
             return (
               <li class="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm">
                 <a href={localizedPath(`/products/${p.slug}`, locale)} class="group block">
-                  <div class="aspect-square bg-amber-50">
+                  <div class="aspect-square bg-cotton">
                     {p.images[0] ? (
                       <Picture
                         src={p.images[0]}
@@ -257,8 +257,8 @@ const title = `${name} | UD Million Candles`;
                     )}
                   </div>
                   <div class="p-3">
-                    <h3 class="line-clamp-2 text-sm font-semibold text-gray-900 group-hover:text-amber-700">{text.name}</h3>
-                    <p class="mt-1 text-sm font-bold text-amber-700">{formatPrice(p.price)}</p>
+                    <h3 class="line-clamp-2 text-sm font-semibold text-gray-900 group-hover:text-ember">{text.name}</h3>
+                    <p class="mt-1 text-sm font-bold text-ember">{formatPrice(p.price)}</p>
                   </div>
                 </a>
               </li>
