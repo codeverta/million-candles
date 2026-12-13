@@ -79,16 +79,28 @@ export const encodePath = (p) => p.split("/").map(encodeURIComponent).join("/");
 /** Ambil tag SEO penting dari HTML: meta robots, canonical, dan hreflang. */
 export function headSignals(html) {
   const head = html.split("</head>")[0];
-  const robots =
-    head.match(/<meta name="robots" content="([^"]*)"/)?.[1] ?? null;
-  const canonical =
-    head.match(/<link rel="canonical" href="([^"]*)"/)?.[1] ?? null;
+  // Nilai atribut HTML (&amp; dst.) di-decode seperti yang dilakukan browser.
+  const dec = (v) =>
+    v == null
+      ? v
+      : v
+          .replace(/&quot;/g, '"')
+          .replace(/&#39;/g, "'")
+          .replace(/&lt;/g, "<")
+          .replace(/&gt;/g, ">")
+          .replace(/&amp;/g, "&");
+  const robots = dec(
+    head.match(/<meta name="robots" content="([^"]*)"/)?.[1] ?? null
+  );
+  const canonical = dec(
+    head.match(/<link rel="canonical" href="([^"]*)"/)?.[1] ?? null
+  );
   const hreflang = Object.fromEntries(
     [
       ...head.matchAll(
         /<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g
       ),
-    ].map((m) => [m[1], m[2]])
+    ].map((m) => [m[1], dec(m[2])])
   );
   return { robots, canonical, hreflang };
 }
