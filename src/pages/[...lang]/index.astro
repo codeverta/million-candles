@@ -15,38 +15,6 @@ export const getStaticPaths = allLocalePaths;
 const { locale } = Astro.props as { locale: Locale };
 const t = useTranslations(locale);
 
-// FAQPage identik dengan situs lama (pages/index.tsx): teks Indonesia di semua
-// locale, karena memang begitu yang terindeks sekarang.
-const faq = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "Apakah lilin dari Million Candles aman digunakan di dalam ruangan?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Ya, lilin kami menggunakan bahan alami seperti soy wax dan palm wax yang aman dan tidak menghasilkan asap berbahaya.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Apakah tersedia pengiriman ke seluruh Indonesia?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Tentu! Kami melayani pengiriman ke seluruh Indonesia termasuk Jogja, Jakarta, Bali, Bandung, dan kota lainnya.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Apakah bisa request custom lilin atau gift set?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Bisa! Kami menyediakan layanan custom label, aroma, dan kemasan khusus untuk keperluan hadiah atau souvenir event.",
-      },
-    },
-  ],
-};
 ---
 
 <Site
@@ -56,7 +24,6 @@ const faq = {
   description={t("homepage.description")}
   keywords={t("homepage.keywords")}
   ogImage="/Million-Candles/Lilin Memories Biru/1.webp"
-  jsonLd={[faq]}
 >
   <Hero locale={locale} />
   <Segments locale={locale} />

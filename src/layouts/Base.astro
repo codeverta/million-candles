@@ -4,6 +4,7 @@
 // meniru situs Next.js lama (pages/_app.tsx, pages/_document.tsx) agar SEO
 // yang sudah berjalan tidak berubah.
 import "../styles/global.css";
+import { organizationSchema } from "../lib/schema";
 import {
   absoluteUrl,
   alternates,
@@ -66,13 +67,7 @@ const links = noindex ? [] : alternates(path, availableLocales);
 const ogImageUrl = new URL(ogImage, SITE_URL).href;
 const robots = noindex ? "noindex,follow" : "index,follow,max-image-preview:large";
 
-const organization = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: SITE_NAME,
-  url: SITE_URL,
-  logo: `${SITE_URL}/logolilin.png`,
-};
+const organization = organizationSchema(SITE_NAME);
 
 // Escape "<" supaya teks konten tidak bisa menutup tag <script>.
 const toJsonLd = (value: unknown) => JSON.stringify(value).replace(/</g, "\\u003c");

@@ -3,6 +3,7 @@
 // description, canonical, dan H1 harus identik dengan situs lama
 // (dicek dengan scripts/check-seo-parity.mjs).
 import Site from "../../../layouts/Site.astro";
+import { isoDate, ORGANIZATION_ID, plainText } from "../../../lib/schema";
 import CityBlock from "../../../components/CityBlock.astro";
 import {
   absoluteUrl,
@@ -41,26 +42,26 @@ const tagPages = await getTagPages(locale);
 const DEFAULT_IMAGE = `${SITE_URL}/Million-Candles/Lilin-Gelas-Biru/1.webp`;
 const imageUrl = post.image ? new URL(post.image, SITE_URL).href : undefined;
 
+// Tanggal schema harus ISO 8601; beberapa frontmatter lama menulis "2025-04-8".
+const published = isoDate(post.date);
+const updated = isoDate(post.entry.data.updated);
+const modified = updated && published && updated > published ? updated : published;
+
 const jsonLd: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
-    description: post.desc,
+    description: plainText(post.desc),
     image: imageUrl ?? DEFAULT_IMAGE,
-    datePublished: post.date,
-    dateModified: post.date,
+    ...(published ? { datePublished: published, dateModified: modified } : {}),
     inLanguage: locale === "kr" ? "ko" : locale,
     author: {
       "@type": "Person",
       name: "Rabih Utomo",
       url: `${SITE_URL}/about`,
     },
-    publisher: {
-      "@type": "Organization",
-      name: "UD Million Candles",
-      logo: { "@type": "ImageObject", url: DEFAULT_IMAGE },
-    },
+    publisher: { "@id": ORGANIZATION_ID },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
   },
   {

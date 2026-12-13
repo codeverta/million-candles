@@ -21,6 +21,8 @@ const posts = defineCollection({
     tags: z.string().optional(),
     image: z.string().optional(),
     toc: z.boolean().optional(),
+    // Tanggal isi artikel terakhir diubah berarti (YYYY-MM-DD), untuk dateModified.
+    updated: z.string().optional(),
     // Artikel "toko/jual lilin di [kota]": nama kota untuk blok pabrik + WhatsApp.
     city: z.string().min(1).optional(),
   }),
