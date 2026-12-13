@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from "astro:content";
-import { DEFAULT_LOCALE, type Locale } from "../i18n";
+import { DEFAULT_LOCALE, LOCALES, type Locale } from "../i18n";
 
 export type ProductEntry = CollectionEntry<"products">;
 
@@ -55,6 +55,25 @@ export function productText(product: Product, locale: Locale) {
     name: own.name || en.name || base.name,
     description: own.description || en.description || base.description,
   };
+}
+
+/**
+ * Bahasa tempat halaman produk layak diindeks: `id` selalu, bahasa lain hanya
+ * kalau produk punya nama atau deskripsi sendiri di bahasa itu. Tanpa teks
+ * sendiri, halamannya menampilkan teks fallback yang sama persis dengan versi
+ * lain, jadi Google menganggapnya duplikat. Dipakai untuk meta robots dan
+ * hreflang; sitemap mengikuti meta robots di HTML.
+ */
+export function indexableLocales(product: Product): Locale[] {
+  const i18n = product.entry.data.i18n as Record<
+    string,
+    { name?: string; description?: string } | undefined
+  >;
+  return LOCALES.filter(
+    (locale) =>
+      locale === DEFAULT_LOCALE ||
+      Boolean(i18n[locale]?.name || i18n[locale]?.description)
+  );
 }
 
 const idr = new Intl.NumberFormat("id-ID", {

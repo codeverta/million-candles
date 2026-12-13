@@ -7,15 +7,22 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { whatsappLink } from "../site";
 
-export type Props = BaseProps;
+export type Props = BaseProps & {
+  /**
+   * Bahasa yang ditawarkan menu pilihan bahasa. Default sama dengan
+   * `availableLocales`; halaman produk memakai semua bahasa karena versi
+   * noindex tetap bisa dibuka pengunjung.
+   */
+  menuLocales?: BaseProps["availableLocales"];
+};
 
 const props = Astro.props;
-const { locale, path, availableLocales } = props;
+const { locale, path, availableLocales, menuLocales = availableLocales, ...baseProps } = props;
 ---
 
-<Base {...props}>
+<Base {...baseProps} locale={locale} path={path} availableLocales={availableLocales}>
   <slot name="head" slot="head" />
-  <Header locale={locale} path={path} availableLocales={availableLocales} />
+  <Header locale={locale} path={path} availableLocales={menuLocales} />
   <main id="main">
     <slot />
   </main>

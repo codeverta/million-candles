@@ -75,3 +75,20 @@ export function locationPath(res) {
 
 /** Sama seperti worker: path ditulis ke URL dengan percent-encoding baku. */
 export const encodePath = (p) => p.split("/").map(encodeURIComponent).join("/");
+
+/** Ambil tag SEO penting dari HTML: meta robots, canonical, dan hreflang. */
+export function headSignals(html) {
+  const head = html.split("</head>")[0];
+  const robots =
+    head.match(/<meta name="robots" content="([^"]*)"/)?.[1] ?? null;
+  const canonical =
+    head.match(/<link rel="canonical" href="([^"]*)"/)?.[1] ?? null;
+  const hreflang = Object.fromEntries(
+    [
+      ...head.matchAll(
+        /<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g
+      ),
+    ].map((m) => [m[1], m[2]])
+  );
+  return { robots, canonical, hreflang };
+}

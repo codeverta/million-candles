@@ -11,7 +11,7 @@ import html from "remark-html";
 import gfm from "remark-gfm";
 import Site from "../../../layouts/Site.astro";
 import { absoluteUrl, LOCALES, langParam, localizedPath, SITE_URL, type Locale } from "../../../i18n";
-import { formatPrice, getProducts, productText, summarize, type Product } from "../../../lib/products";
+import { formatPrice, getProducts, indexableLocales, productText, summarize, type Product } from "../../../lib/products";
 import { orderMessage, whatsappLink } from "../../../site";
 
 export async function getStaticPaths() {
@@ -29,6 +29,9 @@ const path = `/products/${product.slug}`;
 const url = absoluteUrl(path, locale);
 const { name, description } = productText(product, locale);
 const inStock = product.stock > 0;
+// Versi bahasa tanpa teks sendiri = duplikat: noindex, keluar dari hreflang dan sitemap.
+const indexedLocales = indexableLocales(product);
+const noindex = !indexedLocales.includes(locale);
 const descriptionHtml = String(await remark().use(html).use(gfm).process(description));
 
 const products = await getProducts();
@@ -98,6 +101,9 @@ const title = `${name} | UD Million Candles`;
   title={title}
   description={summarize(description)}
   ogType="product"
+  availableLocales={indexedLocales}
+  menuLocales={LOCALES}
+  noindex={noindex}
   ogImage={imageUrls[0]}
   ogImageAlt={name}
   jsonLd={jsonLd}
