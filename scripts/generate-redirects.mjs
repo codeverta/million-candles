@@ -67,6 +67,16 @@ const RULES = [
   )} ${enc(
     "/ms/posts/165-50+-Idea-Dekorasi-Lilin-Halloween-Kreatif-&-Menyeramkan"
   )} 301`,
+  // Versi tanpa prefix bahasa dari dua artikel ms di atas (404 di Search Console).
+  ...[
+    "114-50 -Idea-Hiasan-Lilin-Ruang-Tamu-Cipta-Suasana-Cozy-&-Elegan",
+    "165-50 -Idea-Dekorasi-Lilin-Halloween-Kreatif-&-Menyeramkan",
+  ].map(
+    (slug) =>
+      `${enc(`/posts/${slug}`)} ${enc(
+        `/ms/posts/${slug.replace("50 -", "50+-")}`
+      )} 301`
+  ),
   "/posts/83-kenapa-orang-meninggal-dikasi-lilin /posts/83-kenapa-orang-meninggal-dikasih-lilin 301",
   // Nama file lama berbentuk NFD (dari macOS); bentuk NFC ikut dialihkan.
   ...["NFD", "NFC"].map(

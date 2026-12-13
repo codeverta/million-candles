@@ -4,11 +4,19 @@
 //    ru, vi) bernama file non-NFC dan URL terindeksnya juga; Cloudflare
 //    mencocokkan path persis, jadi worker.js menormalkan permintaan ke NFC.
 // 2. Membuat dist/sitemap.xml dan dist/image-sitemap.xml dari HTML hasil build.
+// 3. Menambah redirect ke dist/_redirects untuk artikel berbahasa asing yang
+//    diminta tanpa prefix bahasa (/posts/<slug> -> /<bahasa>/posts/<slug>).
 //
 // Sitemap dibaca dari tag yang benar-benar ada di tiap halaman, jadi selalu
 // cocok dengan halaman: hanya halaman yang `index` dan canonical-nya menunjuk
 // dirinya sendiri yang masuk, lengkap dengan hreflang yang sama dengan <head>.
-import { readdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
+import {
+  existsSync,
+  readdirSync,
+  readFileSync,
+  renameSync,
+  writeFileSync,
+} from "node:fs";
 import { basename, dirname, join, relative, sep } from "node:path";
 
 const DIST = "dist";
@@ -196,4 +204,68 @@ console.log(
   `${renamed} file dinormalkan ke NFC. ` +
     `sitemap.xml: ${pages.length} URL (dilewati: ${skipped.noindex} noindex, ${skipped.canonical} canonical lain). ` +
     `image-sitemap.xml: ${imageCount} foto di ${imagePages.length} halaman.`
+);
+
+// ---------------------------------------------------------------- redirect
+// Situs lama sering menautkan artikel bahasa asing tanpa prefix bahasa, mis.
+// /posts/18-自制香薰蜡烛… padahal artikelnya ada di /zh/posts/18-…. Google
+// mencatatnya 404. Untuk setiap artikel non-id yang slug-nya tidak dipakai
+// artikel id dan hanya ada di satu bahasa, alihkan /posts/<slug> ke sana.
+// Slug yang ada di lebih dari satu bahasa dibiarkan (tidak bisa dipastikan).
+const enc = (path) => path.split("/").map(encodeURIComponent).join("/");
+const postSlugs = (dir) =>
+  existsSync(dir)
+    ? readdirSync(dir, { withFileTypes: true })
+        .filter((e) => e.isFile() && e.name.endsWith(".html"))
+        .map((e) => e.name.slice(0, -5).normalize("NFC"))
+    : [];
+
+const idSlugs = new Set(postSlugs(join(DIST, "posts")));
+const owners = new Map();
+for (const entry of readdirSync(DIST, { withFileTypes: true })) {
+  if (!entry.isDirectory() || !/^[a-z]{2}$/.test(entry.name)) continue;
+  for (const slug of postSlugs(join(DIST, entry.name, "posts"))) {
+    if (idSlugs.has(slug)) continue;
+    owners.set(slug, [...(owners.get(slug) ?? []), entry.name]);
+  }
+}
+
+const redirectsFile = join(DIST, "_redirects");
+const existing = readFileSync(redirectsFile, "utf8");
+const taken = new Set(
+  existing
+    .split("\n")
+    .filter((l) => l && !l.startsWith("#"))
+    .map((l) => l.split(/\s+/)[0])
+);
+const prefixless = [...owners]
+  .filter(([, locales]) => locales.length === 1)
+  .map(([slug, [locale]]) => [
+    enc(`/posts/${slug}`),
+    enc(`/${locale}/posts/${slug}`),
+  ])
+  .filter(([from]) => !taken.has(from))
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([from, to]) => `${from} ${to} 301`);
+
+// Aturan statis harus di atas aturan dinamis (yang memakai *).
+const marker = "# Aturan dinamis (harus paling bawah)";
+if (!existing.includes(marker))
+  throw new Error(`Penanda "${marker}" tidak ada di _redirects`);
+const block = [
+  "# Artikel bahasa asing tanpa prefix bahasa (dibuat postbuild)",
+  ...prefixless,
+  "",
+  "",
+].join("\n");
+writeFileSync(redirectsFile, existing.replace(marker, block + marker));
+const staticRules = (existing + block)
+  .split("\n")
+  .filter((l) => l && !l.startsWith("#") && !l.includes("*")).length;
+if (staticRules > 2000)
+  throw new Error(
+    `_redirects: ${staticRules} aturan statis, batas Cloudflare 2000`
+  );
+console.log(
+  `_redirects: ${prefixless.length} artikel tanpa prefix bahasa (${staticRules} aturan statis).`
 );

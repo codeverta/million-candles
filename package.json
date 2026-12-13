@@ -9,7 +9,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "prepare": "husky install",
-    "test:seo": "node --test --test-timeout=180000 tests/seo/*.test.mjs"
+    "test:seo": "node --test --test-concurrency=1 --test-timeout=180000 tests/seo/*.test.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",
