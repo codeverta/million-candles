@@ -1,8 +1,8 @@
 ---
-title: "Kenali Jenis Lilin & Fungsinya: Panduan Memilih Lilin Sesuai Kebutuhan"
+title: "Jenis-Jenis Lilin dan Fungsinya: Bahan, Bentuk, hingga Sumbu"
 date: "2025-04-21"
 image: "/Million-Candles/Lilin MK/1.webp"
-desc: "Temukan berbagai jenis lilin, karakteristik lilin terbaik, dan perbedaan lilin sumbu dalam panduan lengkap ini. Bantu kamu pilih lilin sesuai kebutuhan dan suasana!"
+desc: "Macam-macam lilin berdasarkan bahan (parafin, soy wax, beeswax, gel, palm wax) dan bentuknya (pillar, tealight, taper, votive), beserta fungsinya dan cara memilih lilin sesuai kebutuhan."
 tags: "jenis lilin, lilin sumbu, karakteristik lilin"
 ---
 

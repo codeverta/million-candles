@@ -1,8 +1,8 @@
 ---
-title: "Cara Membuat Soy Wax: Panduan Lengkap dan Praktis untuk Pemula"
+title: "Soy Wax Adalah? Pengertian, Keunggulan, dan Cara Membuat Lilinnya"
 date: "2025-04-21"
 image: "/images/blog/lilin-aromaterapi.webp"
-desc: "Cara membuat soy wax bisa dilakukan di rumah dengan alat sederhana. Ikuti panduan lengkap ini untuk hasil lilin wangi, aman, dan ramah lingkungan!"
+desc: "Soy wax adalah lilin alami dari minyak kedelai yang dihidrogenasi hingga padat. Kenali keunggulannya dibanding parafin, alat dan bahannya, serta cara membuat lilin soy wax di rumah."
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
 ---
 

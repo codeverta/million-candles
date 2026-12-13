@@ -1,8 +1,8 @@
 ---
-title: "Jual Lilin Terdekat di Surabaya: Temukan Beragam Pilihan Lilin Berkualitas dengan Harga Terjangkau"
+title: "Jual Lilin Grosir di Surabaya: Tempat Beli dan Kirim dari Pabrik"
 date: "2025-06-09"
 image: "/Million-Candles/Lilin TL Merah/1.webp"
-desc: "Mencari tempat jual lilin terdekat di Surabaya? Berikut ini rekomendasi lengkap supplier lilin berkualitas, termasuk SouvenirLilin.id, produsen lilin terpercaya dari Yogyakarta."
+desc: "Tempat jual lilin di Surabaya, dari Pasar Atom, Pasar Turi, hingga toko dekorasi, plus cara pesan lilin grosir langsung dari pabrik di Yogyakarta dengan pengiriman ke Surabaya."
 tags: "jual lilin Surabaya, lilin dekorasi, SouvenirLilin.id"
 ---
 

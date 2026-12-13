@@ -1,8 +1,8 @@
 ---
-title: "Cara Pembuatan Lilin Aromaterapi: Panduan Lengkap dan Praktis untuk Pemula"
+title: "Cara Membuat Lilin Aromaterapi: Alat, Bahan, dan Langkahnya"
 date: "2025-04-8"
 image: "/Million-Candles/Lilin Gelas Putih/1.webp"
-desc: "Cara Pembuatan Lilin Aromaterapi – Panduan praktis dan lengkap untuk membuat lilin aromaterapi sendiri di rumah. Cocok untuk pemula dan penggemar DIY!"
+desc: "Alat dan bahan membuat lilin aromaterapi: lilin kedelai atau parafin, minyak esensial, sumbu, dan wadah. Ikuti langkah melelehkan, mencampur, menuang, hingga mendinginkan lilin."
 tags: "lilin aromaterapi terdekat, jual lilin semarang, toko lilin terdekat"
 ---
 

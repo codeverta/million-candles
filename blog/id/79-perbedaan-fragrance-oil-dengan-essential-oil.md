@@ -1,8 +1,8 @@
 ---
-title: "Perbedaan Fragrance Oil dengan Essential Oils: Kenali Aroma dan Khasiatnya!"
+title: "Fragrance Oil Adalah? Ini Perbedaannya dengan Essential Oil"
 date: "2025-06-06"
 image: "/Million-Candles/Lilin TL Putih/1.webp"
-desc: "Temukan perbedaan fragrance oil dan essential oils dalam dunia aromaterapi dan lilin wangi. Ketahui mana yang lebih aman, alami, dan sesuai dengan kebutuhan Anda!"
+desc: "Fragrance oil adalah minyak wewangian sintetis buatan laboratorium, sedangkan essential oil diekstrak langsung dari tanaman. Kenali perbedaannya, mana yang lebih aman, dan cara memilihnya."
 tags: "fragrance oil, essential oils, aromaterapi"
 ---
 
