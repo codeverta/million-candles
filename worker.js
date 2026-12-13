@@ -36,6 +36,51 @@ function doubledArticleTarget(url) {
   return target;
 }
 
+// Situs lama juga menautkan artikel bahasa asing tanpa prefix bahasa, mis.
+// /posts/18-自制香薰蜡烛… padahal artikelnya ada di /zh/posts/18-…. Kalau
+// /posts/<slug> tidak ada, cari slug yang sama di bahasa lain; kalau tepat satu
+// bahasa punya artikel itu, alihkan 301 ke sana. Dilakukan di worker, bukan di
+// _redirects: judul non-Latin yang di-encode bisa melebihi batas 1024 karakter
+// per baris _redirects (deploy ditolak Cloudflare).
+const OTHER_LOCALES = [
+  "ar",
+  "bn",
+  "de",
+  "en",
+  "es",
+  "fr",
+  "hi",
+  "ja",
+  "kr",
+  "ms",
+  "pt",
+  "ru",
+  "th",
+  "vi",
+  "zh",
+];
+async function prefixlessArticleTarget(decodedPath, url, request, env) {
+  const m = decodedPath.match(/^\/posts\/([^/]+)$/);
+  if (!m) return null;
+  const slug = m[1];
+  const found = [];
+  await Promise.all(
+    OTHER_LOCALES.map(async (locale) => {
+      const probe = new URL(url);
+      probe.pathname = encodePath(`/${locale}/posts/${slug}`);
+      probe.search = "";
+      const res = await env.ASSETS.fetch(
+        new Request(probe, { method: "GET", headers: request.headers })
+      );
+      if (res.status === 200) found.push(probe.pathname);
+    })
+  );
+  if (found.length !== 1) return null;
+  const target = new URL(url);
+  target.pathname = found[0];
+  return target;
+}
+
 export default {
   async fetch(request, env) {
     const doubled = doubledArticleTarget(new URL(request.url));
@@ -47,17 +92,26 @@ export default {
     const url = new URL(request.url);
     let decoded;
     try {
-      decoded = decodeURIComponent(url.pathname);
+      decoded = decodeURIComponent(url.pathname).normalize("NFC");
     } catch {
       return first;
     }
-    const canonicalPath = encodePath(decoded.normalize("NFC"));
-    if (canonicalPath === url.pathname) return first;
+    const canonicalPath = encodePath(decoded);
+    if (canonicalPath !== url.pathname) {
+      const target = new URL(url);
+      target.pathname = canonicalPath;
+      const retry = await env.ASSETS.fetch(new Request(target, request));
+      // 200 (halaman) atau 301 (aturan _redirects) dari path baku dipakai langsung.
+      if (retry.status !== 404 && retry.status !== 307) return retry;
+    }
 
-    const target = new URL(url);
-    target.pathname = canonicalPath;
-    const retry = await env.ASSETS.fetch(new Request(target, request));
-    // 200 (halaman) atau 301 (aturan _redirects) dari path baku dipakai langsung.
-    return retry.status !== 404 && retry.status !== 307 ? retry : first;
+    const prefixless = await prefixlessArticleTarget(
+      decoded,
+      url,
+      request,
+      env
+    );
+    if (prefixless) return Response.redirect(prefixless.href, 301);
+    return first;
   },
 };

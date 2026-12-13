@@ -92,3 +92,19 @@ test("path dobel untuk artikel yang tidak ada tetap dialihkan ke path tunggal (l
   assert.equal(res.status, 301);
   assert.equal(locationPath(res), s);
 });
+
+test("_redirects memenuhi batas Cloudflare (≤1024 karakter per baris, ≤2000 aturan statis)", async () => {
+  const { readFileSync } = await import("node:fs");
+  const lines = readFileSync(
+    new URL("../../dist/_redirects", import.meta.url),
+    "utf8"
+  ).split("\n");
+  const long = lines
+    .map((l, i) => [i + 1, l.length])
+    .filter(([, n]) => n > 1024);
+  assert.deepEqual(long, [], "baris terlalu panjang");
+  const statics = lines.filter(
+    (l) => l && !l.startsWith("#") && !l.includes("*")
+  ).length;
+  assert.ok(statics <= 2000, `${statics} aturan statis`);
+});
