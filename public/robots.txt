@@ -1,5 +1,14 @@
 User-agent: *
 Allow: /
+# Hasil pencarian dan filter artikel: noindex, tidak perlu dirayapi.
+# Filter produk (?kategori=) sengaja tetap boleh.
+Disallow: /*?search=
+Disallow: /*&search=
+Disallow: /*?category=
+Disallow: /*&category=
+# Sisa URL situs Next.js lama.
+Disallow: /_next/
+Disallow: /api/
 
 Sitemap: https://souvenirlilin.id/sitemap.xml
 Sitemap: https://souvenirlilin.id/image-sitemap.xml
