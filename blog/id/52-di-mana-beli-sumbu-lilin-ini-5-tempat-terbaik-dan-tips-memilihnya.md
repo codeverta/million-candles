@@ -68,13 +68,13 @@ Kalau tidak ingin repot keluar rumah, kamu bisa cari **jual sumbu lilin terdekat
 
 Jika kamu mencari bahan lilin **berkualitas premium, aman, dan sudah terkurasi**, langsung saja kunjungi:
 
-👉 **[www.souvenirlilin.id](http://www.souvenirlilin.id)**
+👉 **[Benang Sumbu Lilin Katun (Cotton Wick Thread)](/products/cotton-candle-wick-thread)** dari pabrik Million Candles di Sleman
 
 Di sana kamu bisa menemukan:
 
-- Sumbu lilin berbagai jenis dan ukuran
-- Paket lengkap bahan lilin DIY
-- Panduan memilih bahan dan konsultasi produk
+- Benang sumbu lilin katun dalam gulungan, bisa dipotong sesuai panjang lilin
+- Lilin stearin siap pakai dari pabrik yang sama: lilin ibadah, lilin gelas, dan lilin putih
+- Tanya harga dan stok langsung lewat WhatsApp
 
 💡 Cocok banget buat pemula hingga pelaku usaha lilin!
 

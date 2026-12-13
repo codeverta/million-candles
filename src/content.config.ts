@@ -42,6 +42,8 @@ const products = defineCollection({
       stock: z.number().int().min(0),
       // Segmen pembeli untuk filter /products?kategori= dan kartu beranda.
       categories: z.array(z.enum(["ibadah", "horeka", "darurat"])).default([]),
+      // Produk pendukung (mis. sumbu): tidak tampil di beranda, menu, atau "Produk Lainnya".
+      supporting: z.boolean().default(false),
       images: z.array(image()).default([]),
       // Klip produk: src = file di public/, poster = gambar di src/assets.
       video: z

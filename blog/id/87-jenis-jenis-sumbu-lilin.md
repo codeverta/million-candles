@@ -42,6 +42,8 @@ Sumbu ini terbuat dari kapas murni dan merupakan yang paling umum digunakan.
 - **Kekurangan:** Pada lilin ukuran besar, kadang kurang kuat menyalurkan cairan lilin.
 - **Cocok untuk:** Lilin aromaterapi dalam jar kecil hingga sedang, lilin dekorasi sederhana.
 
+Sumbu jenis ini juga kami pakai sendiri di pabrik. Million Candles menjual [benang sumbu lilin katun](/products/cotton-candle-wick-thread) dalam gulungan yang bisa dipotong sesuai panjang lilin.
+
 #### 2. Sumbu Kayu (Wooden Wick)
 
 Sumbu berbahan kayu tipis atau kayu ganda (dual wooden wick).

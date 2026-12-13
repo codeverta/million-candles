@@ -35,7 +35,8 @@ const noindex = !indexedLocales.includes(locale);
 const descriptionHtml = String(await remark().use(html).use(gfm).process(description));
 
 const products = await getProducts();
-const others = products.filter((p) => p.slug !== product.slug);
+// Produk pendukung (sumbu) tidak ditawarkan sebagai "Produk Lainnya" di halaman lilin.
+const others = products.filter((p) => p.slug !== product.slug && !p.supporting);
 // 4 produk lain, dimulai setelah produk ini supaya tiap halaman berbeda.
 const start = products.findIndex((p) => p.slug === product.slug);
 const related = [...others.slice(start), ...others.slice(0, start)].slice(0, 4);

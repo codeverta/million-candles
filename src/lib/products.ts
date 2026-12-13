@@ -13,6 +13,8 @@ export type Product = {
   entry: ProductEntry;
   video?: ProductEntry["data"]["video"];
   categories: ProductCategory[];
+  /** Produk pendukung (mis. sumbu): hanya di katalog lengkap dan tautan artikel. */
+  supporting: boolean;
 };
 
 /** Segmen pembeli; reseller memakai seluruh katalog. */
@@ -31,6 +33,7 @@ export async function getProducts(): Promise<Product[]> {
       images: entry.data.images,
       video: entry.data.video,
       categories: entry.data.categories,
+      supporting: entry.data.supporting,
       entry,
     }))
     // Field `order` di YAML (awalnya urutan API lama), lalu slug.
