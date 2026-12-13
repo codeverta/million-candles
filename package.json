@@ -8,7 +8,8 @@
     "build": "astro build && node scripts/postbuild.mjs && pagefind --site dist",
     "preview": "astro preview",
     "check": "astro check",
-    "prepare": "husky install"
+    "prepare": "husky install",
+    "test:seo": "node --test --test-timeout=180000 tests/seo/*.test.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",

@@ -13,8 +13,34 @@
 // Nama file artikel di dist/ dibuat NFC oleh scripts/postbuild.mjs.
 const encodePath = (path) => path.split("/").map(encodeURIComponent).join("/");
 
+// Situs lama punya link relatif yang menghasilkan URL dobel, mis.
+// /posts/A/posts/A atau /ms/posts/A/ms/posts/A. Google masih merayapinya dan
+// mencatat 404. Kalau seluruh path adalah satu path artikel yang diulang dua
+// kali, alihkan 301 ke path tunggal. Pola lain (mis. /posts/public/locales)
+// sengaja tidak disentuh dan tetap 404.
+const ARTICLE_PATH =
+  /^(?:\/(?:ar|bn|de|en|es|fr|hi|ja|kr|ms|pt|ru|th|vi|zh))?\/posts\/[^/]+$/;
+function doubledArticleTarget(url) {
+  let decoded;
+  try {
+    decoded = decodeURIComponent(url.pathname).normalize("NFC");
+  } catch {
+    return null;
+  }
+  if (decoded.length % 2 !== 0) return null;
+  const half = decoded.slice(0, decoded.length / 2);
+  if (decoded.slice(half.length) !== half || !ARTICLE_PATH.test(half))
+    return null;
+  const target = new URL(url);
+  target.pathname = encodePath(half);
+  return target;
+}
+
 export default {
   async fetch(request, env) {
+    const doubled = doubledArticleTarget(new URL(request.url));
+    if (doubled) return Response.redirect(doubled.href, 301);
+
     const first = await env.ASSETS.fetch(request);
     if (first.status !== 404 && first.status !== 307) return first;
 

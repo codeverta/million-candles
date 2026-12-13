@@ -1,0 +1,94 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { after, before, test } from "node:test";
+import { encodePath, get, locationPath, startSite } from "./harness.mjs";
+
+const { paths: doubled } = JSON.parse(
+  readFileSync(
+    new URL("./fixtures/doubled-paths.json", import.meta.url),
+    "utf8"
+  )
+);
+
+let site;
+before(async () => (site = await startSite()), { timeout: 120_000 });
+after(async () => site?.stop());
+
+const half = (p) => p.slice(0, p.length / 2);
+
+test("fixture berisi path dobel dari semua bahasa", () => {
+  assert.ok(doubled.length >= 100, `hanya ${doubled.length} path`);
+  assert.ok(
+    doubled.some((p) => p.startsWith("/ms/")),
+    "tidak ada contoh /ms/"
+  );
+  assert.ok(
+    doubled.some((p) => p.startsWith("/posts/")),
+    "tidak ada contoh id"
+  );
+});
+
+test("path dobel /posts/A/posts/A dialihkan 301 ke /posts/A", async () => {
+  const failures = [];
+  for (const p of doubled) {
+    const res = await get(site.base, encodePath(p));
+    const want = half(p).normalize("NFC");
+    const got = locationPath(res);
+    if (res.status !== 301 || got !== want) {
+      failures.push(
+        `${p}\n   diharapkan 301 -> ${want}\n   didapat    ${res.status} -> ${got}`
+      );
+    }
+  }
+  assert.deepEqual(failures, [], `\n${failures.slice(0, 10).join("\n")}`);
+});
+
+test("tujuan redirect path dobel yang artikelnya ada menjawab 200", async () => {
+  const samples = [
+    "/posts/58-cara-membuat-soy-wax-panduan-lengkap-untuk-pemula",
+    "/posts/103-rekomendasi-tempat-jual-lilin-di-lhokseumawe",
+    "/posts/104-migrasi-dari-marketplace-ke-website-sendiri-souvenirlilin-id",
+  ];
+  for (const s of samples) {
+    const res = await get(site.base, encodePath(s + s));
+    assert.equal(res.status, 301, s);
+    const target = await get(site.base, res.headers.get("location"));
+    assert.equal(target.status, 200, `tujuan ${s}`);
+  }
+});
+
+test("query string ikut terbawa saat path dobel dialihkan", async () => {
+  const s = "/posts/58-cara-membuat-soy-wax-panduan-lengkap-untuk-pemula";
+  const res = await get(site.base, `${encodePath(s + s)}?utm_source=x`);
+  assert.equal(res.status, 301);
+  assert.match(res.headers.get("location"), /\?utm_source=x$/);
+});
+
+test("path yang bukan dobel tidak dialihkan", async () => {
+  for (const p of [
+    "/posts/58-cara-membuat-soy-wax-panduan-lengkap-untuk-pemula",
+    "/en/posts/38-Soy-Wax-Price-Per-KG-A-Comprehensive-Guide-to-Market-Rates",
+  ]) {
+    const res = await get(site.base, encodePath(p));
+    assert.equal(res.status, 200, p);
+  }
+});
+
+test("sisa path yang bukan pengulangan tetap 404, bukan dialihkan", async () => {
+  for (const p of [
+    "/posts/public/locales",
+    "/vi/posts/public/locales",
+    "/posts/58-cara-membuat-soy-wax-panduan-lengkap-untuk-pemula/lainnya",
+    "/posts/artikel-yang-tidak-ada/posts/artikel-yang-tidak-ada-lain",
+  ]) {
+    const res = await get(site.base, encodePath(p));
+    assert.equal(res.status, 404, p);
+  }
+});
+
+test("path dobel untuk artikel yang tidak ada tetap dialihkan ke path tunggal (lalu 404 di sana)", async () => {
+  const s = "/posts/999-artikel-tidak-ada";
+  const res = await get(site.base, s + s);
+  assert.equal(res.status, 301);
+  assert.equal(locationPath(res), s);
+});
