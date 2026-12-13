@@ -1,0 +1,82 @@
+---
+// Blok "beli langsung dari pabrik" di akhir artikel "toko/jual lilin di [kota]"
+// (frontmatter `city`). Satu produk per segmen yang paling banyak dicari, dan
+// WhatsApp dengan pesan yang sudah menyebut kota pembaca.
+import { Picture } from "astro:assets";
+import { localizedPath, useTranslations, type Locale } from "../i18n";
+import { formatPrice, getProducts, productText } from "../lib/products";
+import { whatsappLink } from "../site";
+
+interface Props {
+  locale: Locale;
+  city: string;
+}
+const { locale, city } = Astro.props;
+const t = useTranslations(locale, "landing");
+// Kota tempat pabrik berada: tawarkan ambil langsung, bukan ongkir.
+const local = /^(yogyakarta|jogja|sleman)$/i.test(city);
+const k = (key: string) => `city_block.${key}${local && ["text", "cta", "message"].includes(key) ? "_local" : ""}`;
+
+const PICKS = [
+  { slug: "lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654", segment: "ibadah" },
+  { slug: "lilin-putih-mati-lampu-isi-10-batang-17cm-x-1-7cm-28507112379", segment: "darurat" },
+  { slug: "lilin-marbel-kristal-gelas-warna-putih-tinggi-6-cm-diameter-5-cm-28207161810", segment: "horeka" },
+];
+const all = await getProducts();
+const items = PICKS.map((p) => ({ ...p, product: all.find((x) => x.slug === p.slug) })).filter(
+  (p) => p.product && p.product.images.length > 0
+);
+---
+
+<section
+  class="mt-12 border-2 border-steel bg-cotton p-5 sm:p-6"
+  data-city-block={city}
+  data-pagefind-ignore
+  aria-labelledby="city-block-title"
+>
+  <h2 id="city-block-title" class="font-stamp text-3xl leading-tight text-steel">{t(k("title"), { city })}</h2>
+  <p class="mt-3 max-w-prose leading-relaxed text-steel-soft">{t(k("text"), { city })}</p>
+
+  <p class="mt-6 text-sm font-semibold text-steel">{t("city_block.products")}</p>
+  <ul class="mt-3 grid grid-cols-3 gap-3">
+    {
+      items.map(({ product }) => {
+        const { name } = productText(product!, locale);
+        return (
+          <li>
+            <a href={localizedPath(`/products/${product!.slug}`, locale)} class="group block">
+              <Picture
+                src={product!.images[0]}
+                alt={name}
+                formats={["avif", "webp"]}
+                fallbackFormat="webp"
+                widths={[200, 400]}
+                sizes="(min-width: 1024px) 14rem, 30vw"
+                loading="lazy"
+                class="aspect-square w-full rounded-sm border border-cotton-dark bg-white object-cover"
+              />
+              <span class="mt-2 line-clamp-3 block text-xs font-semibold leading-snug text-steel group-hover:text-ember sm:line-clamp-2 sm:text-sm">{name}</span>
+              <span class="mt-0.5 block text-sm tabular-nums text-steel-soft">{formatPrice(product!.price)}</span>
+            </a>
+          </li>
+        );
+      })
+    }
+  </ul>
+
+  <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+    <a
+      href={whatsappLink(t(k("message"), { city }))}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-wa-placement="article-city"
+      data-wa-segment="wholesale"
+      class="inline-flex items-center justify-center rounded-md bg-ember px-5 py-3 font-semibold text-white hover:bg-ember-dark"
+    >
+      {t(k("cta"), { city })}
+    </a>
+    <a href={localizedPath("/cara-order", locale)} class="font-semibold text-ember underline decoration-2 underline-offset-4 hover:text-ember-dark">
+      {t("city_block.order")}
+    </a>
+  </div>
+</section>

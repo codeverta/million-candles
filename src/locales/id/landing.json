@@ -120,5 +120,16 @@
   "order_page": {
     "lead": "Pesan lewat WhatsApp, ambil sendiri di Sleman atau kirim ke seluruh Indonesia. Tanpa minimum order.",
     "map": "Lihat lokasi di peta"
+  },
+  "city_block": {
+    "title": "Beli langsung dari pabrik untuk {{city}}",
+    "text": "Million Candles adalah pabrik lilin stearin di Sleman, Yogyakarta, sejak 2007. Kami mengirim ke {{city}} dan seluruh Indonesia, tanpa minimum order, dan bisa custom warna, ukuran, serta label.",
+    "text_local": "Million Candles adalah pabrik lilin stearin di Jalan Kaliurang KM 9, Sleman, sejak 2007. Pembeli di {{city}} bisa mengambil langsung di pabrik atau minta dikirim, tanpa minimum order.",
+    "products": "Yang paling sering dipesan",
+    "cta": "Tanya harga dan ongkir ke {{city}}",
+    "cta_local": "Tanya harga dan stok via WhatsApp",
+    "order": "Lihat cara pesan",
+    "message": "Halo Million Candles, saya dari {{city}}. Saya butuh lilin ___ sebanyak ___ pcs. Mohon info harga dan ongkos kirim ke {{city}}.",
+    "message_local": "Halo Million Candles, saya dari {{city}}. Saya butuh lilin ___ sebanyak ___ pcs. Mohon info harga dan apakah bisa diambil langsung di pabrik."
   }
 }

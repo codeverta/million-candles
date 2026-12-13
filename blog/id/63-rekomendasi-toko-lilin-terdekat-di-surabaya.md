@@ -1,6 +1,7 @@
 ---
 title: "17 Alasan Mengapa Toko Lilin di Bali Paling Dicari: Panduan Jual Lilin Terdekat!"
 date: "2025-05-3"
+city: "Bali"
 image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Temukan toko lilin di Bali terbaik! Artikel ini membahas jual lilin di Bali, toko lilin terdekat, dan alasan mengapa [www.souvenirlilin.id](http://www.souvenirlilin.id) adalah pilihan tepat Anda."
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"

@@ -3,6 +3,7 @@
 // description, canonical, dan H1 harus identik dengan situs lama
 // (dicek dengan scripts/check-seo-parity.mjs).
 import Site from "../../../layouts/Site.astro";
+import CityBlock from "../../../components/CityBlock.astro";
 import {
   absoluteUrl,
   langParam,
@@ -197,6 +198,7 @@ const relatedSites = [
             data-pagefind-body
             set:html={html}
           />
+          {post.city && <CityBlock locale={locale} city={post.city} />}
         </article>
 
         <aside class="space-y-8 lg:col-span-4">

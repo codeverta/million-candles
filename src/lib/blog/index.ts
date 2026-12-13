@@ -22,6 +22,8 @@ export type Post = {
   date: string;
   tags: string[];
   image?: string;
+  /** Kota untuk artikel "toko lilin di [kota]" (frontmatter `city`). */
+  city?: string;
   entry: PostEntry;
 };
 
@@ -43,6 +45,7 @@ function toPost(entry: PostEntry): Post {
       .map((t) => t.trim())
       .filter(Boolean),
     image: entry.data.image,
+    city: entry.data.city,
     entry,
   };
 }

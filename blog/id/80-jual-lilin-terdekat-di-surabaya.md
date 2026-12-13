@@ -1,6 +1,7 @@
 ---
 title: "Jual Lilin Grosir di Surabaya: Tempat Beli dan Kirim dari Pabrik"
 date: "2025-06-09"
+city: "Surabaya"
 image: "/Million-Candles/Lilin TL Merah/1.webp"
 desc: "Tempat jual lilin di Surabaya, dari Pasar Atom, Pasar Turi, hingga toko dekorasi, plus cara pesan lilin grosir langsung dari pabrik di Yogyakarta dengan pengiriman ke Surabaya."
 tags: "jual lilin Surabaya, lilin dekorasi, SouvenirLilin.id"

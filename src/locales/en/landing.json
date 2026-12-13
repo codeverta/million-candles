@@ -120,5 +120,16 @@
   "order_page": {
     "lead": "Order on WhatsApp, pick up in Sleman or have it shipped anywhere in Indonesia. No minimum order.",
     "map": "See the location on a map"
+  },
+  "city_block": {
+    "title": "Buy straight from the factory for {{city}}",
+    "text": "Million Candles is a stearin candle factory in Sleman, Yogyakarta, since 2007. We ship to {{city}} and all of Indonesia, with no minimum order and custom colours, sizes, and labels.",
+    "text_local": "Million Candles is a stearin candle factory at Jalan Kaliurang KM 9, Sleman, since 2007. Buyers in {{city}} can pick up at the factory or have it delivered, with no minimum order.",
+    "products": "Most ordered",
+    "cta": "Ask for prices and shipping to {{city}}",
+    "cta_local": "Ask for prices and stock on WhatsApp",
+    "order": "See how to order",
+    "message": "Hello Million Candles, I am in {{city}}. I need ___ candles, ___ pcs. Please send the price and shipping cost to {{city}}.",
+    "message_local": "Hello Million Candles, I am in {{city}}. I need ___ candles, ___ pcs. Please send the price and whether I can pick up at the factory."
   }
 }

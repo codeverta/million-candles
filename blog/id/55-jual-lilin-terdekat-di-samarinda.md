@@ -1,6 +1,7 @@
 ---
 title: "Jual Lilin Terdekat di Samarinda: 9 Tempat Terbaik untuk Temukan Lilin Favoritmu!"
 date: "2025-04-21"
+city: "Samarinda"
 image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Jual Lilin Terdekat di Samarinda – Temukan rekomendasi toko lilin aromaterapi, lilin besar, dan souvenir lilin terbaik yang ada di Samarinda. Termasuk pemesanan online di Souvenirlilin.id!"
 tags: "toko lilin terdekat, toko lilin aromaterapi, jual lilin besar terdekat"
