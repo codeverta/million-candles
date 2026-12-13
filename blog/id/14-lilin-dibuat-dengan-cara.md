@@ -1,6 +1,6 @@
 ---
-title: "Lilin Dibuat dengan Cara: Proses Pembuatan dan Teknik yang Membuat Lilin Berkualitas"
-desc: "Lilin telah menjadi bagian dari kehidupan manusia sejak ribuan tahun yang lalu. Dari penerangan sederhana hingga elemen dekoratif dan aromaterapi, lilin memiliki banyak kegunaan. Namun, apa yang membuat lilin berkualitas tinggi? Artikel ini akan membahas proses pembuatan lilin dan teknik-teknik yang digunakan untuk menghasilkan lilin yang berkualitas."
+title: "Proses Pembuatan Lilin: Bahan Baku dan 6 Langkahnya"
+desc: "Lilin dibuat dari bahan baku seperti parafin, lilin kedelai, atau lilin lebah yang dilelehkan, diberi pewarna dan aroma, lalu dicetak. Ini 6 langkahnya dan teknik agar lilin berkualitas."
 tags: "lilin, dekorasi rumah, aroma terapi, bahan baku lilin, keamanan lilin"
 date: "2024-7-27"
 image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"

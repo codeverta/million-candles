@@ -1,7 +1,7 @@
 ---
-title: "Panduan Lengkap tentang Lilin: Sejarah, Jenis, dan Manfaatnya"
+title: "Lilin Terbuat dari Apa? Pengertian, Sejarah, dan Jenis-Jenis Lilin"
 
-desc: "Lilin adalah bahan padat yang sering digunakan untuk penerangan, dekorasi, dan terapi. Secara umum, lilin terdiri dari bahan dasar yang disebut sebagai wax atau lilin. Bahan ini bisa berasal dari berbagai sumber, termasuk parafin, beeswax (lilin lebah), dan soy wax (lilin kedelai). Lilin dibuat dengan memanaskan bahan dasar hingga meleleh, lalu menuangkannya ke dalam cetakan atau wadah dan membiarkannya mengeras."
+desc: "Lilin terbuat dari wax seperti parafin, lilin lebah (beeswax), atau lilin kedelai (soy wax). Simak pengertian lilin, sejarahnya, jenis-jenisnya, dan manfaatnya sehari-hari."
 
 tags: "lilin, pabrik lilin, sejarah lilin, jenis lilin, manfaat lilin, lilin aromaterapi, pembuatan lilin, tips lilin"
 

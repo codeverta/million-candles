@@ -1,8 +1,8 @@
 ---
-title: "Kerajinan Lilin Hias: Manfaat dan Kegunaan Lilin Hias"
+title: "Kerajinan Lilin Hias: Jenis, Bahan, Cara Membuat, dan Fungsinya"
 date: "2025-02-23"
 image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
-desc: "Kerajinan lilin hias adalah seni membuat lilin dengan desain dan dekorasi yang indah untuk keperluan estetika. Berbeda dengan lilin biasa yang hanya digunakan sebagai sumber cahaya, lilin hias memiliki nilai seni tinggi dan sering dijadikan sebagai dekorasi rumah, hadiah, atau bahkan souvenir pada acara-acara khusus seperti pernikahan dan ulang tahun."
+desc: "Lilin hias adalah lilin dengan bentuk, warna, dan dekorasi khusus untuk hiasan, hadiah, atau souvenir. Kenali jenisnya, bahan dan alat, cara membuatnya, serta peluang usahanya."
 tags: "Lilin Aromaterapi, Meningkatkan Kualitas Tidur, Aroma Lavender, Chamomile, Vanilla, Kesehatan Fisik dan Mental"
 ---
 

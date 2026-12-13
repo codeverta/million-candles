@@ -1,8 +1,8 @@
 ---
-title: "Jenis Sumbu Lilin yang Digunakan Sesuai Kebutuhan Aroma, Ukuran, Wadah, atau Dekorasi"
+title: "Sumbu Lilin: Jenis, Bahan, dan Cara Memilih yang Tepat"
 date: "2025-09-16"
 image: "/Million-Candles/Lainnya/IMG_7106_11zon.webp"
-desc: "Pelajari berbagai jenis sumbu lilin yang sesuai kebutuhan aroma, ukuran, wadah, dan dekorasi. Temukan tips memilih sumbu terbaik untuk hasil lilin sempurna."
+desc: "Sumbu lilin umumnya terbuat dari kapas (katun), kayu, atau kertas berlapis kapas. Kenali jenis-jenisnya, kelebihannya, dan cara memilih sumbu untuk lilin aromaterapi, dekorasi, atau souvenir."
 tags: "sumbu lilin, jenis sumbu lilin, lilin aromaterapi, lilin dekorasi, lilin custom"
 ---
 
