@@ -5,7 +5,7 @@
 # i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
 order: 3
 code: BCS
-price: 15000
+price: 18000
 stock: 999
 categories:
   - horeka

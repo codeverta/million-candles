@@ -5,7 +5,7 @@
 # i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
 order: 8
 code: MMC
-price: 30000
+price: 36000
 stock: 999
 categories:
   - horeka

@@ -5,7 +5,7 @@
 # i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
 order: 7
 code: GLS
-price: 7000
+price: 8000
 stock: 100
 categories:
   - horeka

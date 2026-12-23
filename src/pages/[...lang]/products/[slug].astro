@@ -10,7 +10,7 @@ import { remark } from "remark";
 import html from "remark-html";
 import gfm from "remark-gfm";
 import Site from "../../../layouts/Site.astro";
-import { absoluteUrl, LOCALES, langParam, localizedPath, SITE_URL, type Locale } from "../../../i18n";
+import { absoluteUrl, LOCALES, langParam, localizedPath, SITE_URL, useTranslations, type Locale } from "../../../i18n";
 import { formatPrice, getProducts, indexableLocales, productText, summarize, type Product } from "../../../lib/products";
 import { orderMessage, whatsappLink } from "../../../site";
 
@@ -26,6 +26,7 @@ export async function getStaticPaths() {
 
 const { locale, product } = Astro.props as { locale: Locale; product: Product };
 const path = `/products/${product.slug}`;
+const lt = useTranslations(locale, "landing");
 const url = absoluteUrl(path, locale);
 const { name, description } = productText(product, locale);
 const inStock = product.stock > 0;
@@ -189,6 +190,7 @@ const title = `${name} | UD Million Candles`;
         <h1 class="font-stamp mb-2 text-2xl font-bold text-steel md:text-3xl">{name}</h1>
         <p class="mb-4 text-sm text-steel-soft">Kode: {product.code}</p>
         <p class="mb-2 text-3xl font-bold text-ember">{formatPrice(product.price)}</p>
+        <p class="mb-3 rounded-md border border-cotton-dark bg-cotton px-3 py-2 text-sm text-steel">{lt("catalog.disclaimer")}</p>
         <p class="mb-6 text-sm text-steel-soft">Konfirmasi harga & stok via WhatsApp.</p>
         <p class:list={["mb-6 text-sm font-medium", inStock ? "text-green-700" : "text-red-600"]}>
           {inStock ? `Stok: ${product.stock}` : "Out of stock"}
