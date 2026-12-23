@@ -5,7 +5,7 @@
 # i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
 order: 10
 code: TLT
-price: 25000
+price: 13000
 stock: 999
 categories:
   - ibadah
@@ -17,6 +17,14 @@ i18n:
   id:
     name: Lilin Marbel Kristal Warna-Warni Ujung Tumpul – Tinggi 12, 15, 20, 25 cm – Diameter 1 cm
     description: |-
+      Harga per ukuran:
+
+      - 12 cm: Rp13.000
+      - 15 cm: Rp16.500
+      - 20 cm: Rp21.500
+      - 25 cm: Rp27.000
+      - 30 cm: Rp32.500
+
       Spesifikasi:
 
       Tinggi tersedia: 12 cm, 15 cm, 20 cm, 25 cm
@@ -50,6 +58,14 @@ i18n:
   ar:
     name: شمعة ماربل كريستال متعددة الألوان بطرف مستدير – ارتفاع 12، 15، 20، 25 سم – قطر 1 سم.
     description: |-
+      الأسعار حسب الارتفاع:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       المواصفات:
 
       الارتفاع: 12، 15، 20، 25 سم
@@ -73,6 +89,14 @@ i18n:
   bn:
     name: মার্বেল ক্রিস্টাল রঙিন মোমবাতি – উচ্চতা ১২, ১৫, ২০, ২৫ সেমি – ব্যাস ১ সেমি।
     description: |-
+      আকার অনুযায়ী দাম:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       মার্বেল ক্রিস্টাল রঙিন মোমবাতি – গোলাকার মাথা – উচ্চতা ১২/১৫/২০/২৫ সেমি – ব্যাস ৫ সেমি।
 
       বৈশিষ্ট্য:
@@ -94,6 +118,14 @@ i18n:
   de:
     name: Marmor-Kristall-Kerze in verschiedenen Farben – Abgerundete Spitze – 12/15/20/25 cm hoch – Durchmesser 5 cm.
     description: |-
+      Preise nach Höhe:
+
+      - 12 cm: Rp13.000
+      - 15 cm: Rp16.500
+      - 20 cm: Rp21.500
+      - 25 cm: Rp27.000
+      - 30 cm: Rp32.500
+
       Spezifikationen:
 
       Höhe: 12–25 cm
@@ -113,6 +145,14 @@ i18n:
   en:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -132,6 +172,14 @@ i18n:
   es:
     name: Vela de Cristal Mármol Multicolor – Punta Redondeada – Altura 12/15/20/25 cm – Diámetro 5 cm.
     description: |-
+      Precios por altura:
+
+      - 12 cm: Rp13.000
+      - 15 cm: Rp16.500
+      - 20 cm: Rp21.500
+      - 25 cm: Rp27.000
+      - 30 cm: Rp32.500
+
       Especificaciones:
 
       Altura: 12–25 cm
@@ -148,6 +196,14 @@ i18n:
   fr:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -167,6 +223,14 @@ i18n:
   hi:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -186,6 +250,14 @@ i18n:
   ja:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -205,6 +277,14 @@ i18n:
   kr:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -224,6 +304,14 @@ i18n:
   ms:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Harga mengikut saiz:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -243,6 +331,14 @@ i18n:
   pt:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -262,6 +358,14 @@ i18n:
   ru:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -281,6 +385,14 @@ i18n:
   th:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -300,6 +412,14 @@ i18n:
   vi:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm
@@ -319,6 +439,14 @@ i18n:
   zh:
     name: Marble Crystal Colorful Candle – Rounded Tip – 12/15/20/25 cm Height – 5 cm Diameter.
     description: |-
+      Price by height:
+
+      - 12 cm: Rp13,000
+      - 15 cm: Rp16,500
+      - 20 cm: Rp21,500
+      - 25 cm: Rp27,000
+      - 30 cm: Rp32,500
+
       Specifications:
 
       Heights: 12, 15, 20, 25 cm

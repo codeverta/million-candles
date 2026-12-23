@@ -5,7 +5,7 @@
 # i18n.id wajib; bahasa lain opsional (yang kosong memakai teks id).
 order: 6
 code: KL10
-price: 5000
+price: 6000
 stock: 0
 categories:
   - horeka
