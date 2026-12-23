@@ -131,5 +131,22 @@
     "order": "See how to order",
     "message": "Hello Million Candles, I am in {{city}}. I need ___ candles, ___ pcs. Please send the price and shipping cost to {{city}}.",
     "message_local": "Hello Million Candles, I am in {{city}}. I need ___ candles, ___ pcs. Please send the price and whether I can pick up at the factory."
+  },
+  "catalog": {
+    "search": "Search name / code",
+    "sort": "Sort",
+    "sort_default": "Featured",
+    "price_low": "Price: low to high",
+    "price_high": "Price: high to low",
+    "name": "Name A–Z",
+    "code": "Code",
+    "add": "Add to cart",
+    "product": "Product Name",
+    "price": "Price (IDR)",
+    "link": "Link",
+    "export": "Export Excel",
+    "export_error": "Could not create the Excel file. Please try again.",
+    "disclaimer": "Listed prices are wholesale/distributor prices, not retail prices for individual buyers. Prices may change at any time.",
+    "empty": "No products found."
   }
 }

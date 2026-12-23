@@ -3,8 +3,8 @@
 // mengambil data dari API di browser). Head identik dengan situs lama.
 import { Picture } from "astro:assets";
 import Site from "../../../layouts/Site.astro";
-import PageHeader from "../../../components/PageHeader.astro";
-import { absoluteUrl, allLocalePaths, localizedPath, useTranslations, type Locale } from "../../../i18n";
+import Icon from "../../../components/Icon.astro";
+import { SITE_URL, absoluteUrl, allLocalePaths, localizedPath, useTranslations, type Locale } from "../../../i18n";
 import { formatPrice, getProducts, productText, PRODUCT_CATEGORIES } from "../../../lib/products";
 
 export const getStaticPaths = allLocalePaths;
@@ -39,20 +39,49 @@ const itemList = {
   keywords="lilin aromaterapi, scented candles, souvenir pernikahan, wedding favors, handmade candles, lilin wangi, hadiah personal"
   jsonLd={[itemList]}
 >
-  <PageHeader title={t("products.title")} lead={t("products.description")} />
-  <div class="flex flex-col items-center px-4 py-10 md:px-6 lg:px-8">
+  <section class="border-b border-cotton-dark" aria-labelledby="page-title">
+    <div class="mx-auto max-w-7xl px-4 py-5 md:px-6 lg:px-8">
+      <h1 id="page-title" class="font-stamp text-3xl text-steel md:text-4xl">{t("products.title")}</h1>
+      <p class="mt-1 line-clamp-2 max-w-3xl text-sm text-steel-soft md:line-clamp-none">{t("products.description")}</p>
+    </div>
+  </section>
 
-    <!-- Filter segmen (?kategori=), tanpa JS semua produk tetap tampil. -->
-    <nav class="mb-8 w-full max-w-7xl" aria-label={lt("products_filter.label")} data-filter>
-      <ul class="flex flex-wrap gap-2">
+  <div class="mx-auto max-w-7xl px-3 py-5 md:px-6 lg:px-8" data-catalog>
+    <p class="mb-3 rounded-md border border-cotton-dark bg-cotton px-3 py-2 text-sm text-steel">{lt("catalog.disclaimer")}</p>
+
+    <!-- Cari & urutkan hanya berfungsi dengan JS; tanpa JS semua produk tetap tampil. -->
+    <div class="flex gap-2">
+      <input
+        type="search"
+        data-search
+        aria-label={lt("catalog.search")}
+        placeholder={lt("catalog.search")}
+        autocomplete="off"
+        class="min-w-0 flex-1 rounded-md border border-cotton-dark bg-white px-3 py-2 text-base text-steel sm:text-sm"
+      />
+      <select
+        data-sort
+        aria-label={lt("catalog.sort")}
+        class="max-w-[45%] rounded-md border border-cotton-dark bg-white px-2 py-2 text-base text-steel sm:text-sm"
+      >
+        <option value="">{lt("catalog.sort_default")}</option>
+        <option value="price-asc">{lt("catalog.price_low")}</option>
+        <option value="price-desc">{lt("catalog.price_high")}</option>
+        <option value="name">{lt("catalog.name")}</option>
+      </select>
+    </div>
+
+    <!-- Filter segmen (?kategori=). -->
+    <nav class="mt-3" aria-label={lt("products_filter.label")} data-filter>
+      <ul class="-mx-3 flex gap-2 overflow-x-auto px-3 py-1 [scrollbar-width:none] md:mx-0 md:px-0">
         {
           ["", ...PRODUCT_CATEGORIES].map((c) => (
-            <li>
+            <li class="shrink-0">
               <a
                 href={localizedPath(c ? `/products?kategori=${c}` : "/products", locale)}
                 data-filter-link={c}
                 aria-current={c === "" ? "page" : undefined}
-                class="inline-flex rounded-full border-2 border-steel px-4 py-1.5 text-sm font-semibold text-steel hover:bg-cotton aria-[current=page]:bg-steel aria-[current=page]:text-wax"
+                class="inline-flex rounded-full border border-cotton-dark bg-white px-3 py-1.5 text-xs font-semibold whitespace-nowrap text-steel hover:border-steel aria-[current=page]:border-steel aria-[current=page]:bg-steel aria-[current=page]:text-wax"
               >
                 {lt(`products_filter.${c || "all"}`)}
               </a>
@@ -60,30 +89,47 @@ const itemList = {
           ))
         }
       </ul>
-      <p class="mt-3 text-sm text-steel-soft" aria-live="polite"><span data-filter-count>{items.length}</span> {lt("products_filter.count")}</p>
     </nav>
 
-    <ul class="grid w-full max-w-7xl grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+    <div class="mt-2 flex items-center justify-between gap-2">
+      <p class="text-xs text-steel-soft" aria-live="polite"><span data-filter-count>{items.length}</span> {lt("products_filter.count")}</p>
+      <button
+        type="button"
+        data-export
+        data-site={SITE_URL}
+        data-headers={JSON.stringify([lt("catalog.code"), lt("catalog.product"), lt("catalog.price"), lt("catalog.link")])}
+        data-error={lt("catalog.export_error")}
+        data-note={lt("catalog.disclaimer")}
+        class="rounded-md border border-cotton-dark bg-white px-3 py-1.5 text-xs font-semibold text-steel hover:border-steel disabled:opacity-50"
+      >
+        {lt("catalog.export")}
+      </button>
+    </div>
+
+    <ul class="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5" data-grid>
       {
         items.map(({ product, name }, index) => (
           <li
             data-product
             data-categories={product.categories.join(" ")}
-            class="flex flex-col overflow-hidden rounded-sm border border-cotton-dark bg-white"
+            data-name={name}
+            data-code={product.code}
+            data-price={product.price}
+            class="flex flex-col overflow-hidden rounded-lg border border-cotton-dark bg-white transition-shadow hover:shadow-md"
           >
             <a href={localizedPath(`/products/${product.slug}`, locale)} class="group block flex-1">
-              <div class="aspect-square bg-cotton">
+              <div class="aspect-square overflow-hidden bg-cotton">
                 {product.images[0] ? (
                   <Picture
                     src={product.images[0]}
                     alt={name}
                     formats={["avif", "webp"]}
-                fallbackFormat="webp"
-                    widths={[300, 450, 600]}
-                    sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"
-                    loading={index < 4 ? "eager" : "lazy"}
+                    fallbackFormat="webp"
+                    widths={[200, 300, 450]}
+                    sizes="(min-width: 1024px) 20vw, (min-width: 768px) 25vw, (min-width: 640px) 33vw, 50vw"
+                    loading={index < 5 ? "eager" : "lazy"}
                     fetchpriority={index === 0 ? "high" : undefined}
-                    class="h-full w-full object-cover"
+                    class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                 ) : (
                   <img
@@ -91,17 +137,18 @@ const itemList = {
                     alt=""
                     width="96"
                     height="96"
-                    loading={index < 4 ? "eager" : "lazy"}
+                    loading={index < 5 ? "eager" : "lazy"}
                     class="mx-auto h-full w-1/3 object-contain opacity-40"
                   />
                 )}
               </div>
-              <div class="p-3">
-                <h3 class="line-clamp-2 text-sm font-semibold text-steel group-hover:text-ember">{name}</h3>
-                <p class="mt-1 text-sm font-bold text-ember">{formatPrice(product.price)}</p>
+              <div class="px-2.5 pt-2.5">
+                <h3 class="line-clamp-2 min-h-10 text-sm leading-5 text-steel group-hover:text-ember">{name}</h3>
+                <p class="mt-1 truncate text-xs text-steel-soft">{lt("catalog.code")}: {product.code}</p>
               </div>
             </a>
-            <div class="px-3 pb-3">
+            <div class="flex items-center justify-between gap-2 px-2.5 pt-1.5 pb-2.5">
+              <p class="text-base font-bold tabular-nums text-steel">{formatPrice(product.price)}</p>
               <button
                 type="button"
                 data-cart-add
@@ -110,43 +157,112 @@ const itemList = {
                 data-name={name}
                 data-price={product.price}
                 data-url={localizedPath(`/products/${product.slug}`, locale)}
-                class="w-full rounded-sm border border-ember px-3 py-2 text-sm font-semibold text-ember hover:bg-cotton"
+                aria-label={`${lt("catalog.add")}: ${name}`}
+                title={lt("catalog.add")}
+                class="flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-cotton-dark bg-white text-steel hover:border-ember hover:text-ember active:scale-95"
               >
-                + Keranjang
+                <Icon name="cart" class="h-4.5 w-4.5" />
               </button>
             </div>
           </li>
         ))
       }
     </ul>
+    <p class="py-12 text-center text-sm text-steel-soft" data-empty hidden>{lt("catalog.empty")}</p>
   </div>
 </Site>
 
 <script>
-  // Filter segmen di halaman statis: baca ?kategori=, sembunyikan produk lain.
-  const root = document.querySelector<HTMLElement>("[data-filter]");
+  // Cari, urutkan, dan filter segmen (?kategori=) di halaman statis.
+  const root = document.querySelector<HTMLElement>("[data-catalog]");
   if (root) {
-    const cards = document.querySelectorAll<HTMLElement>("li[data-categories]");
+    const grid = root.querySelector<HTMLElement>("[data-grid]")!;
+    const cards = [...grid.querySelectorAll<HTMLElement>("li[data-categories]")];
     const links = root.querySelectorAll<HTMLAnchorElement>("[data-filter-link]");
-    const count = root.querySelector("[data-filter-count]");
-    const apply = (cat: string) => {
+    const search = root.querySelector<HTMLInputElement>("[data-search]")!;
+    const sort = root.querySelector<HTMLSelectElement>("[data-sort]")!;
+    const count = root.querySelector("[data-filter-count]")!;
+    const empty = root.querySelector<HTMLElement>("[data-empty]")!;
+    let category = "";
+
+    const apply = () => {
+      const q = search.value.trim().toLowerCase();
       let n = 0;
       cards.forEach((li) => {
-        const show = !cat || li.dataset.categories!.split(" ").includes(cat);
+        const show =
+          (!category || li.dataset.categories!.split(" ").includes(category)) &&
+          `${li.dataset.name} ${li.dataset.code}`.toLowerCase().includes(q);
         li.hidden = !show;
         if (show) n++;
       });
-      links.forEach((a) => (a.dataset.filterLink === cat ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
-      if (count) count.textContent = String(n);
+      links.forEach((a) =>
+        a.dataset.filterLink === category ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")
+      );
+      count.textContent = String(n);
+      empty.hidden = n > 0;
     };
+
+    // Produk tanpa harga (0, "Tanya harga") selalu di belakang saat urut harga.
+    const price = (li: HTMLElement) => Number(li.dataset.price);
+    const byPrice = (dir: number) => (a: HTMLElement, b: HTMLElement) =>
+      Number(!price(a)) - Number(!price(b)) || dir * (price(a) - price(b));
+    const compare: Record<string, (a: HTMLElement, b: HTMLElement) => number> = {
+      "price-asc": byPrice(1),
+      "price-desc": byPrice(-1),
+      name: (a, b) => a.dataset.name!.localeCompare(b.dataset.name!),
+    };
+    const reorder = () => {
+      const by = compare[sort.value];
+      grid.append(...(by ? [...cards].sort(by) : cards));
+    };
+
     const valid = (c: string | null) => (c && [...links].some((a) => a.dataset.filterLink === c) ? c : "");
-    apply(valid(new URLSearchParams(location.search).get("kategori")));
+    category = valid(new URLSearchParams(location.search).get("kategori"));
+    // Browser bisa memulihkan isi input saat kembali ke halaman ini.
+    reorder();
+    apply();
+    // Export mengikuti yang sedang tampil: hasil cari, filter, dan urutan.
+    const button = root.querySelector<HTMLButtonElement>("[data-export]")!;
+    button.addEventListener("click", async () => {
+      button.disabled = true;
+      try {
+        // Library dimuat hanya saat tombol dipakai.
+        const { default: writeXlsxFile } = await import("write-excel-file/browser");
+        const header = (JSON.parse(button.dataset.headers!) as string[]).map((value) => ({
+          value,
+          fontWeight: "bold" as const,
+        }));
+        const rows = [...grid.querySelectorAll<HTMLElement>("li[data-categories]")]
+          .filter((li) => !li.hidden)
+          .map((li) => [
+            // String supaya kode angka panjang tidak jadi notasi ilmiah.
+            { value: li.dataset.code, type: String },
+            { value: li.dataset.name, type: String },
+            // Sel kosong untuk produk "Tanya harga".
+            price(li) > 0 ? { value: price(li), type: Number, format: "#,##0" } : null,
+            { value: button.dataset.site + li.querySelector("a")!.getAttribute("href"), type: String },
+          ]);
+        // Disclaimer ikut di file, di bawah daftar.
+        const note = [{ value: button.dataset.note, type: String, columnSpan: 4 }, null, null, null];
+        await writeXlsxFile([header, ...rows, [], note], {
+          columns: [{ width: 18 }, { width: 70 }, { width: 14 }, { width: 80 }],
+          stickyRowsCount: 1,
+        }).toFile(`million-candles-produk-${new Date().toLocaleDateString("sv")}.xlsx`);
+      } catch (error) {
+        console.error(error);
+        alert(button.dataset.error);
+      } finally {
+        button.disabled = false;
+      }
+    });
+    search.addEventListener("input", apply);
+    sort.addEventListener("change", reorder);
     links.forEach((a) =>
       a.addEventListener("click", (e) => {
         e.preventDefault();
-        const cat = a.dataset.filterLink ?? "";
+        category = a.dataset.filterLink ?? "";
         history.replaceState(null, "", a.href);
-        apply(cat);
+        apply();
       })
     );
   }

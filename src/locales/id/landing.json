@@ -131,5 +131,22 @@
     "order": "Lihat cara pesan",
     "message": "Halo Million Candles, saya dari {{city}}. Saya butuh lilin ___ sebanyak ___ pcs. Mohon info harga dan ongkos kirim ke {{city}}.",
     "message_local": "Halo Million Candles, saya dari {{city}}. Saya butuh lilin ___ sebanyak ___ pcs. Mohon info harga dan apakah bisa diambil langsung di pabrik."
+  },
+  "catalog": {
+    "search": "Cari nama / kode",
+    "sort": "Urutkan",
+    "sort_default": "Paling sesuai",
+    "price_low": "Harga terendah",
+    "price_high": "Harga tertinggi",
+    "name": "Nama A–Z",
+    "code": "Kode",
+    "add": "Tambah ke keranjang",
+    "product": "Nama Produk",
+    "price": "Harga (Rp)",
+    "link": "Tautan",
+    "export": "Export Excel",
+    "export_error": "Gagal membuat file Excel. Coba lagi.",
+    "disclaimer": "Harga yang tertera adalah harga grosir/distributor, bukan harga eceran untuk pembeli perorangan. Harga dapat berubah sewaktu-waktu.",
+    "empty": "Produk tidak ditemukan."
   }
 }

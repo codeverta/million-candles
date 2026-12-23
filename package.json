@@ -24,7 +24,8 @@
     "remark": "^14.0.3",
     "remark-gfm": "^3.0.1",
     "remark-html": "^15.0.2",
-    "tailwindcss": "^4.1.0"
+    "tailwindcss": "^4.1.0",
+    "write-excel-file": "^4.1.23"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.4",
