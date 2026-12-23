@@ -1,6 +1,9 @@
 name: Build
 
-on: [pull_request]
+# Hanya setelah merge ke main; tidak jalan di PR atau push branch lain.
+on:
+  push:
+    branches: [main]
 
 jobs:
   build:
