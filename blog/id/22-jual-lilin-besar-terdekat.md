@@ -56,7 +56,7 @@ Pakai filter lokasi kota Anda. Lilin besar cukup berat, jadi cek ongkos kirim se
 2. Terima harga, ongkos kirim, dan perkiraan lama produksi.
 3. Transfer, lalu lilin dikemas di kardus dan dikirim.
 
-Tidak ada minimum order. Pembeli di sekitar Jogja bisa mengambil sendiri di Jalan Kaliurang KM 9, Sleman. Selengkapnya di [cara pesan](/cara-order).
+Tidak ada minimum order. Pembeli di sekitar Jogja bisa mengambil sendiri di Jalan Kaliurang KM 9.5, Sleman. Selengkapnya di [cara pesan](/cara-order).
 
 ## Cek Toko Lilin Menurut Kota
 

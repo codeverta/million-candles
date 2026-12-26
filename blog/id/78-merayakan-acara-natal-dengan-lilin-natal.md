@@ -34,7 +34,7 @@ Lilin Adven dinyalakan satu per satu pada empat hari Minggu sebelum Natal. Warna
 - **Marketplace:** pakai filter lokasi, dan cek perkiraan tiba sebelum 24 Desember.
 - **Pabrik lilin:** jumlah banyak dengan ukuran dan warna yang sama.
 
-Million Candles, pabrik lilin stearin di Sleman, Yogyakarta, mengirim ke seluruh Indonesia tanpa minimum order. Pembeli di sekitar Jogja dan Solo bisa mengambil di Jalan Kaliurang KM 9.
+Million Candles, pabrik lilin stearin di Sleman, Yogyakarta, mengirim ke seluruh Indonesia tanpa minimum order. Pembeli di sekitar Jogja dan Solo bisa mengambil di Jalan Kaliurang KM 9.5.
 
 ## Berapa Lilin yang Dibutuhkan Gereja?
 

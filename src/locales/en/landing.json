@@ -8,7 +8,7 @@
     "label_title": "Million Candles",
     "label_subtitle": "Stearin candles, made in Indonesia",
     "label_rows": {
-      "made": ["Made at", "Jalan Kaliurang KM 9, Sleman"],
+      "made": ["Made at", "Jalan Kaliurang KM 9.5, Sleman"],
       "since": ["Since", "2007"],
       "capacity": ["Capacity", "2,000–5,000 candles a day"],
       "variants": ["Range", "100+ sizes and colours"],
@@ -124,7 +124,7 @@
   "city_block": {
     "title": "Buy straight from the factory for {{city}}",
     "text": "Million Candles is a stearin candle factory in Sleman, Yogyakarta, since 2007. We ship to {{city}} and all of Indonesia, with no minimum order and custom colours, sizes, and labels.",
-    "text_local": "Million Candles is a stearin candle factory at Jalan Kaliurang KM 9, Sleman, since 2007. Buyers in {{city}} can pick up at the factory or have it delivered, with no minimum order.",
+    "text_local": "Million Candles is a stearin candle factory at Jalan Kaliurang KM 9.5, Sleman, since 2007. Buyers in {{city}} can pick up at the factory or have it delivered, with no minimum order.",
     "products": "Most ordered",
     "cta": "Ask for prices and shipping to {{city}}",
     "cta_local": "Ask for prices and stock on WhatsApp",

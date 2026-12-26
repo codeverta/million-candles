@@ -1,6 +1,6 @@
 // Data terstruktur bersama (schema.org). Hanya fakta yang sudah dikonfirmasi
 // pemilik usaha: alamat, WhatsApp, berdiri 2007, melayani seluruh Indonesia.
-// Jam buka sengaja tidak dicantumkan karena belum dikonfirmasi.
+// Alamat, titik peta, dan jam buka mengikuti profil Google Maps usaha.
 import { WHATSAPP_NUMBER } from "../site";
 import { SITE_URL } from "../i18n";
 
@@ -22,16 +22,32 @@ export function organizationSchema(name: string) {
     foundingDate: "2007",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Jalan Kaliurang KM 9",
+      streetAddress: "Jalan Kaliurang KM 9.5, Gondangan, Sardonoharjo, Ngaglik",
       addressLocality: "Sleman",
       addressRegion: "Daerah Istimewa Yogyakarta",
+      postalCode: "55581",
       addressCountry: "ID",
     },
-    // Dari titik Google Maps "Million Candle - Produsen Lilin Batang" di /address.
+    // Titik pin usaha di Google Maps (hasMap), bukan titik tengah peta.
     geo: {
       "@type": "GeoCoordinates",
-      latitude: -7.724859,
-      longitude: 110.395705,
+      latitude: -7.7248921,
+      longitude: 110.3979528,
+    },
+    // Sama dengan jam di Google Maps dan teks di /address.
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+      ],
+      opens: "09:00",
+      closes: "17:00",
     },
     areaServed: { "@type": "Country", name: "Indonesia" },
     // Profil yang terverifikasi milik usaha ini. Akun media sosial di site.ts

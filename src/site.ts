@@ -17,7 +17,7 @@ export function orderMessage(name: string, code: string, qty: number): string {
 }
 
 export const ADDRESS_LINE =
-  "Jalan Kaliurang KM 9, Sleman, Yogyakarta, Indonesia";
+  "Jalan Kaliurang KM 9.5, Gondangan, Sardonoharjo, Ngaglik, Sleman, Yogyakarta 55581, Indonesia";
 
 export const SOCIAL = {
   instagram: "https://instagram.com/souvenirlilin.id",

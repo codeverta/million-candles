@@ -7,7 +7,7 @@ desc: "Million Candles adalah pabrik lilin stearin di Sleman, Yogyakarta, sejak 
 tags: "million candles, pabrik lilin jogja, produk lilin lokal"
 ---
 
-Million Candles adalah pabrik lilin di Jalan Kaliurang KM 9, Sleman, Yogyakarta. Pabrik ini membuat lilin stearin sejak 2007, dan souvenirlilin.id adalah situs resminya.
+Million Candles adalah pabrik lilin di Jalan Kaliurang KM 9.5, Sleman, Yogyakarta. Pabrik ini membuat lilin stearin sejak 2007, dan souvenirlilin.id adalah situs resminya.
 
 ## Apa yang Dibuat Million Candles?
 
@@ -31,7 +31,7 @@ Pesan lewat WhatsApp dengan menyebut jenis, jumlah, dan kota tujuan. Tidak ada m
 
 ### Di mana alamat Million Candles?
 
-Jalan Kaliurang KM 9, Sleman, Yogyakarta. Hubungi lewat WhatsApp sebelum datang supaya pesanan bisa disiapkan.
+Jalan Kaliurang KM 9.5, Sleman, Yogyakarta. Hubungi lewat WhatsApp sebelum datang supaya pesanan bisa disiapkan.
 
 ### Apa bahan lilinnya?
 

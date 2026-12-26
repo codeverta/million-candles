@@ -4,12 +4,12 @@ date: "2025-05-15"
 updated: "2026-12-26"
 city: "Yogyakarta"
 image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
-desc: "Cari toko lilin di Jogja? Beli langsung di pabrik lilin Jalan Kaliurang KM 9, atau cek pasar, toko rohani, dan tempat jual lilin aromaterapi di Yogyakarta."
+desc: "Cari toko lilin di Jogja? Beli langsung di pabrik lilin Jalan Kaliurang KM 9.5, atau cek pasar, toko rohani, dan tempat jual lilin aromaterapi di Yogyakarta."
 tags: "toko lilin jogja, jual lilin jogja, pabrik lilin jogja, lilin aromaterapi jogja, toko lilin terdekat"
 toc: true
 ---
 
-Di Jogja Anda bisa membeli lilin langsung dari pabriknya. Million Candles membuat lilin stearin di Jalan Kaliurang KM 9, Sleman, sejak 2007. Untuk kebutuhan lain, ada pasar tradisional, toko rohani, minimarket, dan toko dekorasi. Berikut cara memilihnya.
+Di Jogja Anda bisa membeli lilin langsung dari pabriknya. Million Candles membuat lilin stearin di Jalan Kaliurang KM 9.5, Sleman, sejak 2007. Untuk kebutuhan lain, ada pasar tradisional, toko rohani, minimarket, dan toko dekorasi. Berikut cara memilihnya.
 
 ## Ringkasan: Beli Lilin di Mana di Jogja?
 
@@ -23,7 +23,7 @@ Di Jogja Anda bisa membeli lilin langsung dari pabriknya. Million Candles membua
 
 ## 1. Pabrik Lilin Million Candles, Sleman
 
-**Alamat:** Jalan Kaliurang KM 9, Sleman, Yogyakarta ([lihat peta](/address))
+**Alamat:** Jalan Kaliurang KM 9.5, Sleman, Yogyakarta ([lihat peta](/address))
 
 Pembeli di Jogja bisa mengambil pesanan langsung di pabrik atau minta dikirim. Tidak ada minimum order. Kirim pesan WhatsApp dulu supaya stok dan ukuran yang Anda cari bisa dipastikan.
 
@@ -75,7 +75,7 @@ Untuk pernikahan, hotel, atau oleh-oleh, tentukan tiga hal sebelum menghubungi t
 
 ### Di mana pabrik lilin terdekat di Jogja?
 
-Pabrik Million Candles ada di Jalan Kaliurang KM 9, Sleman. Peta lokasinya ada di halaman alamat, dan pesanan bisa diambil sendiri setelah dikonfirmasi lewat WhatsApp.
+Pabrik Million Candles ada di Jalan Kaliurang KM 9.5, Sleman. Peta lokasinya ada di halaman alamat, dan pesanan bisa diambil sendiri setelah dikonfirmasi lewat WhatsApp.
 
 ### Bisa beli lilin sedikit langsung di pabrik?
 

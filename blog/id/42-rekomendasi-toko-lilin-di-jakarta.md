@@ -92,7 +92,7 @@ Toko dekorasi rumah di mal memudahkan Anda mencium aromanya langsung. Marketplac
 
 ### Apakah Million Candles punya toko di Jakarta?
 
-Tidak. Pabrik kami ada di Jalan Kaliurang KM 9, Sleman, Yogyakarta. Pesanan dari Jakarta dilayani lewat WhatsApp dan dikirim dengan ekspedisi.
+Tidak. Pabrik kami ada di Jalan Kaliurang KM 9.5, Sleman, Yogyakarta. Pesanan dari Jakarta dilayani lewat WhatsApp dan dikirim dengan ekspedisi.
 
 ### Berapa ongkos kirim lilin ke Jakarta?
 

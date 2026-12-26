@@ -29,23 +29,22 @@ test("beranda: entitas Organization + LocalBusiness lengkap dengan fakta yang di
     types(org).includes("Organization") && types(org).includes("LocalBusiness"),
     types(org).join()
   );
-  assert.match(org.address.streetAddress, /Kaliurang KM 9/);
+  assert.match(org.address.streetAddress, /Kaliurang KM 9\.5/);
+  assert.equal(org.address.postalCode, "55581");
   assert.equal(org.address.addressLocality, "Sleman");
   assert.equal(org.address.addressCountry, "ID");
   assert.equal(org.telephone, "+6281578956156");
   assert.equal(org.foundingDate, "2007");
   assert.equal(org.areaServed?.name, "Indonesia");
-  assert.ok(org.geo?.latitude && org.geo?.longitude, "koordinat");
+  assert.equal(org.geo?.latitude, -7.7248921);
+  assert.equal(org.geo?.longitude, 110.3979528);
   assert.ok(
     org.sameAs?.some((u) => u.includes("shopee.co.id")),
     "sameAs Shopee"
   );
-  assert.equal(
-    org.openingHoursSpecification,
-    undefined,
-    "jam buka belum dikonfirmasi"
-  );
-  assert.equal(org.openingHours, undefined, "jam buka belum dikonfirmasi");
+  assert.equal(org.openingHoursSpecification.dayOfWeek.length, 7);
+  assert.equal(org.openingHoursSpecification.opens, "09:00");
+  assert.equal(org.openingHoursSpecification.closes, "17:00");
 });
 
 test("beranda tidak memuat FAQPage untuk pertanyaan yang tidak tampil di halaman", async () => {

@@ -95,4 +95,4 @@ Jika Anda memiliki pertanyaan lain, silakan hubungi kami:
 
 - **Email:** utomoteknologi@gmail.com
 - **WhatsApp:** +62 815 7895 6156
-- **Jam Kerja:** Sen–Jum, 09.00–17.00 WIB (GMT+7)
+- **Jam Kerja:** Setiap hari, 09.00–17.00 WIB (GMT+7)

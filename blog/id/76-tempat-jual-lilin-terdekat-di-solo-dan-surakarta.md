@@ -64,7 +64,7 @@ Pakai filter lokasi Surakarta. Beberapa penjual menerima pengambilan langsung.
 
 ### Pabrik lilin di Sleman
 
-Million Candles membuat lilin stearin di Jalan Kaliurang KM 9, Sleman, sejak 2007. Jaraknya masih terjangkau dari Solo, jadi pesanan bisa diambil sendiri atau dikirim. Tidak ada minimum order.
+Million Candles membuat lilin stearin di Jalan Kaliurang KM 9.5, Sleman, sejak 2007. Jaraknya masih terjangkau dari Solo, jadi pesanan bisa diambil sendiri atau dikirim. Tidak ada minimum order.
 
 - [Lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654)
 - [Lilin pilar putih 30 cm](/products/jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam)

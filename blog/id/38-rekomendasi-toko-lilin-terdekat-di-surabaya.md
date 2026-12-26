@@ -54,7 +54,7 @@ Pakai filter lokasi Surabaya supaya lilin lebih cepat sampai. Baca ukuran di des
 
 ## Jual Lilin Grosir ke Surabaya dari Pabrik
 
-Million Candles bukan toko di Surabaya. Kami pabrik lilin stearin di Jalan Kaliurang KM 9, Sleman, Yogyakarta, berdiri sejak 2007, dan mengirim ke Surabaya lewat ekspedisi. Tidak ada minimum order.
+Million Candles bukan toko di Surabaya. Kami pabrik lilin stearin di Jalan Kaliurang KM 9.5, Sleman, Yogyakarta, berdiri sejak 2007, dan mengirim ke Surabaya lewat ekspedisi. Tidak ada minimum order.
 
 Yang sering dipesan:
 

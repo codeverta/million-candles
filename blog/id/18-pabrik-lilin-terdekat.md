@@ -8,7 +8,7 @@ tags: "pabrik lilin, pabrik lilin terdekat, grosir lilin, supplier lilin"
 toc: true
 ---
 
-Million Candles adalah pabrik lilin di Jalan Kaliurang KM 9, Sleman, Yogyakarta. Pembeli dari Jogja, Klaten, Magelang, dan Solo bisa mengambil pesanan langsung di pabrik. Untuk kota lain, pesanan dikirim lewat ekspedisi ke seluruh Indonesia.
+Million Candles adalah pabrik lilin di Jalan Kaliurang KM 9.5, Sleman, Yogyakarta. Pembeli dari Jogja, Klaten, Magelang, dan Solo bisa mengambil pesanan langsung di pabrik. Untuk kota lain, pesanan dikirim lewat ekspedisi ke seluruh Indonesia.
 
 ![Lilin pilar ibadah buatan Million Candles](/images/blog/lilin-pilar-ibadah.webp)
 
@@ -56,7 +56,7 @@ Bahan baku dilelehkan, diberi warna, lalu dituang ke cetakan yang sudah dipasang
 
 ### Di mana pabrik lilin terdekat di Jogja?
 
-Million Candles berada di Jalan Kaliurang KM 9, Sleman. Hubungi lewat WhatsApp sebelum datang.
+Million Candles berada di Jalan Kaliurang KM 9.5, Sleman. Hubungi lewat WhatsApp sebelum datang.
 
 ### Apakah bisa beli langsung di pabrik lilin?
 

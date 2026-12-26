@@ -31,7 +31,7 @@ Pakai filter lokasi Magelang supaya lebih cepat sampai.
 
 ### Pabrik Million Candles, Sleman
 
-Million Candles membuat lilin stearin di Jalan Kaliurang KM 9, Sleman, sejak 2007. Tidak ada minimum order. Pesanan bisa diambil di pabrik atau dikirim ke Magelang.
+Million Candles membuat lilin stearin di Jalan Kaliurang KM 9.5, Sleman, sejak 2007. Tidak ada minimum order. Pesanan bisa diambil di pabrik atau dikirim ke Magelang.
 
 ## Pilihan Lilin Menurut Kebutuhan
 
@@ -57,7 +57,7 @@ Rombongan yang datang ke Borobudur saat Waisak sering membutuhkan lilin dalam ju
 
 ### Di mana pabrik lilin terdekat dari Magelang?
 
-Million Candles di Jalan Kaliurang KM 9, Sleman, Yogyakarta. Hubungi lewat WhatsApp sebelum datang supaya pesanan sudah siap.
+Million Candles di Jalan Kaliurang KM 9.5, Sleman, Yogyakarta. Hubungi lewat WhatsApp sebelum datang supaya pesanan sudah siap.
 
 ### Bisa pesan lilin custom dari Magelang?
 

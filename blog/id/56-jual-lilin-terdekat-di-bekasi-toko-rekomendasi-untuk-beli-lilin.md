@@ -74,7 +74,7 @@ Toko perlengkapan sembahyang adalah pilihan pertama. Lilin merah 20 cm juga ters
 
 ### Apakah Million Candles punya toko di Bekasi?
 
-Tidak. Pabriknya di Jalan Kaliurang KM 9, Sleman, Yogyakarta. Pesanan dari Bekasi dikirim lewat ekspedisi.
+Tidak. Pabriknya di Jalan Kaliurang KM 9.5, Sleman, Yogyakarta. Pesanan dari Bekasi dikirim lewat ekspedisi.
 
 ### Bisa beli lilin satuan?
 
