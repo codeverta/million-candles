@@ -104,7 +104,8 @@ const PrintOrder = () => {
               Menjual Berbagai Lilin Hias dan Aromaterapi
             </p>
             <p className="text-xs">
-              Gg Melati 08E, Jl Kaliurang Km 9.3, Sleman - Yogyakarta 55581
+              Jl. Kaliurang Km 9.5, Gondangan, Sardonoharjo, Ngaglik, Sleman,
+              Yogyakarta 55581
             </p>
             <p className="text-xs">Telp. 081578956156</p>
           </div>

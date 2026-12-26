@@ -164,7 +164,7 @@ export default function Hero() {
               {t("menu.address")}
             </span>
             <span className="text-sm font-medium">
-              Jalan Kaliurang KM 9, Sleman, Yogyakarta, Indonesia
+              Jalan Kaliurang KM 9.5, Sleman, Yogyakarta, Indonesia
             </span>
             <motion.svg
               className="ml-2 w-5 h-5"
