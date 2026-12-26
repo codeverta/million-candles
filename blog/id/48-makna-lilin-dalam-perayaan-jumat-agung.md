@@ -1,8 +1,9 @@
 ---
-title: "Makna Lilin dalam Perayaan Jumat Agung dan Paskah 2025"
+title: "Makna Lilin dalam Perayaan Jumat Agung dan Paskah"
 date: "2025-04-18"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin Gelas Ungu/1.webp"
-desc: "Temukan cara membuat Reed diffuser sendiri di rumah dengan bahan alami. Panduan lengkap, mudah, dan hemat untuk mengharumkan ruangan secara alami."
+desc: "Makna lilin pada Jumat Agung dan Paskah: simbol pengorbanan, terang kebangkitan, dan lilin Paskah di malam Vigili, serta lilin yang cocok untuk gereja."
 tags: "jumat agung, jual lilin paskah, toko lilin terdekat, lilin paskah"
 ---
 

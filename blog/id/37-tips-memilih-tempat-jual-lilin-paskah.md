@@ -1,6 +1,7 @@
 ---
 title: "10+ Tips Memilih Tempat Jual Lilin Paskah Terdekat Berkualitas & Terpercaya"
 date: "2025-04-8"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin Kristal Merah Sedang /3.webp"
 desc: "Temukan tempat jual lilin Paskah terdekat dengan kualitas terbaik. Dapatkan lilin Paskah eksklusif dari Million Candles di www.souvenirlilin.id. Baca tipsnya di sini!"
 tags: "lilin aromaterapi terdekat, jual lilin, toko lilin terdekat"
@@ -116,13 +117,6 @@ Acara gereja besar membutuhkan koordinasi. Pesanlah lebih awal untuk menghindari
 
 ---
 
-## **Testimoni Pelanggan Tentang Lilin Paskah dari Million Candles**
-
-> “Lilin Paskah dari Million Candles luar biasa. Aromanya lembut, nyalanya stabil, dan desainnya cantik!” – _Bu Maria, Jakarta_  
-> “Sudah 3 tahun gereja kami pesan di sini. Pelayanan cepat dan hasil selalu memuaskan.” – _Pak Yohanes, Surabaya_
-
----
-
 ## FAQ (Pertanyaan Umum Seputar Lilin Paskah)
 
 ### Apakah bisa pesan lilin Paskah custom?
@@ -143,7 +137,7 @@ Ya, tersedia harga khusus untuk pemesanan dalam jumlah besar.
 
 ### Lilin terbuat dari apa?
 
-Mayoritas menggunakan parafin berkualitas tinggi dan ada juga pilihan lilin lebah (beeswax).
+Lilin Million Candles dibuat dari stearin.
 
 ### Apa keunggulan membeli dari Million Candles?
 

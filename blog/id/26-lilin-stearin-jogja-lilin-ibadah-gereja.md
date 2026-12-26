@@ -1,8 +1,9 @@
 ---
-title: "Jual Lilin Stearin, Lilin Ibadah Gereja, & Lilin Imlek Stiker Yesus: Pilihan Tepat untuk Kebutuhan Anda"
+title: "Jual Lilin Stearin untuk Ibadah Gereja dan Imlek di Jogja"
 date: "2025-02-23"
+updated: "2026-12-26"
 image: "/Million-Candles/TL Putih Tumpul/4.webp"
-desc: "Kerajinan lilin hias adalah seni membuat lilin dengan desain dan dekorasi yang indah untuk keperluan estetika. Berbeda dengan lilin biasa yang hanya digunakan sebagai sumber cahaya, lilin hias memiliki nilai seni tinggi dan sering dijadikan sebagai dekorasi rumah, hadiah, atau bahkan souvenir pada acara-acara khusus seperti pernikahan dan ulang tahun."
+desc: "Lilin stearin untuk ibadah gereja dan Imlek: kelebihan bahannya, ukuran yang tersedia, dan cara memesan dari pabrik lilin di Sleman, Yogyakarta."
 tags: "Lilin Aromaterapi, Meningkatkan Kualitas Tidur, Aroma Lavender, Chamomile, Vanilla, Kesehatan Fisik dan Mental"
 ---
 
@@ -53,3 +54,5 @@ Lilin ini sering digunakan dalam altar rumah saat perayaan Imlek sebagai bentuk 
 Lilin stearin, lilin ibadah gereja, dan lilin Imlek stiker Yesus adalah pilihan ideal untuk kebutuhan khusus Anda. Setiap lilin memiliki makna dan keunggulannya sendiri, baik untuk ibadah, tradisi, maupun dekorasi. Untuk mendapatkan produk terbaik, pilihlah toko atau pabrik lilin terpercaya yang menyediakan berbagai pilihan dengan kualitas unggul.
 
 **Temukan lilin yang Anda butuhkan dan tambahkan makna lebih dalam pada setiap momen spesial Anda!**
+
+Contoh lilin stearin dari pabrik kami: [lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654), [lilin pilar putih 30 cm](/products/jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam), dan [lilin merah 20 cm](/products/lilin-kristal-marbel-warna-merah-tinggi-20cm-diameter-2-3cm-29457175701).

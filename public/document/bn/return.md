@@ -75,7 +75,7 @@ Questions? Reach out anytime:
 
 - **Email:** support@yourcandleshop.com
 - **Phone:** +62 815 7895 6156
-- **Business hours:** Mon–Fri, 9 AM–5 PM (WIB, GMT+7)
+- **Business hours:** Daily, 9 AM–5 PM (WIB, GMT+7)
 
 ---
 

@@ -8,7 +8,7 @@
     "label_title": "Million Candles",
     "label_subtitle": "Lilin stearin, dibuat di Indonesia",
     "label_rows": {
-      "made": ["Dibuat di", "Jalan Kaliurang KM 9, Sleman"],
+      "made": ["Dibuat di", "Jalan Kaliurang KM 9.5, Sleman"],
       "since": ["Sejak", "2007"],
       "capacity": ["Kapasitas", "2.000–5.000 lilin per hari"],
       "variants": ["Varian", "100+ ukuran dan warna"],
@@ -124,7 +124,7 @@
   "city_block": {
     "title": "Beli langsung dari pabrik untuk {{city}}",
     "text": "Million Candles adalah pabrik lilin stearin di Sleman, Yogyakarta, sejak 2007. Kami mengirim ke {{city}} dan seluruh Indonesia, tanpa minimum order, dan bisa custom warna, ukuran, serta label.",
-    "text_local": "Million Candles adalah pabrik lilin stearin di Jalan Kaliurang KM 9, Sleman, sejak 2007. Pembeli di {{city}} bisa mengambil langsung di pabrik atau minta dikirim, tanpa minimum order.",
+    "text_local": "Million Candles adalah pabrik lilin stearin di Jalan Kaliurang KM 9.5, Sleman, sejak 2007. Pembeli di {{city}} bisa mengambil langsung di pabrik atau minta dikirim, tanpa minimum order.",
     "products": "Yang paling sering dipesan",
     "cta": "Tanya harga dan ongkir ke {{city}}",
     "cta_local": "Tanya harga dan stok via WhatsApp",

@@ -108,3 +108,28 @@ test("_redirects memenuhi batas Cloudflare (≤1024 karakter per baris, ≤2000 
   ).length;
   assert.ok(statics <= 2000, `${statics} aturan statis`);
 });
+
+test("artikel kota yang digabung dialihkan 301 ke artikel tujuan yang 200", async () => {
+  const merged = {
+    "/posts/80-jual-lilin-terdekat-di-surabaya":
+      "/posts/38-rekomendasi-toko-lilin-terdekat-di-surabaya",
+    "/posts/63-rekomendasi-toko-lilin-terdekat-di-surabaya":
+      "/posts/106-toko-lilin-di-bali",
+    "/posts/35-rekomendasi-toko-lilin-aromaterapi-di-jakarta":
+      "/posts/42-rekomendasi-toko-lilin-di-jakarta",
+    "/posts/36-toko-lilin-aromaterapi-terdekat-di-jakarta":
+      "/posts/42-rekomendasi-toko-lilin-di-jakarta",
+    "/posts/29-jual-lilin-jogja-termurah":
+      "/posts/75-tempat-jual-lilin-terdekat-di-jogja-yang-wajib-kamu-kunjungi",
+    "/posts/34-panduan-terlengkap-menemukan-toko-lilin-terdekat-dan-lilin-aromaterapi-jogja":
+      "/posts/75-tempat-jual-lilin-terdekat-di-jogja-yang-wajib-kamu-kunjungi",
+    "/posts/50-tempat-jual-lilin-aromaterapi-di-jogja-dari-wewangian-menenangkan-hingga-dekorasi-unik":
+      "/posts/75-tempat-jual-lilin-terdekat-di-jogja-yang-wajib-kamu-kunjungi",
+  };
+  for (const [from, to] of Object.entries(merged)) {
+    const res = await get(site.base, from);
+    assert.equal(res.status, 301, from);
+    assert.equal(new URL(res.headers.get("location"), site.base).pathname, to);
+    assert.equal((await get(site.base, to)).status, 200, to);
+  }
+});

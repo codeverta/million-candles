@@ -4,7 +4,7 @@
 // dengan minimal MIN_POSTS_PER_TAG artikel (lihat lib/blog).
 import Site from "../../../../layouts/Site.astro";
 import { LOCALES, langParam, langTag, localizedPath, type Locale } from "../../../../i18n";
-import { getTagPages, tagSlug, type Post } from "../../../../lib/blog";
+import { getTagPages, isIndexable, MIN_POSTS_PER_TAG, tagSlug, type Post } from "../../../../lib/blog";
 
 export async function getStaticPaths() {
   const paths = [];
@@ -18,6 +18,8 @@ export async function getStaticPaths() {
 
 const { locale, tag, posts } = Astro.props as { locale: Locale; tag: string; posts: Post[] };
 const slug = tagSlug(tag);
+// Halaman tag yang isinya hampir semua artikel noindex ikut noindex.
+const noindex = posts.filter(isIndexable).length < MIN_POSTS_PER_TAG;
 
 const dateFmt = new Intl.DateTimeFormat(langTag(locale), { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 const fmt = (d: string) => {
@@ -36,6 +38,7 @@ const description = `${tag}: ${posts
   title={`${tag} | Blog | Million Candles`}
   description={description}
   availableLocales={[locale]}
+  noindex={noindex}
 >
   <div class="min-h-screen bg-wax pb-12">
     <div class="mx-auto max-w-5xl px-4 pt-4 sm:px-6 lg:px-8">

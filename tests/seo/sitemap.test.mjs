@@ -34,7 +34,8 @@ const same = (a, b) =>
   decodeURI(a).normalize("NFC") === decodeURI(b).normalize("NFC");
 
 test("sitemap berisi URL unik di domain apex", () => {
-  assert.ok(entries.length > 1000, `${entries.length} URL`);
+  // Turun dari 1.200-an setelah artikel asing tanpa pembaca diberi noindex.
+  assert.ok(entries.length > 650, `${entries.length} URL`);
   const locs = entries.map((e) => decodeURI(e.loc).normalize("NFC"));
   assert.equal(new Set(locs).size, locs.length, "ada URL ganda");
   for (const e of entries) assert.ok(e.loc.startsWith(`${ORIGIN}/`), e.loc);

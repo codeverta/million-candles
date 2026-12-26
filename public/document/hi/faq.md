@@ -95,4 +95,4 @@ If you have any other questions, please reach out:
 
 - **Email:** utomoteknologi@gmail.com
 - **WhatsApp:** +62 815 7895 6156
-- **Business hours:** Mon–Fri, 9 AM–5 PM (WIB, GMT+7)
+- **Business hours:** Daily, 9 AM–5 PM (WIB, GMT+7)

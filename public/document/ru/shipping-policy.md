@@ -95,7 +95,7 @@ Thank you for shopping with us! We strive to deliver your candles safely, prompt
 
 - **Email:** support@yourcandleshop.com
 - **Phone (WhatsApp):** +62 815 7895 6156
-- **Business hours:** Mon–Fri, 9 AM–5 PM (WIB, GMT+7)
+- **Business hours:** Daily, 9 AM–5 PM (WIB, GMT+7)
 
 ---
 

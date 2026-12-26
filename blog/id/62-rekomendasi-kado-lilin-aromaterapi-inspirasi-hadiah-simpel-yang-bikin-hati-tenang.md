@@ -1,6 +1,7 @@
 ---
 title: "Ide Kado Lilin Aromaterapi: 17 Inspirasi Hadiah Simpel yang Bikin Hati Tenang"
 date: "2025-04-27"
+updated: "2026-12-26"
 image: "/images/blog/lilin-aromaterapi.webp"
 desc: "kini jadi pilihan populer! Temukan 17 inspirasi hadiah lilin aromaterapi yang simpel tapi penuh makna di artikel ini."
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
@@ -70,6 +71,12 @@ Berikut ini 17 ide kado lilin aromaterapi yang bisa jadi inspirasi untuk berbaga
 - Gift box lilin untuk Hari Ibu
 - Box lilin premium dengan teh organik
 - Paket lilin aromaterapi + diffuser
+
+---
+
+## **Pilihan Lilin untuk Kado**
+
+Million Candles membuat [lilin gelas](/products/lilin-gelas), [lilin kristal Memories](/products/memories-sharp-candle), dan [lilin kristal 11 cm](/products/big-small-candle). Warna, ukuran, dan label bisa disesuaikan. Tanyakan pilihannya lewat WhatsApp.
 
 ---
 

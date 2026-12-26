@@ -1,6 +1,7 @@
 ---
 title: "Arti Lilin Merah di Kuburan dan Makam: Makna, Sejarah, dan Perspektif Islam"
 date: "2026-09-23"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin Gelas Ungu/3.webp"
 desc: "Arti lilin merah di kuburan dan makam: makna simbolik, latar budaya, sejarah, hingga perspektif Islam tentang kenapa orang meninggal dikasih lilin."
 tags: "lilin merah, lilin kuburan, lilin makam, arti lilin, lilin orang meninggal"
@@ -67,6 +68,16 @@ Namun, kembali lagi, makna ini bersifat sosial dan budaya, bukan ajaran agama un
 ## Perbedaan Pandangan Masyarakat
 
 Tidak semua orang sepakat mengenai **arti lilin merah di kuburan**. Ada yang menganggapnya wajar sebagai bagian dari tradisi, ada pula yang menolaknya karena dianggap tidak sesuai dengan ajaran agama. Perbedaan pandangan ini wajar dan sebaiknya disikapi dengan saling menghormati.
+
+## Lilin Merah Beli di Mana?
+
+Lilin merah biasanya tersedia di toko perlengkapan sembahyang, terutama menjelang Imlek dan Cheng Beng. Di Jakarta, coba kawasan Glodok. Untuk jumlah banyak, bisa dipesan dari pabrik Million Candles di Sleman, Yogyakarta:
+
+- [Lilin merah 20 cm, diameter 2,3 cm](/products/lilin-kristal-marbel-warna-merah-tinggi-20cm-diameter-2-3cm-29457175701)
+- [Lilin merah pilar diameter 5 cm](/products/red-christmas-candle)
+- [Lilin marbel merah 13 cm](/products/lilin-marbel-merah-sedang-souvenir-tinggi-13cm-diameter-6-5cm-26074231766)
+
+Pesanan dikirim ke seluruh Indonesia tanpa minimum order.
 
 ## Kesimpulan
 

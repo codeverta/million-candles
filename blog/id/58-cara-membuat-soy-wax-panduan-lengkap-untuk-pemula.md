@@ -1,6 +1,7 @@
 ---
 title: "Soy Wax Adalah? Pengertian, Keunggulan, dan Cara Membuat Lilinnya"
 date: "2025-04-21"
+updated: "2026-12-26"
 image: "/images/blog/lilin-aromaterapi.webp"
 desc: "Soy wax adalah lilin alami dari minyak kedelai yang dihidrogenasi hingga padat. Kenali keunggulannya dibanding parafin, alat dan bahannya, serta cara membuat lilin soy wax di rumah."
 tags: "jual lilin aromaterapi, aromaterapi terdekat, jual lilin besar terdekat"
@@ -85,6 +86,12 @@ Pasang sumbu di tengah wadah lilin menggunakan lem sumbu. Tuangkan wax perlahan,
 ### Pendinginan dan Finishing
 
 Biarkan lilin mengeras minimal 24 jam pada suhu ruangan. Setelah itu, potong sumbu hingga sepanjang 0.5–1 cm dari permukaan lilin.
+
+---
+
+## Sumbu dan Gelas untuk Membuat Lilin
+
+Membuat lilin sendiri? Pabrik Million Candles menjual [benang sumbu lilin katun](/products/cotton-candle-wick-thread) dan [gelas kaca lilin](/products/gelas-kaca-lilin-candle-jar). Cara memilih ukuran sumbunya ada di [panduan sumbu lilin](/posts/87-jenis-jenis-sumbu-lilin).
 
 ---
 

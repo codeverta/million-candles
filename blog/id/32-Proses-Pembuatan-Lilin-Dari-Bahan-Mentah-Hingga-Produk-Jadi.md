@@ -1,6 +1,7 @@
 ---
 title: "Proses Pembuatan Lilin: Dari Bahan Mentah Hingga Produk Jadi"
 date: "2025-04-1"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin MT/IMG_9642.webp"
 desc: "Lilin adalah salah satu produk yang telah digunakan selama berabad-abad sebagai sumber pencahayaan, dekorasi, dan aromaterapi. Proses pembuatannya melibatkan berbagai tahapan, mulai dari pemilihan bahan hingga finishing akhir. Artikel ini akan mengulas secara lengkap bagaimana lilin dibuat, baik secara tradisional maupun dengan teknik modern. "
 tags: "proses pembuatan liln, Toko Lilin Terdekat"
@@ -57,6 +58,10 @@ Setelah lilin mengeras, sumbu dipotong dengan panjang yang sesuai. Permukaan lil
 - **Jangan memanaskan lilin terlalu panas** agar tidak terbakar.
 - **Gunakan sumbu yang sesuai dengan ukuran lilin** agar pembakaran optimal.
 - **Tuangkan lilin dalam suhu yang tepat** untuk menghindari retakan.
+
+## Sumbu dan Gelas untuk Membuat Lilin
+
+Membuat lilin sendiri? Pabrik Million Candles menjual [benang sumbu lilin katun](/products/cotton-candle-wick-thread) dan [gelas kaca lilin](/products/gelas-kaca-lilin-candle-jar). Cara memilih ukuran sumbunya ada di [panduan sumbu lilin](/posts/87-jenis-jenis-sumbu-lilin).
 
 ## **Kesimpulan**
 

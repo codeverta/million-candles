@@ -3,6 +3,7 @@ import { remark } from "remark";
 import html from "remark-html";
 import gfm from "remark-gfm";
 import { isLocale, LOCALES, type Locale } from "../../i18n";
+import foreignIndex from "./foreign-posts-index.json";
 import {
   addIdsToHeadings,
   extractHeadings,
@@ -65,7 +66,35 @@ export async function getPosts(locale: Locale): Promise<Post[]> {
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
-/** Bahasa yang punya artikel dengan slug ini, untuk hreflang. */
+const keptForeign = new Set(foreignIndex.keep.map((k) => k.normalize("NFC")));
+
+/**
+ * Apakah artikel ini boleh diindeks. Artikel Indonesia selalu boleh. Artikel
+ * bahasa asing yang terbit sampai tanggal audit hanya boleh kalau ada di
+ * foreign-posts-index.json; yang terbit sesudahnya boleh.
+ */
+export function isIndexable(post: Post): boolean {
+  if (post.locale === "id") return true;
+  if (keptForeign.has(`${post.locale}/${post.slug}`.normalize("NFC")))
+    return true;
+  const date = new Date(post.date);
+  return (
+    !Number.isNaN(date.getTime()) &&
+    date > new Date(`${foreignIndex.auditedAt}T23:59:59Z`)
+  );
+}
+
+/** Seperti localesForSlug, tapi hanya yang boleh diindeks, untuk hreflang. */
+export async function indexedLocalesForSlug(slug: string): Promise<Locale[]> {
+  const found = new Set(
+    (await getAllPosts())
+      .filter((p) => p.slug === slug && isIndexable(p))
+      .map((p) => p.locale)
+  );
+  return LOCALES.filter((l) => found.has(l));
+}
+
+/** Bahasa yang punya artikel dengan slug ini, untuk menu bahasa. */
 export async function localesForSlug(slug: string): Promise<Locale[]> {
   const found = new Set(
     (await getAllPosts()).filter((p) => p.slug === slug).map((p) => p.locale)

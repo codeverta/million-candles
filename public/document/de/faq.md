@@ -95,4 +95,4 @@ Wenn Sie weitere Fragen haben, wenden Sie sich bitte an uns:
 
 - **E-Mail:** utomoteknologi@gmail.com
 - **WhatsApp:** +62 815 7895 6156
-- **Geschäftszeiten:** Mo–Fr, 9:00–17:00 Uhr (WIB, GMT+7)
+- **Geschäftszeiten:** Täglich, 9:00–17:00 Uhr (WIB, GMT+7)
