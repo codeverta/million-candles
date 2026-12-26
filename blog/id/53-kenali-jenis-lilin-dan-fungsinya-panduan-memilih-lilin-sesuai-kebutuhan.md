@@ -1,6 +1,7 @@
 ---
 title: "Jenis-Jenis Lilin dan Fungsinya: Bahan, Bentuk, hingga Sumbu"
 date: "2025-04-21"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin MK/1.webp"
 desc: "Macam-macam lilin berdasarkan bahan (parafin, soy wax, beeswax, gel, palm wax) dan bentuknya (pillar, tealight, taper, votive), beserta fungsinya dan cara memilih lilin sesuai kebutuhan."
 tags: "jenis lilin, lilin sumbu, karakteristik lilin"
@@ -83,6 +84,15 @@ Setiap bentuk lilin membawa pengalaman berbeda:
 
 - Mengandung minyak esensial.
 - Difokuskan untuk memberikan efek relaksasi, meningkatkan mood, atau membantu tidur.
+
+---
+
+## **Contoh Lilin Menurut Bentuknya**
+
+- Lilin batang: [lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654)
+- Lilin pilar: [lilin pilar putih 30 cm](/products/jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam)
+- Lilin gelas: [lilin gelas 6 x 5 cm](/products/lilin-gelas)
+- Lilin mati lampu: [lilin putih isi 10](/products/lilin-putih-mati-lampu-isi-10-batang-17cm-x-1-7cm-28507112379)
 
 ---
 

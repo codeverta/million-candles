@@ -6,6 +6,7 @@ desc: "Lilin terbuat dari wax seperti parafin, lilin lebah (beeswax), atau lilin
 tags: "lilin, pabrik lilin, sejarah lilin, jenis lilin, manfaat lilin, lilin aromaterapi, pembuatan lilin, tips lilin"
 
 date: "2024-08-28"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin Gelas Ungu/2.webp"
 ---
 
@@ -41,6 +42,15 @@ Revolusi industri membawa perubahan signifikan dalam pembuatan lilin. Pada abad 
 
 5. Lilin Stearin  
    Lilin stearin berasal dari lemak nabati atau hewan dan sering digunakan dalam pembuatan lilin yang lebih keras dan tahan lama. Lilin ini juga memiliki titik leleh yang lebih tinggi, membuatnya ideal untuk lilin pilar dan votive.
+
+### Contoh Lilin dari Pabrik
+
+Million Candles membuat lilin dari stearin. Beberapa contohnya:
+
+- Lilin batang: [lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654)
+- Lilin pilar: [lilin pilar putih 30 cm](/products/jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam)
+- Lilin gelas: [lilin gelas 6 x 5 cm](/products/lilin-gelas)
+- Lilin mati lampu: [lilin putih isi 10](/products/lilin-putih-mati-lampu-isi-10-batang-17cm-x-1-7cm-28507112379)
 
 ## Penggunaan dan Manfaat Lilin
 
@@ -117,20 +127,6 @@ Untuk membeli lilin aromaterapi yang dapat menenangkan jiwa dan menyegarkan ruan
 - **Instagram:** [souvenirlilin.id](https://www.instagram.com/souvenirlilin.id/)
 - **Shopee:** [souvenirlilin.id di Shopee](https://shopee.co.id/souvenirlilin.id)
 - **Tokopedia:** [Souvenir Lilin di Tokopedia](https://www.tokopedia.com/souvenirlilin)
-
-## **Daftar Kata Kunci Terkait**
-
-- Wax
-- Candle making
-- Scented candles
-- Candle types
-- Paraffin wax
-- Beeswax candles
-- Soy candles
-- Candle care
-- Aromatherapy candles
-- Candle history
-- Home candle making
 
 ## **Tautan Eksternal yang Relevan**
 

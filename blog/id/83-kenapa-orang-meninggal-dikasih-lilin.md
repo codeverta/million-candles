@@ -1,6 +1,7 @@
 ---
 title: "Kenapa Orang Meninggal Dikasih Lilin? Makna, Sejarah, dan Tradisinya"
 date: "2025-06-11"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin TL Merah/2.webp"
 desc: "Kenapa orang meninggal dikasih lilin? Temukan jawabannya di artikel ini yang menjelaskan makna, sejarah, dan tradisi menyalakan lilin saat orang meninggal."
 tags: "tradisi, lilin, kematian"
@@ -87,19 +88,35 @@ Mungkin muncul pertanyaan, **kenapa harus lilin, bukan lampu listrik?** Jawabann
 
 ---
 
+## Lilin yang Biasa Dipakai
+
+Lilin putih paling sering dipilih untuk doa di rumah duka. Lilin merah lebih umum dalam tradisi Tionghoa.
+
+- [Lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654), menyala sekitar 4 jam
+- [Lilin pilar putih 30 cm](/products/jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam), menyala 12 jam lebih
+- [Lilin merah 20 cm](/products/lilin-kristal-marbel-warna-merah-tinggi-20cm-diameter-2-3cm-29457175701)
+
+Jauhkan lilin dari kain dan bunga kering, dan pastikan selalu ada yang menjaga. Makna lilin merah dibahas di [arti lilin merah di kuburan](/posts/98-arti-lilin-merah-di-kuburan-makna-tradisi-kepercayaan).
+
+---
+
 ## FAQ Seputar Kenapa Orang Meninggal Dikasih Lilin
 
-**Q: Apakah menyalakan lilin hanya dilakukan di agama tertentu?**
-A: Tidak. Menyalakan lilin adalah tradisi lintas agama dan budaya. Di Kristen, Hindu, Buddha, serta kepercayaan Jawa atau Tionghoa, semua menggunakan lilin sebagai simbol doa dan penghormatan.
+### Apakah menyalakan lilin hanya dilakukan di agama tertentu?
 
-**Q: Apakah ada pantangan atau larangan dalam menyalakan lilin?**
-A: Secara umum, tidak ada pantangan khusus. Namun, beberapa tradisi lokal mungkin memiliki aturan sendiri, seperti posisi lilin atau waktu menyalakan lilin.
+Tidak. Menyalakan lilin adalah tradisi lintas agama dan budaya. Di Kristen, Hindu, Buddha, serta kepercayaan Jawa atau Tionghoa, semua menggunakan lilin sebagai simbol doa dan penghormatan.
 
-**Q: Berapa lama lilin dinyalakan saat orang meninggal?**
-A: Bervariasi. Ada yang menyalakan selama satu malam, tiga hari, tujuh hari, atau bahkan lebih, sesuai adat dan keyakinan keluarga.
+### Apakah ada pantangan atau larangan dalam menyalakan lilin?
 
-**Q: Apakah harus lilin putih?**
-A: Tidak harus putih, tetapi warna putih sering digunakan karena simbol kesucian. Beberapa budaya menggunakan warna lain, seperti merah dalam tradisi Tionghoa.
+Secara umum, tidak ada pantangan khusus. Namun, beberapa tradisi lokal mungkin memiliki aturan sendiri, seperti posisi lilin atau waktu menyalakan lilin.
+
+### Berapa lama lilin dinyalakan saat orang meninggal?
+
+Bervariasi. Ada yang menyalakan selama satu malam, tiga hari, tujuh hari, atau bahkan lebih, sesuai adat dan keyakinan keluarga.
+
+### Apakah harus lilin putih?
+
+Tidak harus putih, tetapi warna putih sering digunakan karena simbol kesucian. Beberapa budaya menggunakan warna lain, seperti merah dalam tradisi Tionghoa.
 
 ---
 

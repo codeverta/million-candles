@@ -1,6 +1,7 @@
 ---
 title: "Fragrance Oil Adalah? Ini Perbedaannya dengan Essential Oil"
 date: "2025-06-06"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin TL Putih/1.webp"
 desc: "Fragrance oil adalah minyak wewangian sintetis buatan laboratorium, sedangkan essential oil diekstrak langsung dari tanaman. Kenali perbedaannya, mana yang lebih aman, dan cara memilihnya."
 tags: "fragrance oil, essential oils, aromaterapi"
@@ -78,6 +79,10 @@ Jika Anda mencari aroma murni dan manfaat kesehatan, pilihlah essential oils. Ji
 ✅ **Sesuaikan kebutuhan.** Untuk lilin wangi yang tahan lama, fragrance oil adalah pilihan ekonomis. Untuk diffuser atau relaksasi, essential oils lebih tepat.
 
 ---
+
+### Pewangi untuk Lilin
+
+Kedua jenis minyak bisa dipakai untuk lilin, tetapi pilih yang memang ditujukan untuk lilin dan ikuti takaran penjualnya. Membuat lilin sendiri? Pabrik Million Candles menjual [benang sumbu lilin katun](/products/cotton-candle-wick-thread) dan [gelas kaca lilin](/products/gelas-kaca-lilin-candle-jar). Cara memilih ukuran sumbunya ada di [panduan sumbu lilin](/posts/87-jenis-jenis-sumbu-lilin).
 
 ### FAQ (Pertanyaan yang Sering Diajukan)
 

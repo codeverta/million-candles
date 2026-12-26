@@ -1,6 +1,7 @@
 ---
 title: "Cara Membuat Lilin Aromaterapi: Alat, Bahan, dan Langkahnya"
 date: "2025-04-8"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin Gelas Putih/1.webp"
 desc: "Alat dan bahan membuat lilin aromaterapi: lilin kedelai atau parafin, minyak esensial, sumbu, dan wadah. Ikuti langkah melelehkan, mencampur, menuang, hingga mendinginkan lilin."
 tags: "lilin aromaterapi terdekat, jual lilin semarang, toko lilin terdekat"
@@ -91,6 +92,12 @@ Gunakan sekitar 6-10% dari total lilin untuk hasil maksimal. Terlalu banyak bisa
 
 - Aduk saat suhu ideal (sekitar 65°C).
 - Pilih sumbu yang cocok dengan ukuran wadah.
+
+---
+
+## Sumbu dan Gelas untuk Membuat Lilin
+
+Membuat lilin sendiri? Pabrik Million Candles menjual [benang sumbu lilin katun](/products/cotton-candle-wick-thread) dan [gelas kaca lilin](/products/gelas-kaca-lilin-candle-jar). Cara memilih ukuran sumbunya ada di [panduan sumbu lilin](/posts/87-jenis-jenis-sumbu-lilin).
 
 ---
 

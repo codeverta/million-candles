@@ -1,6 +1,7 @@
 ---
 title: "Toko Lilin di Kalimantan: Panduan Lengkap untuk Mendapatkan Lilin Berkualitas"
 date: "2025-04-17"
+updated: "2026-12-26"
 city: "Kalimantan"
 image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 desc: "Temukan toko lilin di Kalimantan dengan pilihan lengkap untuk ibadah, dekorasi, dan souvenir. Beli lilin custom berkualitas hanya di www.souvenirlilin.id!"
@@ -88,7 +89,7 @@ Pengiriman ke Kalimantan dijamin aman menggunakan packing kayu/bubble wrap dan e
 
 ### **Harga Kompetitif dan Promo Menarik**
 
-Tersedia diskon untuk pembelian grosir atau menjelang hari raya. Harga mulai dari Rp15.000 hingga Rp250.000 tergantung model dan ukuran.
+Harga grosir tertera di halaman produk, misalnya [lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654) dan [lilin pilar 30 cm](/products/jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam). Konfirmasikan harga dan stok lewat WhatsApp.
 
 ---
 
@@ -112,17 +113,7 @@ Lilin dari lilin lebah atau soy wax harganya lebih mahal, tapi lebih ramah lingk
 
 ### **Diskon untuk Pembelian Grosir dan Event Besar**
 
-Acara gereja, komunitas, atau sekolah bisa mendapatkan diskon khusus untuk pemesanan di atas 50–100 pcs di www.souvenirlilin.id.
-
----
-
-## **Testimoni Pelanggan dari Kalimantan**
-
-Banyak pelanggan dari Kalimantan memberikan ulasan positif:
-
-> "Saya pesan lilin untuk misa Paskah di Palangkaraya, hasilnya rapi dan sangat sesuai ekspektasi!" – Ibu Maria
->
-> "Souvenir lilin pernikahan kami dari souvenirlilin.id sangat cantik dan wangi!" – Dian & Yoga, Balikpapan
+Acara gereja, komunitas, atau sekolah bisa meminta harga grosir. Sebutkan jenis dan jumlah lilinnya lewat WhatsApp.
 
 ---
 

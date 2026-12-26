@@ -1,132 +1,50 @@
 ---
-title: "Apa Itu Million Candles? Kisah, Produk, dan Keunggulan Lilin Buatan Lokal"
+title: "Apa Itu Million Candles? Pabrik Lilin di Sleman, Yogyakarta"
 date: "2025-04-20"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin Memories Putih  /1.webp"
-desc: "Kenali Million Candles—produk lilin lokal yang berkualitas tinggi. Temukan kisah, produk unggulan, dan alasan kenapa Million Candles jadi supplier lilin aromaterapi terpercaya. Kunjungi www.souvenirlilin.id sekarang!"
-tags: "million candles, produk lilin lokal, supplier lilin aromaterapi"
+desc: "Million Candles adalah pabrik lilin stearin di Sleman, Yogyakarta, sejak 2007. Kenali produk, kapasitas, pilihan custom, dan cara membeli lilinnya."
+tags: "million candles, pabrik lilin jogja, produk lilin lokal"
 ---
 
-## **Mengenal Million Candles: Awal Mula dan Visi Merek**
+Million Candles adalah pabrik lilin di Jalan Kaliurang KM 9, Sleman, Yogyakarta. Pabrik ini membuat lilin stearin sejak 2007, dan souvenirlilin.id adalah situs resminya.
 
-Million Candles bukan sekadar merek lilin biasa. Ini adalah gerakan kreatif dan penuh makna yang lahir dari keinginan untuk mengangkat **produk lilin lokal** ke tingkat yang lebih tinggi. Berbasis di Indonesia, Million Candles hadir untuk memberikan pengalaman sensorik yang menenangkan, visual yang memikat, dan nilai lokal yang kuat dalam setiap produk lilinnya.
+## Apa yang Dibuat Million Candles?
 
-Dibentuk oleh para pecinta wewangian dan seni kerajinan, Million Candles menjawab kebutuhan pasar akan lilin aromaterapi yang tidak hanya harum dan berkualitas, tetapi juga mendukung produksi lokal dan ramah lingkungan.
+- **Lilin ibadah:** [lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654) dan [lilin pilar 30 cm](/products/jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam)
+- **Lilin merah dan warna lain:** [lilin merah 20 cm](/products/lilin-kristal-marbel-warna-merah-tinggi-20cm-diameter-2-3cm-29457175701)
+- **Lilin gelas:** [lilin gelas untuk meja dan souvenir](/products/lilin-gelas)
+- **Lilin mati lampu:** [lilin putih isi 10](/products/lilin-putih-mati-lampu-isi-10-batang-17cm-x-1-7cm-28507112379)
+- **Perlengkapan membuat lilin:** [benang sumbu katun](/products/cotton-candle-wick-thread) dan [gelas kaca](/products/gelas-kaca-lilin-candle-jar)
 
----
+Semua pilihannya ada di [katalog produk](/products).
 
-## **Mengapa Nama “Million Candles”?**
+## Kapasitas dan Pesanan Custom
 
-Nama "Million Candles" terinspirasi dari harapan dan cahaya. Setiap lilin yang dibuat membawa pesan, kehangatan, dan harapan bagi pembeli maupun pembuatnya. Filosofinya sederhana: satu lilin bisa membawa ketenangan, tapi sejuta lilin bisa menerangi dunia.
+Pabrik membuat sekitar 2.000 sampai 5.000 lilin per hari. Warna, ukuran, dan label bisa disesuaikan, dan tersedia lebih dari 100 ukuran dan warna.
 
----
+## Cara Membeli
 
-## **Komitmen terhadap Produk Lokal dan Keberlanjutan**
+Pesan lewat WhatsApp dengan menyebut jenis, jumlah, dan kota tujuan. Tidak ada minimum order. Pesanan dikirim ke seluruh Indonesia atau diambil di pabrik. Untuk satuan, tersedia juga [toko Shopee souvenirlilin.id](https://shopee.co.id/souvenirlilin.id). Langkah lengkapnya ada di [cara pesan](/cara-order).
 
-Million Candles bekerja sama dengan pengrajin lokal, menggunakan **bahan alami** seperti soy wax, beeswax, dan minyak esensial murni dari nusantara. Selain mengurangi ketergantungan terhadap produk impor, mereka juga menerapkan prinsip **zero waste**, memakai ulang wadah kaca, dan menggunakan packaging yang bisa didaur ulang.
+## FAQ Seputar Million Candles
 
----
+### Di mana alamat Million Candles?
 
-## **Ragam Produk Lilin dari Million Candles**
+Jalan Kaliurang KM 9, Sleman, Yogyakarta. Hubungi lewat WhatsApp sebelum datang supaya pesanan bisa disiapkan.
 
-Berikut jenis-jenis produk yang ditawarkan Million Candles, semuanya bisa kamu pesan langsung via [www.souvenirlilin.id](http://www.souvenirlilin.id).
+### Apa bahan lilinnya?
 
-### **Lilin Aromaterapi Handmade**
+Stearin, yaitu asam lemak padat yang banyak dipakai untuk membuat lilin.
 
-Setiap lilin dibuat tangan dengan perpaduan minyak esensial terbaik seperti lavender, lemongrass, jasmine, hingga sandalwood. Lilin ini cocok untuk:
+### Apakah menerima pesanan dalam jumlah besar?
 
-- Relaksasi di rumah
-- Aromaterapi spa
-- Pelengkap yoga dan meditasi
+Ya. Harga grosir diberikan setelah jenis dan jumlahnya jelas.
 
-### **Lilin Custom & Souvenir**
+### Bisa pesan desain khusus untuk acara?
 
-Mau hadiah pernikahan unik atau merchandise kantor yang tak terlupakan? Million Candles menyediakan **lilin custom dengan desain dan aroma pilihan**, ideal untuk:
+Bisa. Warna, ukuran, dan label bisa disesuaikan. Sebutkan tanggal acaranya sejak awal.
 
-- Pernikahan & lamaran
-- Baby shower & ulang tahun
-- Corporate gifting
+### Apakah mengirim ke seluruh Indonesia?
 
-### **Koleksi Desain Estetik dan Fungsional**
-
-Selain wangi yang menenangkan, lilin-lilin ini dikemas dalam wadah cantik: toples kaca minimalis, keramik artistik, hingga bentuk unik seperti bunga dan mini sculpture. Semuanya layak dijadikan bagian dari dekorasi rumah.
-
----
-
-## **Keunggulan Produk Lilin Lokal Dibanding Impor**
-
-| **Aspek**         | **Million Candles**              | **Produk Impor**          |
-| ----------------- | -------------------------------- | ------------------------- |
-| Bahan             | Alami & lokal                    | Campuran sintetis         |
-| Harga             | Lebih terjangkau                 | Cenderung mahal           |
-| Dampak Lingkungan | Rendah, eco-friendly             | Tinggi, packaging plastik |
-| Kontribusi Sosial | Mendukung UMKM & pengrajin lokal | Tidak berdampak langsung  |
-| Kustomisasi       | Fleksibel                        | Terbatas                  |
-
----
-
-## **Mengapa Million Candles Cocok sebagai Supplier Lilin Aromaterapi?**
-
-Million Candles telah dipercaya oleh banyak pelaku bisnis seperti spa, hotel, wedding organizer, hingga pemilik toko hadiah karena:
-
-### **Harga Kompetitif dan Kualitas Premium**
-
-Dengan bahan premium dan proses handmade, produk tetap terjangkau karena diproduksi lokal. Harga grosir tersedia untuk pemesanan dalam jumlah besar.
-
-### **Layanan Custom dan Konsultasi Produk**
-
-Mereka menyediakan layanan konsultasi untuk memilih aroma, desain, dan packaging terbaik sesuai kebutuhan klien. Ideal untuk kamu yang ingin membangun brand lilin atau membuat event lebih berkesan.
-
----
-
-## **Testimoni dan Cerita Pelanggan Million Candles**
-
-> “Saya pesan lilin custom untuk souvenir pernikahan, hasilnya super cantik dan wangi! Semua tamu suka.” – Nadya, Jakarta
-
-> “Sebagai pelaku usaha spa, saya selalu repeat order dari Million Candles. Aromanya natural dan tahan lama.” – Ferry, Yogyakarta
-
----
-
-## **Cara Membeli Produk Million Candles secara Mudah**
-
-Tak perlu repot. Semua produk bisa dibeli langsung melalui situs resmi:
-
-👉 **Kunjungi: [www.souvenirlilin.id](http://www.souvenirlilin.id)**
-
-Di sana, kamu bisa lihat katalog, memilih aroma, desain, dan memesan secara langsung dengan pembayaran yang mudah dan pengiriman ke seluruh Indonesia.
-
----
-
-## FAQ Seputar Million Candles dan Produk Lilin Lokal
-
-### Apakah Million Candles menerima pesanan dalam jumlah besar?
-
-Ya, tersedia harga grosir dan layanan konsultasi untuk pemesanan massal.
-
-### Apa jenis aroma yang paling populer?
-
-Lavender, sandalwood, dan jasmine menjadi pilihan favorit pelanggan.
-
-### Apakah produknya aman untuk anak-anak dan hewan peliharaan?
-
-Ya, karena menggunakan bahan alami tanpa zat berbahaya.
-
-### Bisa pesan desain khusus untuk acara pribadi?
-
-Tentu! Tersedia pilihan custom desain dan kemasan.
-
-### Bagaimana cara menjadi reseller Million Candles?
-
-Silakan hubungi mereka via website untuk informasi program reseller.
-
-### Apakah mereka mengirim ke seluruh Indonesia?
-
-Ya, pengiriman tersedia ke seluruh wilayah Indonesia.
-
----
-
-## **Kesimpulan: Waktunya Dukung Produk Lokal Berkualitas Dunia**
-
-Million Candles bukan hanya soal lilin. Ini adalah tentang pengalaman, estetika, dan dukungan terhadap pengrajin lokal. Sebagai **supplier lilin aromaterapi** dan pembuat **produk lilin lokal**, Million Candles menghadirkan kualitas premium dengan sentuhan personal.
-
-✨ Sudah saatnya kamu mencoba dan merasakan sendiri keunggulan produk mereka.  
-**Kunjungi sekarang: [www.souvenirlilin.id](http://www.souvenirlilin.id)**
+Ya, lewat ekspedisi. Ongkos kirim dihitung menurut berat dan kota tujuan.

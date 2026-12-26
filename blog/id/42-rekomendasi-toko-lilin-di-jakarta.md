@@ -1,185 +1,99 @@
 ---
-title: "17 Rekomendasi Toko Lilin di Jakarta Terbaik untuk Segala Kebutuhan"
+title: "Toko Lilin Terdekat di Jakarta: Tempat Beli Lilin dan Aromaterapi"
 date: "2025-04-16"
+updated: "2026-12-26"
 city: "Jakarta"
 image: "/Million-Candles/Lilin TL Kuning/1.webp"
-desc: "Temukan toko lilin di Jakarta terbaik untuk lilin aromaterapi, dekorasi, ulang tahun, hingga spiritual. Lengkap dengan tips dan harga terbaru!"
-tags: "lilin aromaterapi terdekat, jual lilin semarang, toko lilin terdekat"
+desc: "Tempat beli lilin di Jakarta menurut kebutuhan: lilin sembahyang di Glodok, lilin aromaterapi, lilin besar, lilin natal, sampai grosir langsung dari pabrik."
+tags: "toko lilin jakarta, toko lilin terdekat, lilin aromaterapi jakarta, jual lilin terdekat, jual lilin besar terdekat"
+toc: true
 ---
 
-### **Mengapa Lilin Masih Relevan di Era Modern?**
+Toko lilin di Jakarta tersebar menurut jenisnya. Lilin sembahyang banyak dicari di kawasan Glodok, lilin aromaterapi di toko dekorasi rumah dan merek lokal, dan lilin putih di minimarket. Pilih dulu lilin yang Anda butuhkan, lalu datangi tempat yang paling cocok.
 
-Meskipun kita hidup di zaman teknologi serba digital, lilin masih memiliki tempat yang sangat spesial dalam kehidupan masyarakat Jakarta. Tak hanya sebagai sumber cahaya darurat saat listrik padam, lilin juga berfungsi sebagai elemen dekoratif, alat relaksasi, bahkan simbol spiritual yang mendalam.
+## Ringkasan: Beli Lilin di Mana di Jakarta?
 
-Di Jakarta yang sibuk dan padat, lilin aromaterapi membantu banyak orang mengatasi stres. Di sisi lain, lilin dekoratif memperindah ruangan, sementara lilin religius tetap digunakan dalam berbagai upacara ibadah. Fleksibilitas dan nilai emosional inilah yang membuat toko lilin di Jakarta terus dicari.
+| Lilin yang dicari         | Tempat yang dicoba lebih dulu                           |
+| ------------------------- | ------------------------------------------------------- |
+| Lilin sembahyang, merah   | Petak Sembilan dan kawasan Glodok, Jakarta Barat        |
+| Lilin aromaterapi         | Toko dekorasi rumah di mal, merek lokal di marketplace  |
+| Lilin putih, mati lampu   | Minimarket, toko kelontong, pasar tradisional           |
+| Lilin altar, lilin natal  | Toko rohani, pabrik lilin                               |
+| Pernak-pernik dan kemasan | Pasar Asemka                                            |
+| Lilin besar dan grosir    | Pabrik lilin                                            |
 
----
+## Tempat Beli Lilin di Jakarta
 
-### **Ragam Jenis Lilin yang Tersedia di Toko Lilin di Jakarta**
+### 1. Petak Sembilan dan Glodok, Jakarta Barat
 
-Toko-toko lilin di Jakarta menawarkan berbagai macam lilin yang dirancang sesuai kebutuhan konsumen. Mari kita kenali jenis-jenis lilin yang paling umum dijual:
+Pasar Petak Sembilan ada di Jalan Kemenangan, Glodok, dekat Vihara Dharma Bhakti. Kawasan ini jadi tujuan orang mencari perlengkapan sembahyang, termasuk lilin dan dupa. Menjelang Imlek dan Waisak biasanya lebih ramai, jadi datang lebih awal.
 
-#### **Lilin Aromaterapi**
+### 2. Pasar Asemka
 
-Jenis lilin ini mengandung minyak esensial alami seperti lavender, eucalyptus, atau lemon. Aroma yang dihasilkan mampu memberikan efek menenangkan, menyegarkan, hingga meningkatkan fokus. Cocok digunakan saat meditasi, spa, atau bersantai di rumah.
+Asemka dikenal sebagai pusat grosir aksesori dan pernak-pernik. Tempat ini cocok untuk mencari pita, kotak, dan kemasan kalau Anda membuat souvenir lilin sendiri.
 
-#### **Lilin Ulang Tahun**
+### 3. Toko dekorasi rumah
 
-Tidak lengkap rasanya sebuah perayaan ulang tahun tanpa lilin di atas kue. Di toko lilin Jakarta, Anda bisa menemukan berbagai bentuk, warna, dan desain lilin ulang tahun yang unik — mulai dari angka, karakter, hingga yang menyala berkelap-kelip.
+AZKO, Informa, dan IKEA menjual lilin wangi, lilin tealight, dan tempat lilin. Cek stok cabang terdekat di situs mereka sebelum berangkat.
 
-#### **Lilin Dekoratif dan Artistik**
+### 4. Merek lilin aromaterapi lokal
 
-Jenis ini dirancang untuk mempercantik ruangan. Umumnya berbentuk spiral, bunga, binatang, atau geometri artistik. Selain digunakan di rumah, lilin dekoratif juga menjadi favorit untuk acara pernikahan dan pesta.
+Beberapa pembuat lilin wangi di Jakarta berjualan lewat marketplace, misalnya Akatara dan Scented of Joy. Bandingkan berat isi, bahan wax, dan aromanya, bukan hanya harganya.
 
-#### **Lilin Religi dan Spiritual**
+### 5. Toko rohani
 
-Lilin ini digunakan dalam berbagai tradisi keagamaan seperti misa gereja, upacara Buddhis, atau perayaan Imlek. Biasanya berwarna putih, merah, atau emas, dengan ukuran besar dan tahan lama.
+Toko rohani dan sekretariat paroki adalah tempat bertanya yang paling pas untuk lilin altar, lilin paskah, dan lilin baptis.
 
----
+### 6. Minimarket dan pasar tradisional
 
-### **Daftar Toko Lilin di Jakarta yang Terkenal dan Terpercaya**
+Untuk lilin mati lampu, ini pilihan tercepat. Ukurannya terbatas dan biasanya hanya warna putih.
 
-Berikut ini adalah toko lilin di Jakarta yang patut Anda kunjungi:
+## Memilih Lilin Aromaterapi
 
-#### **Toko Lilin Gloria – Jakarta Pusat**
+- **Lavender dan chamomile** sering dipilih untuk suasana istirahat.
+- **Jeruk dan lemon** memberi kesan segar untuk ruang kerja.
+- **Vanila dan kayu manis** cocok untuk ruang tamu.
+- **Sandalwood dan melati** banyak dipakai di spa.
 
-Menjual berbagai lilin gereja dan aromaterapi. Tempat ini dikenal karena kualitas dan ketahanannya yang tinggi.
+Mulai dari ukuran kecil kalau belum pernah mencoba aromanya. Baca juga [jenis aroma lilin aromaterapi](/posts/57-jenis-aroma-di-lilin-aromaterapi-dan-manfaatnya-yang-perlu-kamu-tahu) dan [bedanya fragrance oil dengan essential oil](/posts/79-perbedaan-fragrance-oil-dengan-essential-oil).
 
-#### **Lilin Cantik Jakarta – Jakarta Selatan**
+## Cara Menemukan Toko Lilin Terdekat yang Masih Buka
 
-Toko ini fokus pada lilin-lilin untuk dekorasi dan acara spesial. Banyak wedding planner mempercayakan kebutuhan mereka ke sini.
+1. Buka Google Maps dan nyalakan lokasi.
+2. Cari "toko lilin", "perlengkapan sembahyang", atau "toko rohani".
+3. Pilih filter "Buka sekarang", lalu baca ulasan terbaru.
+4. Telepon untuk memastikan ukuran dan stok sebelum berangkat.
 
-#### **Lilin Harapan – Jakarta Barat**
+## Beli Grosir dari Pabrik, Dikirim ke Jakarta
 
-Menjual lilin tradisional yang digunakan dalam upacara budaya dan keagamaan. Harga terjangkau dan pelayanan ramah.
+Million Candles bukan toko di Jakarta. Kami pabrik lilin stearin di Sleman, Yogyakarta, sejak 2007. Lilin dikirim ke Jakarta lewat ekspedisi, tanpa minimum order.
 
-#### **Artisan Candle Shop – Jakarta Utara**
+- [Lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654) untuk gereja dan kapel
+- [Lilin pilar putih 30 cm](/products/jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam) untuk kebutuhan lilin besar
+- [Lilin natal merah](/products/red-christmas-candle) dan [lilin merah 20 cm](/products/lilin-kristal-marbel-warna-merah-tinggi-20cm-diameter-2-3cm-29457175701)
+- [Lilin gelas](/products/lilin-gelas) untuk meja hotel, restoran, dan spa
+- [Lilin putih mati lampu isi 10](/products/lilin-putih-mati-lampu-isi-10-batang-17cm-x-1-7cm-28507112379) untuk toko dan reseller
 
-Mengusung konsep handmade candle, toko ini menawarkan lilin custom dengan aroma eksklusif. Ideal untuk kado atau personal gift.
+Beli satuan juga bisa lewat [toko kami di Shopee](https://shopee.co.id/souvenirlilin.id). Untuk jumlah banyak, ikuti langkah di halaman [cara pesan](/cara-order).
 
-#### **Online Candle Store Jakarta**
+## FAQ Toko Lilin di Jakarta
 
-Alternatif praktis untuk Anda yang sibuk. Banyak toko lilin Jakarta kini melayani pemesanan melalui Instagram dan marketplace seperti Tokopedia dan Shopee.
+### Di mana beli lilin besar terdekat di Jakarta?
 
----
+Untuk satu atau dua batang, coba toko perlengkapan sembahyang di Glodok atau toko dekorasi rumah. Untuk jumlah banyak dengan ukuran seragam, pesan lilin pilar 30 cm dari pabrik.
 
-### **Tips Memilih Lilin Berkualitas di Toko Lilin di Jakarta**
+### Di mana beli lilin merah di Jakarta?
 
-Berikut beberapa tips agar Anda tak salah pilih:
+Kawasan Petak Sembilan di Glodok adalah tempat pertama yang layak dicoba. Lilin merah 20 cm juga bisa dipesan dari Million Candles dan dikirim ke Jakarta.
 
-- **Perhatikan bahan baku:** Pilih lilin berbahan alami seperti soy wax atau beeswax.
-- **Aroma yang tidak menyengat:** Lilin aromaterapi harus beraroma lembut, bukan seperti parfum menyengat.
-- **Warna dan bentuk sesuai kebutuhan:** Gunakan lilin artistik untuk dekorasi dan lilin polos untuk ibadah.
-- **Daya tahan menyala:** Lilin berkualitas menyala lama dan tidak mudah meleleh berantakan.
-- **Lihat ulasan toko:** Cari review pelanggan sebelum membeli online.
+### Di mana beli lilin aromaterapi di Jakarta?
 
----
+Toko dekorasi rumah di mal memudahkan Anda mencium aromanya langsung. Marketplace punya pilihan merek lokal yang lebih banyak.
 
-### **Harga Lilin di Jakarta: Mulai dari yang Terjangkau hingga Premium**
+### Apakah Million Candles punya toko di Jakarta?
 
-Harga lilin di Jakarta sangat bervariasi, tergantung dari jenis, bahan, dan ukuran. Berikut kisaran umumnya:
+Tidak. Pabrik kami ada di Jalan Kaliurang KM 9, Sleman, Yogyakarta. Pesanan dari Jakarta dilayani lewat WhatsApp dan dikirim dengan ekspedisi.
 
-| **Jenis Lilin**   | **Harga Rata-rata**     |
-| ----------------- | ----------------------- |
-| Lilin ulang tahun | Rp5.000 – Rp20.000      |
-| Lilin aromaterapi | Rp30.000 – Rp150.000    |
-| Lilin dekoratif   | Rp50.000 – Rp250.000    |
-| Lilin spiritual   | Rp10.000 – Rp100.000    |
-| Lilin custom      | Mulai Rp100.000 ke atas |
+### Berapa ongkos kirim lilin ke Jakarta?
 
----
-
-### **Tren Lilin di Jakarta 2025**
-
-Tahun 2025 membawa tren baru dalam dunia lilin, terutama di Jakarta. Dengan meningkatnya kesadaran terhadap keberlanjutan, banyak toko lilin mulai memproduksi lilin ramah lingkungan menggunakan bahan seperti soy wax, beeswax, dan kemasan daur ulang. Lilin beraroma lokal seperti sereh wangi, kopi, dan rempah-rempah juga sedang naik daun.
-
-Tren lainnya termasuk:
-
-- **Lilin multifungsi:** Seperti lilin dengan essential oil yang juga bisa dipakai sebagai pelembab.
-- **Lilin aesthetic:** Dengan bentuk abstrak, bergelombang, dan warna pastel untuk penghias ruang minimalis.
-- **Lilin dengan pesan personal:** Banyak toko menyediakan layanan custom tulisan atau inisial pada lilin.
-
----
-
-### **Membuat Lilin Sendiri vs Membeli di Toko Lilin di Jakarta**
-
-Banyak orang mulai mencoba membuat lilin sendiri di rumah. Ini tentu bisa jadi hobi yang menyenangkan, tetapi membeli dari toko lilin di Jakarta tetap memiliki banyak keuntungan:
-
-| **Membuat Sendiri**                  | **Membeli di Toko**                 |
-| ------------------------------------ | ----------------------------------- |
-| Hemat biaya jangka panjang           | Praktis dan hemat waktu             |
-| Bebas bereksperimen aroma dan bentuk | Kualitas terjamin                   |
-| Perlu alat dan bahan khusus          | Banyak pilihan tersedia langsung    |
-| Waktu pembuatan cukup lama           | Bisa beli online dan langsung pakai |
-
-Bagi pemula, membeli lilin dari toko adalah langkah awal terbaik untuk mengenal kualitas dan jenis yang cocok dengan kebutuhan.
-
----
-
-### **Lilin Sebagai Souvenir & Kado Populer di Jakarta**
-
-Lilin kini banyak dipilih sebagai souvenir pernikahan, ulang tahun, bahkan corporate gift. Di Jakarta, toko lilin sering menerima pesanan dalam jumlah besar dengan kemasan eksklusif.
-
-Beberapa ide kreatif:
-
-- Lilin dengan aroma khas Indonesia sebagai oleh-oleh.
-- Lilin dalam jar mini dengan nama pasangan untuk wedding gift.
-- Lilin berlogo perusahaan untuk acara kantor atau launching produk.
-
----
-
-### **Cara Menyimpan dan Merawat Lilin Agar Awet**
-
-Agar lilin Anda tetap harum dan tidak cepat rusak, ikuti tips ini:
-
-- **Simpan di tempat sejuk dan gelap** untuk mencegah aroma menguap.
-- **Hindari sinar matahari langsung** yang bisa mencairkan lilin.
-- **Gunakan penutup untuk lilin dalam wadah** agar tidak berdebu.
-- **Potong sumbu sebelum digunakan** agar api stabil dan tidak berasap.
-
----
-
-### **Peran Lilin dalam Budaya dan Tradisi Lokal Jakarta**
-
-Di Jakarta yang multikultural, lilin memiliki arti penting dalam berbagai budaya:
-
-- **Tradisi Betawi:** Menggunakan lilin dalam hajatan atau acara keagamaan.
-- **Perayaan Imlek:** Lilin merah besar dinyalakan sebagai simbol keberuntungan.
-- **Gereja-gereja tua di Jakarta:** Masih menggunakan lilin dalam misa sebagai simbol kekudusan.
-
-Ini menunjukkan bahwa lilin bukan hanya benda praktis, tapi juga memiliki nilai spiritual dan budaya yang dalam.
-
----
-
-### **Frequently Asked Questions (FAQ)**
-
-**1. Apa toko lilin di Jakarta yang paling direkomendasikan?**  
-Toko Lilin Gloria dan Artisan Candle Shop termasuk yang paling terkenal karena variasi produknya dan kualitas tinggi.
-
-**2. Apakah ada toko lilin di Jakarta yang menerima pesanan custom?**  
-Ya, beberapa toko seperti Artisan Candle Shop dan Lilin Cantik Jakarta menerima pemesanan custom untuk acara atau hadiah.
-
-**3. Di mana bisa beli lilin aromaterapi di Jakarta?**  
-Toko lilin offline dan online seperti di Tokopedia, Shopee, atau Instagram banyak menjual lilin aromaterapi dengan aroma lokal.
-
-**4. Apakah lilin di Jakarta tersedia dalam bentuk souvenir?**  
-Banyak! Lilin sering dipakai sebagai souvenir pernikahan, baby shower, hingga event kantor dengan kemasan cantik dan personal.
-
-**5. Berapa kisaran harga lilin dekoratif di Jakarta?**  
-Harga bervariasi, mulai dari Rp50.000 hingga Rp250.000 tergantung bentuk dan bahan.
-
-**6. Apakah ada toko lilin di Jakarta yang menjual lilin untuk ibadah?**  
-Ya, seperti Toko Lilin Gloria di Jakarta Pusat yang khusus menyediakan lilin gereja dan spiritual.
-
----
-
-### **Kesimpulan: Toko Lilin di Jakarta, Solusi Lengkap Kebutuhan Anda**
-
-Dari lilin aromaterapi hingga lilin ibadah, dari souvenir cantik hingga dekorasi rumah, **toko lilin di Jakarta** menawarkan beragam pilihan yang bisa disesuaikan dengan kebutuhan Anda. Kota ini menjadi rumah bagi berbagai toko berkualitas yang siap memberikan produk terbaik, baik secara langsung maupun online.
-
-Jika Anda sedang mencari lilin untuk relaksasi, acara spesial, atau hanya ingin mempercantik rumah, jangan ragu untuk menjelajahi toko-toko lilin di Jakarta. Dengan banyaknya pilihan, Anda pasti menemukan yang sempurna!
-
----
-
-🔗 **Referensi Eksternal:**  
-Untuk inspirasi tren lilin global, kunjungi [Yankee Candle](https://www.yankeecandle.com/) – salah satu produsen lilin ternama dunia.
+Ongkos kirim tergantung berat dan alamat. Kirim daftar lilin dan kecamatan tujuan lewat WhatsApp untuk mendapat hitungannya.
