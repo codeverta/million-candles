@@ -45,6 +45,35 @@ const REMOVED_PAGES = [
   ["/products/tali-goni-tali-rami", "/products"],
 ];
 
+/** Artikel kota yang digabung (isi hampir sama) atau pindah alamat. */
+const MERGED_POSTS = [
+  [
+    "80-jual-lilin-terdekat-di-surabaya",
+    "38-rekomendasi-toko-lilin-terdekat-di-surabaya",
+  ],
+  ["63-rekomendasi-toko-lilin-terdekat-di-surabaya", "106-toko-lilin-di-bali"],
+  [
+    "35-rekomendasi-toko-lilin-aromaterapi-di-jakarta",
+    "42-rekomendasi-toko-lilin-di-jakarta",
+  ],
+  [
+    "36-toko-lilin-aromaterapi-terdekat-di-jakarta",
+    "42-rekomendasi-toko-lilin-di-jakarta",
+  ],
+  [
+    "29-jual-lilin-jogja-termurah",
+    "75-tempat-jual-lilin-terdekat-di-jogja-yang-wajib-kamu-kunjungi",
+  ],
+  [
+    "34-panduan-terlengkap-menemukan-toko-lilin-terdekat-dan-lilin-aromaterapi-jogja",
+    "75-tempat-jual-lilin-terdekat-di-jogja-yang-wajib-kamu-kunjungi",
+  ],
+  [
+    "50-tempat-jual-lilin-aromaterapi-di-jogja-dari-wewangian-menenangkan-hingga-dekorasi-unik",
+    "75-tempat-jual-lilin-terdekat-di-jogja-yang-wajib-kamu-kunjungi",
+  ],
+];
+
 const RULES = [
   "# Halaman yang dibuang (situs lama Next.js + Laravel)",
   ...REMOVED_PAGES.flatMap(([from, to]) => [
@@ -54,6 +83,12 @@ const RULES = [
   "/admin / 301",
   "/dashboard / 301",
   "/sentry-example-page / 301",
+  "",
+  "# Artikel yang digabung atau pindah alamat",
+  ...MERGED_POSTS.map(([from, to]) => `/posts/${from} /posts/${to} 301`),
+  // Halaman tag yang artikelnya tinggal kurang dari 3 setelah digabung.
+  "/posts/tag/jual-lilin /posts 301",
+  "/posts/tag/lilin-dekorasi /posts 301",
   "",
   "# Artikel yang nama filenya diperbaiki",
   `${enc(

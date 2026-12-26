@@ -1,6 +1,7 @@
 ---
 title: "Toko Lilin Merauke: Solusi Terbaik untuk Kebutuhan Ibadah, Souvenir, dan Dekorasi"
 date: "2025-04-17"
+updated: "2026-12-26"
 city: "Merauke"
 image: "/Million-Candles/Lilin TL Putih/4.webp"
 desc: "Cari toko lilin Merauke? Temukan berbagai jenis lilin berkualitas untuk ibadah, dekorasi, dan souvenir hanya di www.souvenirlilin.id. Lengkap, custom, dan bisa kirim ke Papua!"
@@ -43,7 +44,7 @@ Untuk pernikahan, ulang tahun, hingga perayaan gereja, lilin custom dengan nama,
 
 ### **Menyediakan Lilin dengan Bahan Premium**
 
-Lilin berkualitas dibuat dari bahan seperti parafin food grade, lilin lebah murni, atau campuran soy wax, yang menghasilkan pembakaran bersih dan tahan lama.
+Lilin umumnya dibuat dari parafin, stearin, lilin lebah, atau soy wax. Million Candles memakai stearin, misalnya untuk [lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654).
 
 ### **Desain Menarik dan Bisa Custom**
 
@@ -114,22 +115,6 @@ Gunakan ekspedisi yang berpengalaman mengirim ke Papua. www.souvenirlilin.id aka
 ### **Pembayaran dan Pengiriman ke Merauke**
 
 Pembayaran bisa dilakukan via transfer bank, e-wallet, atau sistem marketplace (jika tersedia). Pengiriman dijamin aman dengan packing kayu atau bubble wrap tebal.
-
----
-
-## **Testimoni Pengguna Lilin di Papua dan Sekitarnya**
-
-### **Pengalaman Gereja & Komunitas di Merauke**
-
-Banyak gereja di Merauke dan sekitarnya telah memesan lilin dari www.souvenirlilin.id untuk kebutuhan misa, perayaan Paskah, dan acara tahunan.
-
-### **Kesan Pelanggan atas Kualitas Produk dan Layanan**
-
-Pelanggan menyebutkan bahwa lilin dari www.souvenirlilin.id:
-
-- Tahan lama dan tidak mudah meleleh
-- Desain rapi dan sesuai pesanan
-- Pelayanan ramah dan pengiriman cepat
 
 ---
 

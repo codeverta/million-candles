@@ -1,11 +1,12 @@
 ---
 title: "Pabrik Lilin adalah Inovasi dan Solusi untuk Kebutuhan Lilin Anda"
 
-desc: "Kerajinan lilin hias adalah seni membuat lilin dengan desain dan dekorasi yang indah untuk keperluan estetika. Berbeda dengan lilin biasa yang hanya digunakan sebagai sumber cahaya, lilin hias memiliki nilai seni tinggi dan sering dijadikan sebagai dekorasi rumah, hadiah, atau bahkan souvenir pada acara-acara khusus seperti pernikahan dan ulang tahun."
+desc: "Apa itu pabrik lilin, produk apa saja yang dibuat, dan kapan lebih baik membeli langsung dari pabrik? Lihat penjelasannya bersama pabrik lilin di Jogja."
 
 tags: "lilin dibuat dengan cara, nama produk lilin aromaterapi, kerajinan lilin hias, lilin aromaterapi unik, souvenir kantor jogja, candles adalah, cara membuat lilin hias, jual soy wax terdekat, pabrik lilin, candle wax, souvenir lilin aromaterapi, souvenir lilin, stearin lilin, lilin sumbu, sumbu lilin aromaterapi, souvenir pernikahan lilin aromaterapi, jual lilin aromaterapi terdekat, lilin 138, soy candle, soy wax candle, pabrik lilin, lilin aromaterapi, blog, souvenir, hiasan, romantis"
 
 date: "2024-08-28"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin MT/1.webp"
 ---
 

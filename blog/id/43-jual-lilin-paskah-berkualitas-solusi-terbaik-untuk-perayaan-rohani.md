@@ -1,6 +1,7 @@
 ---
 title: "Jual Lilin Paskah Berkualitas: Solusi Terbaik untuk Perayaan Rohani"
 date: "2025-04-16"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin TL Putih/2.webp"
 desc:
   "Jual lilin Paskah berkualitas untuk perayaan yang penuh makna. Temukan berbagai jenis lilin Paskah dengan desain eksklusif hanya di www.souvenirlilin.id.
@@ -69,12 +70,6 @@ Lilin Paskah umumnya berwarna putih atau krem, simbol kemurnian. Ukuran dapat di
 - Desain custom eksklusif
 - Bahan berkualitas premium
 - Pelayanan cepat dan responsif
-
-### **Testimoni Pelanggan & Portofolio Pemesanan Gereja**
-
-Sudah banyak gereja besar dan komunitas rohani yang mempercayakan kebutuhan lilin Paskah mereka kepada www.souvenirlilin.id. Testimoni positif membuktikan kualitas dan komitmen mereka.
-
----
 
 ## **Cara Pemesanan Lilin Paskah di www.souvenirlilin.id**
 

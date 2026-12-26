@@ -1,8 +1,9 @@
 ---
-title: "10+ Alasan Mengapa Jual Lilin Gereja Berkualitas Sangat Penting untuk Ibadah Katolik"
+title: "Jual Lilin Gereja Terdekat: Jenis, Ukuran, dan Cara Memilih"
 date: "2025-05-3"
+updated: "2026-12-26"
 image: "/Million-Candles/BCM/putih.webp"
-desc: "Dalam tradisi Katolik, lilin gereja bukan sekadar benda fisik yang menyala di altar. Lilin memegang simbolisme yang sangat dalam—sebagai cahaya Kristus yang menerangi dunia. Tak heran, kebutuhan akan lilin altar, lilin gereja, dan produk lilin lainnya untuk berbagai ibadah Katolik meningkat, seiring dengan kesadaran umat terhadap makna spiritual di balik nyala lilin itu sendiri."
+desc: "Cari lilin gereja terdekat? Kenali lilin altar, lilin Paskah, lilin baptis, dan lilin novena, cara memilih ukuran dan bahannya, serta tempat memesannya."
 tags: "jual lilin gereja terdekat, lilin gereja, lilin altar, lilin katolik"
 toc: true
 ---
@@ -74,14 +75,14 @@ Pemilihan ukuran dan warna lilin sangat tergantung pada jenis perayaan liturgi. 
 
 Selain warna, ukuran lilin juga disesuaikan dengan durasi misa. Untuk misa harian, cukup gunakan lilin kecil hingga sedang. Sementara untuk perayaan besar seperti Paskah dan Natal, lilin ukuran besar akan lebih ideal.
 
-### Memilih Pabrik atau Penjual Lilin yang Terpercaya
+### Memilih Pabrik atau Penjual Lilin
 
-Ketika Anda ingin membeli atau bahkan mulai usaha jual lilin gereja, penting untuk memilih supplier yang memenuhi standar kualitas liturgi. Berikut tips memilih produsen lilin gereja yang andal:
+- Tanyakan bahannya. Lilin dibuat dari beeswax, stearin, parafin, atau campuran. Kalau paroki punya ketentuan bahan, sebutkan sejak awal.
+- Tanyakan lama nyala tiap ukuran.
+- Ukur diameter tempat lilin sebelum memesan.
+- Pesan lebih awal menjelang Natal dan Paskah.
 
-- Pastikan mereka menggunakan bahan berkualitas tinggi seperti beeswax.
-- Tanyakan uji coba durasi pembakaran (burn test).
-- Periksa apakah lilin mereka minim asap dan tidak berbau menyengat.
-- Pastikan mereka memiliki pelanggan dari kalangan gereja atau komunitas rohani.
+Million Candles membuat lilin ibadah dari stearin di Sleman, Yogyakarta: [lilin altar putih 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654), [lilin ibadah putih 30 cm](/products/lilin-kristal-ibadah-warna-putih-ukuran-30cm-28357108948), dan [lilin bergambar Bunda Maria](/products/lilin-marbel-kristal-ibadah-gambar-bunda-maria-warna-putih-tinggi-11cm-diameter-6cm-27959229383). Semua pilihan ada di [katalog lilin ibadah](/products?kategori=ibadah).
 
 ---
 
@@ -107,22 +108,6 @@ Pastikan Anda menyertakan foto produk yang jelas, deskripsi yang lengkap, dan te
 ### Perizinan dan Sertifikasi Produk Lilin Liturgi
 
 Meski tidak semua lilin wajib memiliki sertifikat resmi, memiliki produk bersertifikat (misalnya uji laboratorium bahan tidak toksik) akan meningkatkan kredibilitas. Anda juga bisa menambahkan label “eco-friendly” atau “beeswax murni” sebagai nilai tambah.
-
----
-
-## Studi Kasus: Usaha Jual Lilin Gereja yang Sukses di Indonesia
-
-### Wawancara dengan Pemilik Toko Lilin Katolik Lokal
-
-Bapak Antonius, pemilik “Lilin Suci Abadi” di Yogyakarta, memulai usahanya dari kebutuhan pribadi untuk menyediakan lilin berkualitas untuk gereja lokal. Dengan bermodal hanya lima jenis lilin, kini usahanya telah memasok lebih dari 50 paroki di seluruh Jawa.
-
-Menurut beliau:
-
-> “Kunci keberhasilan adalah kualitas lilin dan pelayanan sepenuh hati. Gereja membutuhkan produk yang bisa dipercaya karena menyangkut liturgi.”
-
-### Inovasi Produk: Lilin Aromaterapi untuk Meditasi Rohani
-
-Beberapa pengusaha juga mulai mengembangkan lilin aromaterapi khusus untuk retret, adorasi, atau doa pribadi. Dengan wewangian lembut seperti kemenyan atau lavender, lilin ini menciptakan suasana hening dan kontemplatif yang mendalam.
 
 ---
 

@@ -3,6 +3,7 @@ title: "Proses Pembuatan Lilin: Bahan Baku dan 6 Langkahnya"
 desc: "Lilin dibuat dari bahan baku seperti parafin, lilin kedelai, atau lilin lebah yang dilelehkan, diberi pewarna dan aroma, lalu dicetak. Ini 6 langkahnya dan teknik agar lilin berkualitas."
 tags: "lilin, dekorasi rumah, aroma terapi, bahan baku lilin, keamanan lilin"
 date: "2024-7-27"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin Kristal Kecil Biru/4.webp"
 ---
 
@@ -53,6 +54,10 @@ Pembuatan lilin melibatkan beberapa langkah kunci, mulai dari pemilihan bahan ba
 
 4. **Kontrol Kualitas**
    - Proses akhir melibatkan pemeriksaan kualitas untuk memastikan lilin bebas dari cacat dan siap untuk dijual. Kontrol kualitas termasuk memeriksa konsistensi warna, kekuatan aroma, dan keutuhan sumbu.
+
+#### Contoh Lilin Jadi dan Bahannya
+
+Lilin dari pabrik kami dibuat dari stearin, misalnya [lilin altar 20 cm](/products/lilin-altar-warna-putih-tinggi-20cm-diameter-2-3cm-42403540654) dan [lilin pilar 30 cm](/products/jual-lilin-pilar-putih-jumbo-premium-tinggi-30cm-tahan-12-jam). Membuat lilin sendiri? Pabrik Million Candles menjual [benang sumbu lilin katun](/products/cotton-candle-wick-thread) dan [gelas kaca lilin](/products/gelas-kaca-lilin-candle-jar). Cara memilih ukuran sumbunya ada di [panduan sumbu lilin](/posts/87-jenis-jenis-sumbu-lilin).
 
 #### Mengapa Memilih Lilin Berkualitas?
 

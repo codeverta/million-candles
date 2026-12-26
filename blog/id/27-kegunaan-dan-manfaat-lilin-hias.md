@@ -1,6 +1,7 @@
 ---
 title: "Kerajinan Lilin Hias: Jenis, Bahan, Cara Membuat, dan Fungsinya"
 date: "2025-02-23"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin Kristal Kecil Biru/1.webp"
 desc: "Lilin hias adalah lilin dengan bentuk, warna, dan dekorasi khusus untuk hiasan, hadiah, atau souvenir. Kenali jenisnya, bahan dan alat, cara membuatnya, serta peluang usahanya."
 tags: "Lilin Aromaterapi, Meningkatkan Kualitas Tidur, Aroma Lavender, Chamomile, Vanilla, Kesehatan Fisik dan Mental"
@@ -31,6 +32,10 @@ Lilin hias memiliki sejarah panjang yang dimulai sejak zaman kuno. Awalnya, lili
 - **Cetakan Lilin:** Beragam bentuk sesuai desain yang diinginkan.
 - **Sumbu Lilin:** Bagian yang dibakar untuk menghasilkan nyala api.
 - **Pisau Ukir dan Alat Dekorasi:** Untuk menciptakan detail pada lilin.
+
+### **Sumbu dan Gelas untuk Lilin Hias**
+
+Membuat lilin sendiri? Pabrik Million Candles menjual [benang sumbu lilin katun](/products/cotton-candle-wick-thread) dan [gelas kaca lilin](/products/gelas-kaca-lilin-candle-jar). Cara memilih ukuran sumbunya ada di [panduan sumbu lilin](/posts/87-jenis-jenis-sumbu-lilin).
 
 ### **Cara Membuat Lilin Hias Sendiri**
 

@@ -1,6 +1,7 @@
 ---
 title: "Bantuan Lilin untuk Korban Bencana Banjir di Sumatera: Wujud Kepedulian Nyata di Tengah Krisis"
 date: "2025-12-15"
+updated: "2026-12-26"
 image: "/Million-Candles/Lilin Kristal Merah Sedang /IMG_20240803_110506-Photoroom.webp"
 desc: "Bantuan lilin untuk korban bencana banjir di Sumatera menjadi solusi darurat saat listrik padam, membantu penerangan, keamanan, dan aktivitas dasar warga terdampak."
 tags: "bantuan banjir, bantuan lilin, banjir sumatera, donasi kemanusiaan"
@@ -81,18 +82,6 @@ Masyarakat umum dapat berpartisipasi dengan:
 #### Edukasi dan Kesadaran Publik
 
 Selain donasi, meningkatkan kesadaran tentang pentingnya lilin sebagai kebutuhan darurat juga sangat penting. Edukasi ini dapat dilakukan melalui media sosial, blog, atau kegiatan komunitas.
-
-## Studi Kasus atau Contoh Praktis
-
-### Distribusi Bantuan Lilin di Pengungsian Sumatera Selatan
-
-Pada salah satu kejadian banjir besar di Sumatera Selatan, ribuan warga harus mengungsi selama lebih dari dua minggu. Listrik baru pulih secara bertahap setelah sepuluh hari. Dalam periode tersebut, bantuan lilin menjadi salah satu logistik paling dicari oleh warga pengungsian.
-
-Relawan melaporkan bahwa keluarga yang menerima lilin dapat melakukan aktivitas malam hari dengan lebih aman, seperti menyiapkan makanan sederhana, menjaga anak-anak, dan beribadah. Bantuan lilin yang disuplai oleh produsen lokal dan donatur individu terbukti memberikan dampak nyata dan langsung.
-
-### Peran Produsen Lilin dalam Respon Cepat
-
-Beberapa produsen lilin, termasuk yang tergabung dalam jaringan UMKM, mampu memproduksi dan mengirimkan ribuan lilin dalam waktu singkat. Dengan dukungan umkm seperti souvenirlilin.id, distribusi dapat dilakukan lebih cepat dan terkoordinasi, sehingga bantuan tepat sasaran.
 
 ## Kesimpulan
 

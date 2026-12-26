@@ -166,6 +166,17 @@
 /dashboard / 301
 /sentry-example-page / 301
 
+# Artikel yang digabung atau pindah alamat
+/posts/80-jual-lilin-terdekat-di-surabaya /posts/38-rekomendasi-toko-lilin-terdekat-di-surabaya 301
+/posts/63-rekomendasi-toko-lilin-terdekat-di-surabaya /posts/106-toko-lilin-di-bali 301
+/posts/35-rekomendasi-toko-lilin-aromaterapi-di-jakarta /posts/42-rekomendasi-toko-lilin-di-jakarta 301
+/posts/36-toko-lilin-aromaterapi-terdekat-di-jakarta /posts/42-rekomendasi-toko-lilin-di-jakarta 301
+/posts/29-jual-lilin-jogja-termurah /posts/75-tempat-jual-lilin-terdekat-di-jogja-yang-wajib-kamu-kunjungi 301
+/posts/34-panduan-terlengkap-menemukan-toko-lilin-terdekat-dan-lilin-aromaterapi-jogja /posts/75-tempat-jual-lilin-terdekat-di-jogja-yang-wajib-kamu-kunjungi 301
+/posts/50-tempat-jual-lilin-aromaterapi-di-jogja-dari-wewangian-menenangkan-hingga-dekorasi-unik /posts/75-tempat-jual-lilin-terdekat-di-jogja-yang-wajib-kamu-kunjungi 301
+/posts/tag/jual-lilin /posts 301
+/posts/tag/lilin-dekorasi /posts 301
+
 # Artikel yang nama filenya diperbaiki
 /ms/posts/114-50%20-Idea-Hiasan-Lilin-Ruang-Tamu-Cipta-Suasana-Cozy-%26-Elegan /ms/posts/114-50%2B-Idea-Hiasan-Lilin-Ruang-Tamu-Cipta-Suasana-Cozy-%26-Elegan 301
 /ms/posts/165-50%20-Idea-Dekorasi-Lilin-Halloween-Kreatif-%26-Menyeramkan /ms/posts/165-50%2B-Idea-Dekorasi-Lilin-Halloween-Kreatif-%26-Menyeramkan 301
